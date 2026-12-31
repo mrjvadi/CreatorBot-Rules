@@ -21,9 +21,19 @@ on the wording conflict, English digits always, inspiration-only sources,
 news bot in drawer (its baseprog service is inventoried only, no news-bot
 proposal was made).
 
-## LAW-BASEPROG-01 — baseprog is a platform service under the same contract
+## LAW-BASEPROG-01 — baseprog is shared by all the owner's projects, under the same contract
 
 - Status: approved 2026-12-31, court cycle 3 (C3-01, jury 23-1).
+  Owner clarification 2026-12-31: baseprog belongs to all of the
+  owner's projects, not only to CreatorBot / this platform. A shared
+  need (for example prices and the TON rate) is added once in
+  baseprog, and every project that needs it consumes that one
+  contract; per-project duplicate wiring, a per-project fetcher or a
+  copied rate/price path is forbidden. Only the consuming project's
+  own business rule (for example its prices and its conversion) stays
+  in that project. Whether baseprog is also sold to outsiders stays
+  an owner decision; sharing across the owner's own projects is
+  settled and is not that decision.
 - Scope: backend, nats, edge, agent, panel (baseprog-admin). The 12 baseprog
   services (currency, news, movies, music, jokes, fortune, weather,
   dictionary, translation, telegram, cdn, chart) plus baseprog-admin. The

@@ -35,7 +35,11 @@ no push, no real money.
   5 minutes) quote fails closed: no TON quote, no sale at a guessed
   rate. Conversion is integer nanoTON, rounded up, never float. The
   rate source is settled by the owner (2026-12-31); it is not an open
-  owner decision.
+  owner decision. Per LAW-BASEPROG-01 baseprog is shared by all the
+  owner's projects: `svc.v1.currency.symbol` is the generic contract
+  any of his projects calls directly; `svc.v1.wallet.ton.quote` is
+  only this platform's consumer of it (its own Toman prices and
+  nanoTON conversion), never a rate path another project copies.
 - How parts meet: Creator catalog code is the one price truth; the
   customer catalog and admin catalog contracts carry the same fields;
   panel and Creator bot display them; entitlement purchase requires

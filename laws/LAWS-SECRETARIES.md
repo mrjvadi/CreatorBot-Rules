@@ -113,8 +113,12 @@ Keywords: منشی تحقیق, research secretary, شمارش ربات, bot cens
   revoked key. A bot with no real baseprog need (the 5 existing
   bots and PVME today) must not grow a fake dependency. The news
   bot stays in the drawer (LAW-DRAWER-01); news stays baseprog data.
-  Whether baseprog is internal only or a separate sold product is
-  an owner decision; no API key is sold before it.
+  Owner clarification 2026-12-31 (LAW-BASEPROG-01): baseprog is
+  shared by all the owner's projects, not only this platform; a
+  shared need is added there once and consumed by every project that
+  needs it, with no per-project duplicate wiring. Whether it is also
+  sold to outsiders is still an owner decision; no API key is sold
+  before it.
 - Applied: gate registered; baseprog code/docs fix is queued.
 - Test: docs-vs-law check plus negative ACL/quota tests.
 
