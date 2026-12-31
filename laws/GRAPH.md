@@ -4,8 +4,8 @@
 برای هر پروژه دوباره اضافه نمی‌شود. بازسازی: `python3 graph_build.py` —
 بررسی ناسازگاری: `python3 graph_build.py --check`
 
-- گره‌ها: 455 (skill: 38، قانون: 256، دادگاه: 7، بخش: 8، ربات: 18، وب: 0، ارجاع: 0، فناوری: 50، ایده: 20، نوع گزارش: 58)
-- یال‌ها: 4207 (bot_bot: 58، bot_governing_law: 236، bot_related_law: 58، bot_section: 108، bot_skill: 249، court_section: 27، court_skill: 7، exception: 38، idea_law: 58، law_bot: 127، law_law: 807، law_section: 856، law_skill: 1175، report_law: 161، skill_mentions_skill: 22، skill_section: 99، technology_law: 121)
+- گره‌ها: 456 (skill: 38، قانون: 257، دادگاه: 7، بخش: 8، ربات: 18، وب: 0، ارجاع: 0، فناوری: 50، ایده: 20، نوع گزارش: 58)
+- یال‌ها: 4233 (bot_bot: 58، bot_governing_law: 236، bot_related_law: 58، bot_section: 108، bot_skill: 249، court_section: 27، court_skill: 7، exception: 39، idea_law: 58، law_bot: 127، law_law: 823، law_section: 861، law_skill: 1179، report_law: 161، skill_mentions_skill: 22، skill_section: 99، technology_law: 121)
 - منابع: `~/workspace/custom-skills`، `~/workspace/your_files/platform-skills`، `~/workspace/custom-skills/platform_laws/LAWS*.md`
 
 ## بخش‌ها
@@ -13,12 +13,12 @@
 | بخش | skillها | قانون‌ها |
 |---|---|---|
 | عامل (agent) | 7 | 39 |
-| بک‌اند (backend) | 14 | 244 |
-| ربات (bot) | 12 | 224 |
+| بک‌اند (backend) | 14 | 245 |
+| ربات (bot) | 12 | 225 |
 | لبه (edge) | 6 | 37 |
-| فرانت‌اند (frontend) | 22 | 104 |
-| ناتس (nats) | 7 | 68 |
-| پنل (panel) | 24 | 120 |
+| فرانت‌اند (frontend) | 22 | 105 |
+| ناتس (nats) | 7 | 69 |
+| پنل (panel) | 24 | 121 |
 | دفترخانه (registry) | 7 | 20 |
 
 ## دادگاه‌ها
@@ -61,7 +61,7 @@
 | skill | بخش‌ها | قانون‌ها | منبع |
 |---|---|---|---|
 | backend_operations_reliability | agent, backend, edge | 38 | ~/workspace/custom-skills/backend_operations_reliability/SKILL.md |
-| backend_security_tenancy | agent, backend, edge, nats | 88 | ~/workspace/custom-skills/backend_security_tenancy/SKILL.md |
+| backend_security_tenancy | agent, backend, edge, nats | 89 | ~/workspace/custom-skills/backend_security_tenancy/SKILL.md |
 | batch_external_downloads |  | 0 | ~/workspace/custom-skills/batch_external_downloads/SKILL.md |
 | code_graph | backend, registry | 2 | ~/workspace/custom-skills/code_graph/SKILL.md |
 | design_system | frontend, panel | 19 | ~/workspace/custom-skills/design_system/SKILL.md |
@@ -77,14 +77,14 @@
 | landingfolio_references | frontend, panel | 20 | ~/workspace/custom-skills/landingfolio_references/SKILL.md |
 | mobbin_references | frontend, panel | 20 | ~/workspace/custom-skills/mobbin_references/SKILL.md |
 | motion_animation | frontend, panel | 19 | ~/workspace/custom-skills/motion_animation/SKILL.md |
-| nats_contracts_acl | agent, backend, nats | 40 | ~/workspace/custom-skills/nats_contracts_acl/SKILL.md |
+| nats_contracts_acl | agent, backend, nats | 41 | ~/workspace/custom-skills/nats_contracts_acl/SKILL.md |
 | open_ui_references | frontend, panel | 20 | ~/workspace/custom-skills/open_ui_references/SKILL.md |
 | payments_wallet_ledger | backend, bot | 66 | ~/workspace/custom-skills/payments_wallet_ledger/SKILL.md |
 | platform_backend_jury | agent, backend, edge, nats | 2 | ~/workspace/custom-skills/platform_backend_jury/SKILL.md<br>~/workspace/your_files/platform-skills/platform-backend-jury-SKILL.md |
 | platform_bot_jury | bot, panel | 140 | ~/workspace/custom-skills/platform_bot_jury/SKILL.md<br>~/workspace/your_files/platform-skills/platform-bot-jury-SKILL.md |
 | platform_cache_gateway | backend, bot | 6 | ~/workspace/your_files/platform-skills/platform-cache-gateway-SKILL.md |
 | platform_frontend_jury | frontend, panel | 45 | ~/workspace/custom-skills/platform_frontend_jury/SKILL.md<br>~/workspace/your_files/platform-skills/platform-frontend-jury-SKILL.md |
-| platform_laws | agent, backend, bot, edge, frontend, nats, panel, registry | 65 | ~/workspace/custom-skills/platform_laws/SKILL.md |
+| platform_laws | agent, backend, bot, edge, frontend, nats, panel, registry | 66 | ~/workspace/custom-skills/platform_laws/SKILL.md |
 | postgres_tenant_data | backend | 16 | ~/workspace/custom-skills/postgres_tenant_data/SKILL.md |
 | project_court_24h | agent, backend, bot, edge, frontend, nats, panel, registry | 15 | ~/workspace/custom-skills/project_court_24h/SKILL.md |
 | rtl_mobile_ux | bot, frontend, panel | 20 | ~/workspace/custom-skills/rtl_mobile_ux/SKILL.md |
@@ -92,7 +92,7 @@
 | shadcn_ui | frontend, panel | 37 | ~/workspace/custom-skills/shadcn_ui/SKILL.md |
 | tailwind_css_ui | frontend, panel | 19 | ~/workspace/custom-skills/tailwind_css_ui/SKILL.md |
 | telegram_bot_admin_panel | backend, bot, frontend, panel | 18 | ~/workspace/custom-skills/telegram_bot_admin_panel/SKILL.md |
-| telegram_bot_backend | backend, bot, panel | 165 | ~/workspace/custom-skills/telegram_bot_backend/SKILL.md |
+| telegram_bot_backend | backend, bot, panel | 166 | ~/workspace/custom-skills/telegram_bot_backend/SKILL.md |
 | telegram_bot_research_secretaries | agent, backend, bot, edge, frontend, nats, panel, registry | 24 | ~/workspace/custom-skills/telegram_bot_research_secretaries/SKILL.md |
 | telegram_text_button_jury | bot | 46 | ~/workspace/custom-skills/telegram_text_button_jury/SKILL.md |
 | verify_real_motion_in_generated_video — بیرون از پلتفرم: ویدیو/یوتیوب، بیرون از پلتفرم | registry | 0 | ~/workspace/custom-skills/verify_real_motion_in_generated_video/SKILL.md |
@@ -110,7 +110,7 @@
 | LAW-API-01 | One shared HTTP contract: timeouts, body caps, error shape, pagination | approved | backend_operations_reliability, go_service_architecture, platform_laws | backend, bot, frontend, panel | LAW-BACKUP-01, LAW-BOTUI-01, LAW-CACHE-01, LAW-CI-01, LAW-DAFTAR-01, LAW-EDGE-09, LAW-FE-DEMO-01, LAW-MONEY-01, LAW-NATS-02, LAW-NOSKIP-01, LAW-OBS-01, LAW-PANEL-01, LAW-QUEUE-01, LAW-RUN-01, LAW-SYNC-01, LAW-TENANT-01, LAW-TEST-01, LAW-TOKEN-01, LAW-WEBPROJ-02, LAW-WEBPROJ-08 |
 | LAW-BACKUP-01 | LAW-TENANT-01 | registered | backend_operations_reliability, backend_security_tenancy, postgres_tenant_data | backend, bot, frontend, panel | LAW-BOT-VPN-06, LAW-DAFTAR-01, LAW-NOSKIP-01, LAW-SYNC-01 |
 | LAW-BACKUP-02 | into the same region when it | registered | backend_operations_reliability, backend_security_tenancy, postgres_tenant_data | backend, bot, frontend, panel | LAW-BACKUP-01, LAW-BOTADMIN-01, LAW-DAFTAR-01, LAW-SYNC-01, LAW-TENANT-01 |
-| LAW-BASEPROG-01 | baseprog is shared by all the | approved | backend_operations_reliability, backend_security_tenancy, go_service_architecture, nats_contracts_acl, platform_laws | agent, backend, edge, nats, panel | LAW-API-01, LAW-CACHE-01, LAW-CATALOG-01, LAW-DRAWER-01, LAW-EDGE-09, LAW-GRAPH-01, LAW-NATS-01, LAW-NATS-03, LAW-NATS-08, LAW-NOSKIP-01, LAW-OBS-01, LAW-RUN-01, LAW-SYNC-01, LAW-TENANT-01, LAW-TOKEN-01 |
+| LAW-BASEPROG-01 | baseprog is shared by all the | approved | backend_operations_reliability, backend_security_tenancy, go_service_architecture, nats_contracts_acl, platform_laws | agent, backend, edge, nats, panel | LAW-API-01, LAW-CACHE-01, LAW-CATALOG-01, LAW-DRAWER-01, LAW-EDGE-09, LAW-GRAPH-01, LAW-NATS-01, LAW-NATS-03, LAW-NATS-08, LAW-NOSKIP-01, LAW-OBS-01, LAW-RUN-01, LAW-SYNC-01, LAW-TENANT-01, LAW-TGACC-10, LAW-TOKEN-01 |
 | LAW-BOT-ADS-01 | advertiser/publisher sides, hub-only approval | draft | platform_bot_jury, telegram_bot_backend | backend, bot |  |
 | LAW-BOT-ADS-02 | LAW-SIGN-01, LAW-MONEY-01 | draft | backend_security_tenancy, payments_wallet_ledger, platform_bot_jury, telegram_bot_backend | backend, bot | LAW-MONEY-01, LAW-PAY-01 |
 | LAW-BOT-ADS-03 | pay-per-member price×category×retention, free owner share | draft | payments_wallet_ledger, platform_bot_jury, telegram_bot_backend, telegram_text_button_jury | backend, bot | LAW-BOTUI-01, LAW-DIGITS-01, LAW-MONEY-01, LAW-PAY-01 |
@@ -339,15 +339,16 @@
 | LAW-TENANT-01 | this is its registration half), LAW-NOSKIP-01 | approved | backend_security_tenancy, nats_contracts_acl, postgres_tenant_data | backend, bot, frontend, nats | LAW-API-01, LAW-BACKUP-01, LAW-BASEPROG-01, LAW-CACHE-01, LAW-DAFTAR-01, LAW-FE-CACHE-01, LAW-FE-STATE-01, LAW-IDEMP-01, LAW-LEDGER-01, LAW-MIGRATE-01, LAW-MONEY-01, LAW-NOSKIP-01, LAW-OBS-01, LAW-PANEL-01, LAW-PAY-01, LAW-PRIVACY-01, LAW-RUN-01, LAW-SYNC-01, LAW-TEST-01, LAW-WEBPROJ-02, LAW-WEBPROJ-06 |
 | LAW-TENANT-02 | Queued cycle part 1: regional Dragonfly gateway built (amendment | registered | backend_security_tenancy, nats_contracts_acl, postgres_tenant_data | backend, bot, frontend, nats | LAW-AGENT-REG-01, LAW-BACKUP-01, LAW-BACKUP-02, LAW-CACHE-01, LAW-TENANT-01 |
 | LAW-TEST-01 | Two-tenant integration test on real Postgres, NATS and cache, per bot | approved | backend_security_tenancy, interaction_testing, platform_laws, postgres_tenant_data | backend, bot, frontend, panel | LAW-BOTUI-01, LAW-CACHE-01, LAW-CI-01, LAW-DIGITS-01, LAW-FE-A11Y-01, LAW-FE-CACHE-01, LAW-FE-CARD-01, LAW-FE-CONFIRM-01, LAW-FE-DEMO-01, LAW-FE-I18N-01, LAW-FE-PERF-01, LAW-FE-STATE-01, LAW-FRAUD-01, LAW-GRAPH-01, LAW-IDEMP-01, LAW-MONEY-01, LAW-NOSKIP-01, LAW-OBS-01, LAW-PANEL-01, LAW-PAY-01, LAW-PRIVACY-01, LAW-RUN-01, LAW-SIGN-01, LAW-SOURCE-01, LAW-SYNC-01, LAW-TENANT-01, LAW-WEBHOOK-01 |
-| LAW-TGACC-01 | Fixed account classes, ownership, isolation | registered | backend_security_tenancy, nats_contracts_acl, platform_laws, telegram_bot_backend | backend, bot, frontend, nats, panel |  |
-| LAW-TGACC-02 | Login secrets only pass through | registered | backend_security_tenancy, nats_contracts_acl, platform_laws, telegram_bot_backend | backend, bot, frontend, nats, panel |  |
-| LAW-TGACC-03 | Raw Telegram session never leaves tgagent | registered | backend_security_tenancy, nats_contracts_acl, platform_laws, telegram_bot_backend | backend, bot, frontend, nats, panel |  |
-| LAW-TGACC-04 | Session system: signed capability, chosen TTL, own key | registered | backend_security_tenancy, nats_contracts_acl, platform_laws, telegram_bot_backend | backend, bot, frontend, nats, panel |  |
-| LAW-TGACC-05 | Bounded actions, ready policies, easy use | registered | backend_security_tenancy, nats_contracts_acl, platform_laws, telegram_bot_backend | backend, bot, frontend, nats, panel | LAW-BOTADMIN-01 |
-| LAW-TGACC-06 | Flood, rate, health, quarantine | registered | backend_security_tenancy, nats_contracts_acl, platform_laws, telegram_bot_backend | backend, bot, frontend, nats, panel |  |
-| LAW-TGACC-07 | Daftar audit complete, no secret, no private text | registered | backend_security_tenancy, nats_contracts_acl, platform_laws, telegram_bot_backend | backend, bot, frontend, nats, panel |  |
-| LAW-TGACC-08 | Lifecycle and one-time panel redesign | registered | backend_security_tenancy, nats_contracts_acl, platform_laws, telegram_bot_backend | backend, bot, frontend, nats, panel |  |
-| LAW-TGACC-09 | Timed watch subscription, signed correlation code | registered | backend_security_tenancy, nats_contracts_acl, platform_laws, telegram_bot_backend | backend, bot, frontend, nats, panel |  |
+| LAW-TGACC-01 | Fixed account classes, ownership, isolation | registered | backend_security_tenancy, nats_contracts_acl, platform_laws, telegram_bot_backend | backend, bot, frontend, nats, panel | LAW-TGACC-10 |
+| LAW-TGACC-02 | Login secrets only pass through | registered | backend_security_tenancy, nats_contracts_acl, platform_laws, telegram_bot_backend | backend, bot, frontend, nats, panel | LAW-TGACC-10 |
+| LAW-TGACC-03 | Raw Telegram session never leaves baseprog tgaccounts | registered | backend_security_tenancy, nats_contracts_acl, platform_laws, telegram_bot_backend | backend, bot, frontend, nats, panel | LAW-TGACC-10 |
+| LAW-TGACC-04 | Session system: signed capability, chosen TTL, own key | registered | backend_security_tenancy, nats_contracts_acl, platform_laws, telegram_bot_backend | backend, bot, frontend, nats, panel | LAW-TGACC-10 |
+| LAW-TGACC-05 | Bounded actions, ready policies, easy use | registered | backend_security_tenancy, nats_contracts_acl, platform_laws, telegram_bot_backend | backend, bot, frontend, nats, panel | LAW-BOTADMIN-01, LAW-TGACC-10 |
+| LAW-TGACC-06 | Flood, rate, health, quarantine | registered | backend_security_tenancy, nats_contracts_acl, platform_laws, telegram_bot_backend | backend, bot, frontend, nats, panel | LAW-TGACC-10 |
+| LAW-TGACC-07 | Daftar audit complete, no secret, no private text | registered | backend_security_tenancy, nats_contracts_acl, platform_laws, telegram_bot_backend | backend, bot, frontend, nats, panel | LAW-TGACC-10 |
+| LAW-TGACC-08 | Lifecycle and one-time panel redesign | registered | backend_security_tenancy, nats_contracts_acl, platform_laws, telegram_bot_backend | backend, bot, frontend, nats, panel | LAW-TGACC-10 |
+| LAW-TGACC-09 | Timed watch subscription, signed correlation code | registered | backend_security_tenancy, nats_contracts_acl, platform_laws, telegram_bot_backend | backend, bot, frontend, nats, panel | LAW-TGACC-10 |
+| LAW-TGACC-10 | the accounts part belongs to baseprog, CreatorBot | registered | backend_security_tenancy, nats_contracts_acl, platform_laws, telegram_bot_backend | backend, bot, frontend, nats, panel | LAW-BASEPROG-01, LAW-TGACC-01, LAW-TGACC-03, LAW-TGACC-04, LAW-TGACC-08, LAW-TGACC-09 |
 | LAW-TOKEN-01 | Sealed secrets with envelope encryption, key_version and rotation | approved | backend_security_tenancy, telegram_bot_backend | backend, bot | LAW-API-01, LAW-BACKUP-01, LAW-BASEPROG-01, LAW-BOT-ANONCHAT-02, LAW-BOT-ANONCHAT-04, LAW-DAFTAR-01, LAW-EDGE-09, LAW-LEDGER-01, LAW-LEGACY-01, LAW-NATS-07, LAW-NIL-01, LAW-PRIVACY-01, LAW-SIGN-01 |
 | LAW-WEBHOOK-01 | Authenticated Telegram ingress: secret_token, explicit allowed_updates, update dedupe | approved | backend_security_tenancy, telegram_bot_backend | backend, bot, edge | LAW-BOTUI-01, LAW-CREATE-01, LAW-DIGITS-01, LAW-FE-A11Y-01, LAW-FE-CARD-01, LAW-FE-CONFIRM-01, LAW-FE-I18N-01, LAW-FE-PERF-01, LAW-FE-ROUTE-01, LAW-IDEMP-01, LAW-MONEY-01, LAW-NOSKIP-01, LAW-OBS-01, LAW-PANEL-01, LAW-PAY-01, LAW-PRIVACY-01, LAW-QUEUE-01, LAW-SOURCE-01, LAW-SYNC-01, LAW-TEST-01 |
 | LAW-WEBPROJ-01 | LAW-WEBPROJ-08 | approved | design_system, frontend_design_ux, frontend_performance, i18n_rtl, impeccable, inspo_references, interaction_testing, landingfolio_references, mobbin_references, motion_animation, open_ui_references, platform_frontend_jury, rtl_mobile_ux, shadcn, shadcn_ui, tailwind_css_ui, verify_web_prototype_on_phone, web_accessibility | backend, frontend, panel | LAW-NOSKIP-01 |
@@ -674,6 +675,7 @@
 - LAW-TEST-01 -> LAW-BOT-ADS-01: diff without a law reference and the ads exception turns red; legacy debt is
 - LAW-TEST-01 -> bot: diff without a law reference and the ads exception turns red; legacy debt is
 - LAW-TEST-01 -> registry: exception stays green.
+- LAW-TGACC-10 -> registry: tgagent are maintenance, not an exception to ownership.
 - LAW-WEBPROJ-05 -> registry: not popups (named Confirm/sheet exceptions only), no refresh or scroll
 
 ## ناسازگاری‌ها

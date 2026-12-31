@@ -432,6 +432,8 @@ def parse_laws(laws_dir):
         "LAW-TGACC-07": ["دفتر ثبت اکانت","account audit"],
         "LAW-TGACC-05": ["ارسال پیام اکانت","send from account","عضویت کانال","join channel","خروج از کانال","leave channel"],
         "LAW-TGACC-09": ["اشتراک تماشا","watch subscription","کد همبستگی","correlation code","تماشای کانال","channel watch","رویداد ناتس","nats event forwarding","تماشای 24 ساعته","24 hour watch"],
+        "LAW-TGACC-10": ["گرفتن اکانت","اجاره اکانت","اجاره اختصاصی اکانت","اجاره مدت‌دار اکانت","اکانت اختصاصی آنتی‌اسپم","آزادسازی اکانت","انقضای اجاره","تمدید اجاره","لغو اجاره","قرنطینه میان‌اجاره","سند اجاره امضاشده","مالکیت baseprog","مصرف‌کننده baseprog","داکیومنت نسخه‌دار استفاده","بازتأیید اجاره","واگذاری دوباره اکانت","telegram account lease","exclusive account lease","timed account lease","account leasing","lease grant","signed lease grant","lease expiry","lease renewal","lease release","lease revocation","lease epoch","fencing token","quarantine between leases","baseprog tgaccounts","account ownership","consuming project","versioned usage document","atomic allocation"],
+        "LAW-TGACC-08": ["پنل اکانت","پنل baseprog","چرخه عمر اکانت","account panel","baseprog-admin","account lifecycle","allocation state"],
         "LAW-NFT-01": ["نسخه محدود","سریال","limited edition","serial","nft"],
         "LAW-NFT-02": ["کمیسیون","معامله","commission","trade","nft"],
         "LAW-NFT-07": ["آپدیت دارندگان","پیام آپدیت","holder update","changelog","nft"],

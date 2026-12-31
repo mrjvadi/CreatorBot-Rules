@@ -111,12 +111,18 @@ proposal was made).
     the TONRate hook yet, and baseprog answering on the production
     bus is unproven, so the quote stays fail-closed in production
     until that proof exists.
-  - Telegram accounts: the owner rule that the Telegram-accounts
-    part lives inside baseprog is not yet an approved baseprog law
-    on its main branch, and CreatorBot still carries its own
-    tgagent. Blocker: the baseprog-side law and service must be
-    approved and built there first; then CreatorBot migrates to it
-    and removes the parallel copy under this propagation rule.
+  - Telegram accounts: owner decision and court 2026-12-31 approved
+    LAW-TGACC-10 — the accounts part belongs to baseprog, CreatorBot
+    only leases (exclusive or timed). Status: blocked, exact blocker:
+    baseprog main 76653b7 still has no approved account law, no
+    versioned usage document, no account service or lease contract,
+    and no mandatory per-consumer identity, ACL, TLS or
+    anti-replay (server credential optional, admin connects without
+    one), so real-session migration is forbidden
+    by the LAW-TGACC-10 interim gate. CreatorBot tgagent stays frozen
+    (security fixes only) until the baseprog side is approved, built
+    and on main; then CreatorBot migrates and deletes the parallel
+    copy under this propagation rule.
 
 ## LAW-TOKEN-01 — Customer API keys are hashed, shown once, fail-closed (amendment)
 
