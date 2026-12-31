@@ -426,6 +426,7 @@ def parse_laws(laws_dir):
                 if owner: exceptions.append((owner, line.strip()[:200]))
             i += 1
     LAW_KEYWORDS = {  # court 2026-12-30: owner fa search must reach the law
+        "LAW-ADS-LINK-01": ["لینک مشترک تبلیغات","لینک واحد کمپین","لینک درخواست عضویت","انتساب کلیک","intent کلیک","درخواست عضویت کانال","shared campaign link","one link per campaign","click intent","join request attribution","advertiser link"],
         "LAW-TGACC-01": ["اکانت تلگرامی","اکانت های تلگرامی","کلاس اکانت","tgagent","telegram account","account class"],
         "LAW-TGACC-02": ["راز ورود","api_hash","کد ورود","login secret","qr login"],
         "LAW-TGACC-03": ["سشن خام","raw session","سشن مهروموم","sealed session"],

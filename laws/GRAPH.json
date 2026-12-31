@@ -2381,12 +2381,109 @@
    "aliases": []
   },
   {
+   "id": "law:LAW-ADS-LINK-01",
+   "type": "law",
+   "name": "LAW-ADS-LINK-01",
+   "title": "One shared campaign link, attribution by signed click intent",
+   "status": "draft",
+   "sources": [
+    "~/workspace/custom-skills/platform_laws/LAWS-ADS.md#L9"
+   ],
+   "description": "One shared campaign link, attribution by signed click intent",
+   "keywords": [
+    "ads",
+    "advertiser link",
+    "advertiserlink",
+    "advertiser‌link",
+    "campaign",
+    "click intent",
+    "clickintent",
+    "click‌intent",
+    "intent کلیک",
+    "intentکلیک",
+    "intent‌کلیک",
+    "join request attribution",
+    "joinrequestattribution",
+    "join‌request‌attribution",
+    "nats",
+    "one link per campaign",
+    "onelinkpercampaign",
+    "one‌link‌per‌campaign",
+    "shared campaign link",
+    "sharedcampaignlink",
+    "shared‌campaign‌link",
+    "sign",
+    "signature",
+    "signed",
+    "signing",
+    "subject",
+    "امضا",
+    "انتساب کلیک",
+    "انتسابکلیک",
+    "انتساب‌کلیک",
+    "تبلیغات",
+    "درخواست عضویت کانال",
+    "درخواستعضویتکانال",
+    "درخواست‌عضویت‌کانال",
+    "رویداد امضاشده",
+    "رویدادامضاشده",
+    "رویداد‌امضاشده",
+    "لینک درخواست عضویت",
+    "لینک مشترک تبلیغات",
+    "لینک واحد کمپین",
+    "لینکدرخواستعضویت",
+    "لینکمشترکتبلیغات",
+    "لینکواحدکمپین",
+    "لینک‌درخواست‌عضویت",
+    "لینک‌مشترک‌تبلیغات",
+    "لینک‌واحد‌کمپین",
+    "کمپین"
+   ],
+   "primary_keywords": [
+    "advertiser link",
+    "advertiserlink",
+    "advertiser‌link",
+    "click intent",
+    "clickintent",
+    "click‌intent",
+    "intent کلیک",
+    "intentکلیک",
+    "intent‌کلیک",
+    "join request attribution",
+    "joinrequestattribution",
+    "join‌request‌attribution",
+    "one link per campaign",
+    "onelinkpercampaign",
+    "one‌link‌per‌campaign",
+    "shared campaign link",
+    "sharedcampaignlink",
+    "shared‌campaign‌link",
+    "انتساب کلیک",
+    "انتسابکلیک",
+    "انتساب‌کلیک",
+    "درخواست عضویت کانال",
+    "درخواستعضویتکانال",
+    "درخواست‌عضویت‌کانال",
+    "لینک درخواست عضویت",
+    "لینک مشترک تبلیغات",
+    "لینک واحد کمپین",
+    "لینکدرخواستعضویت",
+    "لینکمشترکتبلیغات",
+    "لینکواحدکمپین",
+    "لینک‌درخواست‌عضویت",
+    "لینک‌مشترک‌تبلیغات",
+    "لینک‌واحد‌کمپین"
+   ],
+   "aliases": []
+  },
+  {
    "id": "law:LAW-ADS-REG-01",
    "type": "law",
    "name": "LAW-ADS-REG-01",
    "title": "Counts in the",
    "status": "approved",
    "sources": [
+    "~/workspace/custom-skills/platform_laws/LAWS-ADS.md#L57",
     "~/workspace/custom-skills/platform_laws/LAWS-COURT-CYCLE8.md#L8",
     "~/workspace/custom-skills/platform_laws/LAWS-COURT-CYCLE8.md#L432",
     "~/workspace/custom-skills/platform_laws/LAWS-COURT-CYCLE8_BACKEND-DETAIL.md#L248"
@@ -5642,15 +5739,16 @@
    "id": "law:LAW-BOT-MEMBER-01",
    "type": "law",
    "name": "LAW-BOT-MEMBER-01",
-   "title": "member/requested/absent/unknown, unknown never passes",
+   "title": "LAW-BOT-MEMBER-02, LAW-BOT-MEMBER-06",
    "status": "admitted",
    "sources": [
+    "~/workspace/custom-skills/platform_laws/LAWS-ADS.md#L58",
     "~/workspace/custom-skills/platform_laws/LAWS-BOTS-COURT.md#L146",
     "~/workspace/custom-skills/platform_laws/LAWS-DETAIL-PERBOT-REGISTRY.md#L68"
    ],
-   "description": "member/requested/absent/unknown, unknown never passes;",
    "bot": "member",
-   "title_fa": "ممبر — member/requested/absent/unknown, unknown never passes",
+   "title_fa": "ممبر — LAW-BOT-MEMBER-02, LAW-BOT-MEMBER-06",
+   "description": "member/requested/absent/unknown, unknown never passes;",
    "keywords": [
     "channel",
     "member",
@@ -5662,40 +5760,39 @@
    ],
    "primary_keywords": [],
    "aliases": [
-    "ممبر — member/requested/absent/unknown, unknown never passes",
-    "ممبر‌—‌member/requested/absent/unknown,‌unknown‌never‌passes",
-    "ممبر—member/requested/absent/unknown,unknownneverpasses"
+    "ممبر — LAW-BOT-MEMBER-02, LAW-BOT-MEMBER-06",
+    "ممبر‌—‌LAW-BOT-MEMBER-02,‌LAW-BOT-MEMBER-06",
+    "ممبر—LAW-BOT-MEMBER-02,LAW-BOT-MEMBER-06"
    ]
   },
   {
    "id": "law:LAW-BOT-MEMBER-02",
    "type": "law",
    "name": "LAW-BOT-MEMBER-02",
-   "title": "channel only while bot is admin, loss/recovery = one message each",
+   "title": "LAW-BOT-MEMBER-06",
    "status": "admitted",
    "sources": [
+    "~/workspace/custom-skills/platform_laws/LAWS-ADS.md#L58",
     "~/workspace/custom-skills/platform_laws/LAWS-BOTS-COURT.md#L146",
     "~/workspace/custom-skills/platform_laws/LAWS-DETAIL-PERBOT-REGISTRY.md#L68"
    ],
-   "description": "channel only while bot is admin, loss/recovery = one message each;",
    "bot": "member",
-   "title_fa": "ممبر — channel only while bot is admin, loss/recovery = one message each",
+   "title_fa": "ممبر — LAW-BOT-MEMBER-06",
+   "description": "channel only while bot is admin, loss/recovery = one message each;",
    "keywords": [
     "channel",
     "member",
     "membership",
-    "text",
     "عضو",
     "عضویت",
-    "متن",
     "ممبر",
     "کانال"
    ],
    "primary_keywords": [],
    "aliases": [
-    "ممبر — channel only while bot is admin, loss/recovery = one message each",
-    "ممبر‌—‌channel‌only‌while‌bot‌is‌admin,‌loss/recovery‌=‌one‌message‌each",
-    "ممبر—channelonlywhilebotisadmin,loss/recovery=onemessageeach"
+    "ممبر — LAW-BOT-MEMBER-06",
+    "ممبر‌—‌LAW-BOT-MEMBER-06",
+    "ممبر—LAW-BOT-MEMBER-06"
    ]
   },
   {
@@ -5809,12 +5906,13 @@
    "title": "wiring, private-link attribution only for links the bot itself stored (group leak + forged manual-link attribu",
    "status": "admitted",
    "sources": [
+    "~/workspace/custom-skills/platform_laws/LAWS-ADS.md#L58",
     "~/workspace/custom-skills/platform_laws/LAWS-BOTS-COURT.md#L146",
     "~/workspace/custom-skills/platform_laws/LAWS-DETAIL-PERBOT-REGISTRY.md#L68"
    ],
-   "description": "wiring, private-link attribution only for links the bot itself stored (group leak + forged manual-link attribution P0 closed), rate cap on membership checks.",
    "bot": "member",
    "title_fa": "ممبر — wiring, private-link attribution only for links the bot itself stored (group leak + forged manual-link attribu",
+   "description": "wiring, private-link attribution only for links the bot itself stored (group leak + forged manual-link attribution P0 closed), rate cap on membership checks.",
    "keywords": [
     "channel",
     "member",
@@ -6526,33 +6624,41 @@
    "id": "law:LAW-BOT-PROMO-04",
    "type": "law",
    "name": "LAW-BOT-PROMO-04",
-   "title": "named invite attribution via member, views not counted as joins",
+   "title": "LAW-SIGN-01, LAW-NATS-09, LAW-FRAUD-01",
    "status": "admitted",
    "sources": [
+    "~/workspace/custom-skills/platform_laws/LAWS-ADS.md#L59",
     "~/workspace/custom-skills/platform_laws/LAWS-BOTS-COURT.md#L165",
     "~/workspace/custom-skills/platform_laws/LAWS-DETAIL-PERBOT-REGISTRY.md#L75"
    ],
-   "description": "named invite attribution via member, views not counted as joins;",
    "bot": "promo",
-   "title_fa": "تبلیغات مشتری — named invite attribution via member, views not counted as joins",
+   "title_fa": "تبلیغات مشتری — LAW-SIGN-01, LAW-NATS-09, LAW-FRAUD-01",
+   "description": "named invite attribution via member, views not counted as joins;",
    "keywords": [
-    "channel",
-    "member",
-    "membership",
+    "abuse",
+    "fraud",
+    "nats",
     "promo",
+    "sign",
+    "signature",
+    "signed",
+    "subject",
+    "امضا",
     "بنر",
     "تبلیغات مشتری",
     "تبلیغاتمشتری",
     "تبلیغات‌مشتری",
-    "عضویت",
-    "ممبر",
-    "کانال"
+    "تقلب",
+    "رویداد امضاشده",
+    "رویدادامضاشده",
+    "رویداد‌امضاشده",
+    "ضدتقلب"
    ],
    "primary_keywords": [],
    "aliases": [
-    "تبلیغات مشتری — named invite attribution via member, views not counted as joins",
-    "تبلیغاتمشتری—namedinviteattributionviamember,viewsnotcountedasjoins",
-    "تبلیغات‌مشتری‌—‌named‌invite‌attribution‌via‌member,‌views‌not‌counted‌as‌joins"
+    "تبلیغات مشتری — LAW-SIGN-01, LAW-NATS-09, LAW-FRAUD-01",
+    "تبلیغاتمشتری—LAW-SIGN-01,LAW-NATS-09,LAW-FRAUD-01",
+    "تبلیغات‌مشتری‌—‌LAW-SIGN-01,‌LAW-NATS-09,‌LAW-FRAUD-01"
    ]
   },
   {
@@ -9267,9 +9373,10 @@
    "id": "law:LAW-DAFTAR-01",
    "type": "law",
    "name": "LAW-DAFTAR-01",
-   "title": "Append-only registry with Head anchor, read identically by panel and Creator (amendment",
+   "title": "LAW-SYNC-01, LAW-NOSKIP-01",
    "status": "approved",
    "sources": [
+    "~/workspace/custom-skills/platform_laws/LAWS-ADS.md#L60",
     "~/workspace/custom-skills/platform_laws/LAWS-COURT-CYCLE1.md#L83",
     "~/workspace/custom-skills/platform_laws/LAWS-COURT-CYCLE1.md#L164",
     "~/workspace/custom-skills/platform_laws/LAWS-COURT-CYCLE1_BACKEND-DETAIL.md#L40",
@@ -9332,15 +9439,8 @@
    "description": ", LAW-IDEMP-01 and LAW-FRAUD-01 — Audit before money, idempotency fingerprint on every panel money action, panel action caps (amendment)",
    "keywords": [
     "daftar",
-    "dashboard",
-    "dist",
-    "panel",
-    "panel dist",
-    "paneldist",
-    "panel‌dist",
     "registry",
-    "دفترخانه",
-    "پنل"
+    "دفترخانه"
    ],
    "primary_keywords": [],
    "aliases": []
@@ -10200,6 +10300,7 @@
    "title": "Anti-fraud caps and risk limits on money, ads and referral paths",
    "status": "approved",
    "sources": [
+    "~/workspace/custom-skills/platform_laws/LAWS-ADS.md#L59",
     "~/workspace/custom-skills/platform_laws/LAWS-COURT-CYCLE2.md#L17",
     "~/workspace/custom-skills/platform_laws/LAWS-COURT-CYCLE2.md#L113",
     "~/workspace/custom-skills/platform_laws/LAWS-COURT-CYCLE4.md#L116",
@@ -10577,9 +10678,10 @@
    "id": "law:LAW-IDEMP-01",
    "type": "law",
    "name": "LAW-IDEMP-01",
-   "title": "Idempotent money and build effects, one key, same result on repeat",
+   "title": "LAW-DAFTAR-01, LAW-SYNC-01, LAW-NOSKIP-01",
    "status": "approved",
    "sources": [
+    "~/workspace/custom-skills/platform_laws/LAWS-ADS.md#L60",
     "~/workspace/custom-skills/platform_laws/LAWS-COURT-CYCLE1.md#L47",
     "~/workspace/custom-skills/platform_laws/LAWS-COURT-CYCLE1.md#L189",
     "~/workspace/custom-skills/platform_laws/LAWS-COURT-CYCLE1.md#L387",
@@ -10624,23 +10726,11 @@
    ],
    "description": "and LAW-FRAUD-01 — Idempotency fingerprint; refunded keys never re-execute; caps reserved at order creation (amendment)",
    "keywords": [
-    "aes",
-    "encryption",
+    "daftar",
     "idempotency",
-    "money",
-    "payment",
-    "price",
-    "sales",
-    "secret",
-    "token",
-    "توکن",
+    "registry",
     "تکراری",
-    "رمزنگاری",
-    "فروش",
-    "قیمت",
-    "پرداخت",
-    "پول",
-    "کلید",
+    "دفترخانه",
     "یک بار اثر",
     "یکبار اثر",
     "یک‌بار اثر",
@@ -10852,6 +10942,7 @@
    "status": "registered",
    "sources": [
     "~/workspace/custom-skills/platform_laws/LAWS-ADS.md#L4",
+    "~/workspace/custom-skills/platform_laws/LAWS-ADS.md#L57",
     "~/workspace/custom-skills/platform_laws/LAWS-BOTS-COURT.md#L3",
     "~/workspace/custom-skills/platform_laws/LAWS-BOTS-COURT.md#L40",
     "~/workspace/custom-skills/platform_laws/LAWS-CATALOG.md#L3",
@@ -11252,9 +11343,10 @@
    "id": "law:LAW-NATS-09",
    "type": "law",
    "name": "LAW-NATS-09",
-   "title": "Every NATS message is a signed envelope",
+   "title": "LAW-FRAUD-01",
    "status": "approved",
    "sources": [
+    "~/workspace/custom-skills/platform_laws/LAWS-ADS.md#L59",
     "~/workspace/custom-skills/platform_laws/LAWS-NATS.md#L141",
     "~/workspace/custom-skills/platform_laws/LAWS-NATS.md#L196",
     "~/workspace/custom-skills/platform_laws/LAWS-SECRETARIES.md#L87",
@@ -11262,6 +11354,7 @@
    ],
    "description": "Every NATS message is a signed envelope; static bearer and shared secret forbidden for money/admin",
    "keywords": [
+    "abuse",
     "acl ناتس",
     "aclناتس",
     "acl‌ناتس",
@@ -11272,6 +11365,7 @@
     "ed25519",
     "expiry",
     "forge",
+    "fraud",
     "nats",
     "nats acl",
     "natsacl",
@@ -11284,20 +11378,15 @@
     "per-servicekey",
     "per-service‌key",
     "replay",
-    "secret",
     "servicekey",
-    "sign",
-    "signature",
     "signed",
     "signed envelope",
     "signedenvelope",
     "signed‌envelope",
-    "signing",
     "static bearer",
     "staticbearer",
     "static‌bearer",
     "subject",
-    "text",
     "امضا",
     "امضای ناتس",
     "امضای هر پیام",
@@ -11309,17 +11398,14 @@
     "انقضایپیام",
     "انقضای‌پیام",
     "بازپخش",
+    "تقلب",
     "جعل پیام",
     "جعلپیام",
     "جعل‌پیام",
-    "راز",
     "راز مشترک ممنوع",
     "رازمشترکممنوع",
     "راز‌مشترک‌ممنوع",
-    "رویداد امضاشده",
-    "رویدادامضاشده",
-    "رویداد‌امضاشده",
-    "متن",
+    "ضدتقلب",
     "هویت هر instance",
     "هویتهرinstance",
     "هویت‌هر‌instance",
@@ -11692,6 +11778,7 @@
    "title": "no gap: everything seen goes to court, which decides where it belongs/connects/is needed and",
    "status": "approved",
    "sources": [
+    "~/workspace/custom-skills/platform_laws/LAWS-ADS.md#L60",
     "~/workspace/custom-skills/platform_laws/LAWS-AGENT.md#L6",
     "~/workspace/custom-skills/platform_laws/LAWS-AGENT.md#L306",
     "~/workspace/custom-skills/platform_laws/LAWS-BOTS-COURT.md#L12",
@@ -12193,9 +12280,10 @@
    "id": "law:LAW-PAY-01",
    "type": "law",
    "name": "LAW-PAY-01",
-   "title": "shared `kit/payments` +",
+   "title": "LAW-ADS-REG-01",
    "status": "approved",
    "sources": [
+    "~/workspace/custom-skills/platform_laws/LAWS-ADS.md#L57",
     "~/workspace/custom-skills/platform_laws/LAWS-BOTS-COURT.md#L4",
     "~/workspace/custom-skills/platform_laws/LAWS-BOTS-COURT.md#L50",
     "~/workspace/custom-skills/platform_laws/LAWS-BOTS-COURT.md#L405",
@@ -12274,16 +12362,20 @@
    ],
    "description": "and LAW-MONEY-01 — Payment confirmation checks amount and reference; Stars gate fail-closed; digital-shop money model explicit (amendment)",
    "keywords": [
+    "ads",
     "botpay",
+    "campaign",
     "kit/payments",
     "money",
     "payment",
     "price",
     "sales",
+    "تبلیغات",
     "فروش",
     "قیمت",
     "پرداخت",
-    "پول"
+    "پول",
+    "کمپین"
    ],
    "primary_keywords": [
     "botpay",
@@ -13613,9 +13705,10 @@
    "id": "law:LAW-SIGN-01",
    "type": "law",
    "name": "LAW-SIGN-01",
-   "title": "Signed commands and money events with per-instance keys",
+   "title": "LAW-NATS-09, LAW-FRAUD-01",
    "status": "approved",
    "sources": [
+    "~/workspace/custom-skills/platform_laws/LAWS-ADS.md#L59",
     "~/workspace/custom-skills/platform_laws/LAWS-COURT-CYCLE1.md#L110",
     "~/workspace/custom-skills/platform_laws/LAWS-COURT-CYCLE1_BACKEND-DETAIL.md#L40",
     "~/workspace/custom-skills/platform_laws/LAWS-COURT-CYCLE1_BACKEND-DETAIL.md#L52",
@@ -13650,11 +13743,9 @@
    ],
    "description": "Identity on both ends of every connection, no derived shared secret (amendment)",
    "keywords": [
-    "money",
+    "abuse",
+    "fraud",
     "nats",
-    "payment",
-    "price",
-    "sales",
     "security",
     "shared secret",
     "sharedsecret",
@@ -13666,16 +13757,14 @@
     "subject",
     "امضا",
     "امنیت",
+    "تقلب",
     "راز مشترک",
     "رازمشترک",
     "راز‌مشترک",
     "رویداد امضاشده",
     "رویدادامضاشده",
     "رویداد‌امضاشده",
-    "فروش",
-    "قیمت",
-    "پرداخت",
-    "پول"
+    "ضدتقلب"
    ],
    "primary_keywords": [
     "security",
@@ -13807,9 +13896,10 @@
    "id": "law:LAW-SYNC-01",
    "type": "law",
    "name": "LAW-SYNC-01",
-   "title": "Correction",
+   "title": "LAW-NOSKIP-01",
    "status": "registered",
    "sources": [
+    "~/workspace/custom-skills/platform_laws/LAWS-ADS.md#L60",
     "~/workspace/custom-skills/platform_laws/LAWS-AGENT.md#L294",
     "~/workspace/custom-skills/platform_laws/LAWS-AGENT.md#L307",
     "~/workspace/custom-skills/platform_laws/LAWS-BOTS-COURT.md#L11",
@@ -25943,6 +26033,90 @@
    "note": ""
   },
   {
+   "from": "law:LAW-ADS-LINK-01",
+   "to": "law:LAW-ADS-REG-01",
+   "type": "law_law",
+   "note": "cross-reference"
+  },
+  {
+   "from": "law:LAW-ADS-LINK-01",
+   "to": "law:LAW-BOT-MEMBER-01",
+   "type": "law_law",
+   "note": "cross-reference"
+  },
+  {
+   "from": "law:LAW-ADS-LINK-01",
+   "to": "law:LAW-BOT-MEMBER-02",
+   "type": "law_law",
+   "note": "cross-reference"
+  },
+  {
+   "from": "law:LAW-ADS-LINK-01",
+   "to": "law:LAW-BOT-MEMBER-06",
+   "type": "law_law",
+   "note": "cross-reference"
+  },
+  {
+   "from": "law:LAW-ADS-LINK-01",
+   "to": "law:LAW-BOT-PROMO-04",
+   "type": "law_law",
+   "note": "cross-reference"
+  },
+  {
+   "from": "law:LAW-ADS-LINK-01",
+   "to": "law:LAW-DAFTAR-01",
+   "type": "law_law",
+   "note": "cross-reference"
+  },
+  {
+   "from": "law:LAW-ADS-LINK-01",
+   "to": "law:LAW-FRAUD-01",
+   "type": "law_law",
+   "note": "cross-reference"
+  },
+  {
+   "from": "law:LAW-ADS-LINK-01",
+   "to": "law:LAW-IDEMP-01",
+   "type": "law_law",
+   "note": "cross-reference"
+  },
+  {
+   "from": "law:LAW-ADS-LINK-01",
+   "to": "law:LAW-MONEY-01",
+   "type": "law_law",
+   "note": "cross-reference"
+  },
+  {
+   "from": "law:LAW-ADS-LINK-01",
+   "to": "law:LAW-NATS-09",
+   "type": "law_law",
+   "note": "cross-reference"
+  },
+  {
+   "from": "law:LAW-ADS-LINK-01",
+   "to": "law:LAW-NOSKIP-01",
+   "type": "law_law",
+   "note": "cross-reference"
+  },
+  {
+   "from": "law:LAW-ADS-LINK-01",
+   "to": "law:LAW-PAY-01",
+   "type": "law_law",
+   "note": "cross-reference"
+  },
+  {
+   "from": "law:LAW-ADS-LINK-01",
+   "to": "law:LAW-SIGN-01",
+   "type": "law_law",
+   "note": "cross-reference"
+  },
+  {
+   "from": "law:LAW-ADS-LINK-01",
+   "to": "law:LAW-SYNC-01",
+   "type": "law_law",
+   "note": "cross-reference"
+  },
+  {
    "from": "law:LAW-ADS-REG-01",
    "to": "law:LAW-ADS-01",
    "type": "law_law",
@@ -27181,6 +27355,12 @@
   {
    "from": "law:LAW-BOT-PROMO-04",
    "to": "law:LAW-MONEY-01",
+   "type": "law_law",
+   "note": "governing platform law"
+  },
+  {
+   "from": "law:LAW-BOT-PROMO-04",
+   "to": "law:LAW-SYNC-01",
    "type": "law_law",
    "note": "governing platform law"
   },
@@ -30917,6 +31097,30 @@
    "note": ""
   },
   {
+   "from": "law:LAW-ADS-LINK-01",
+   "to": "section:backend",
+   "type": "law_section",
+   "note": ""
+  },
+  {
+   "from": "law:LAW-ADS-LINK-01",
+   "to": "section:bot",
+   "type": "law_section",
+   "note": ""
+  },
+  {
+   "from": "law:LAW-ADS-LINK-01",
+   "to": "section:frontend",
+   "type": "law_section",
+   "note": ""
+  },
+  {
+   "from": "law:LAW-ADS-LINK-01",
+   "to": "section:panel",
+   "type": "law_section",
+   "note": ""
+  },
+  {
    "from": "law:LAW-ADS-REG-01",
    "to": "section:backend",
    "type": "law_section",
@@ -32341,6 +32545,12 @@
   {
    "from": "law:LAW-BOT-PROMO-04",
    "to": "section:bot",
+   "type": "law_section",
+   "note": ""
+  },
+  {
+   "from": "law:LAW-BOT-PROMO-04",
+   "to": "section:nats",
    "type": "law_section",
    "note": ""
   },
@@ -36131,6 +36341,24 @@
    "note": ""
   },
   {
+   "from": "law:LAW-ADS-LINK-01",
+   "to": "skill:backend_security_tenancy",
+   "type": "law_skill",
+   "note": ""
+  },
+  {
+   "from": "law:LAW-ADS-LINK-01",
+   "to": "skill:payments_wallet_ledger",
+   "type": "law_skill",
+   "note": ""
+  },
+  {
+   "from": "law:LAW-ADS-LINK-01",
+   "to": "skill:telegram_bot_backend",
+   "type": "law_skill",
+   "note": ""
+  },
+  {
    "from": "law:LAW-ADS-REG-01",
    "to": "skill:backend_security_tenancy",
    "type": "law_skill",
@@ -38143,6 +38371,18 @@
   {
    "from": "law:LAW-BOT-PROMO-04",
    "to": "skill:backend_security_tenancy",
+   "type": "law_skill",
+   "note": "bot law subject"
+  },
+  {
+   "from": "law:LAW-BOT-PROMO-04",
+   "to": "skill:go_service_architecture",
+   "type": "law_skill",
+   "note": "bot law subject"
+  },
+  {
+   "from": "law:LAW-BOT-PROMO-04",
+   "to": "skill:nats_contracts_acl",
    "type": "law_skill",
    "note": "bot law subject"
   },
@@ -45669,13 +45909,13 @@
   "ops": []
  },
  "counts": {
-  "nodes": 458,
-  "edges": 4254,
+  "nodes": 459,
+  "edges": 4279,
   "nodes_by_type": {
    "bot": 18,
    "court": 7,
    "idea": 20,
-   "law": 259,
+   "law": 260,
    "report": 58,
    "section": 8,
    "skill": 38,
@@ -45692,9 +45932,9 @@
    "exception": 39,
    "idea_law": 58,
    "law_bot": 127,
-   "law_law": 825,
-   "law_section": 870,
-   "law_skill": 1189,
+   "law_law": 840,
+   "law_section": 875,
+   "law_skill": 1194,
    "report_law": 161,
    "skill_mentions_skill": 22,
    "skill_section": 99,
