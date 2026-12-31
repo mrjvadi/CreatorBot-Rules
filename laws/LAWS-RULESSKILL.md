@@ -495,7 +495,7 @@ Full evidence per bot lives in the stage report parts named in the last column.
 | Member bot | conditional, sale closed | 11-1 | live NATS and per-instance identity, double count after crash | part-existing-pvme-fa.md |
 | Promo bot | conditional, sale closed | 9-3 | platform helper and premium external levels without own law, popup forms | part-existing-pvme-fa.md |
 | Uploader bot | conditional, sale closed | 8-4 | paneldev demo token in product tree, payment callback signature law, oversized files | part-existing-pvme-fa.md |
-| VPN bot | conditional with open security P0, sale closed | 7-5 | insecure TLS and http without written exception, public subscription token, api token without law | part-existing-pvme-fa.md |
+| VPN bot | conditional, sale closed | 7-5 | LAW-BOT-VPN-08 written TLS/http exception with pin, SSRF guard, token hash+sealed applied 2026-12-31; live panel approval C-VPNLIVE, panel dist, full clean test run C-VPNTEST, api token law remain | part-existing-pvme-fa.md |
 | Channel-post bot | law approved, sale closed | 10-2 | code outside official repositories, unsigned callback, in-memory store | part-group-a-fa.md |
 | Paid-subscription bot | law approved, sale closed | 9-3 | code outside official repositories, no product schema | part-group-a-fa.md |
 | Giveaway bot | law approved, sale and network demo closed | 10-2 | code outside official repositories, panel cookie and CSRF, legal review open | part-group-a-fa.md |

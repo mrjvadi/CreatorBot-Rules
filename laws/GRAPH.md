@@ -4,8 +4,8 @@
 برای هر پروژه دوباره اضافه نمی‌شود. بازسازی: `python3 graph_build.py` —
 بررسی ناسازگاری: `python3 graph_build.py --check`
 
-- گره‌ها: 516 (skill: 38، قانون: 317، دادگاه: 7، بخش: 8، ربات: 18، وب: 0، ارجاع: 0، فناوری: 50، ایده: 20، نوع گزارش: 58)
-- یال‌ها: 5248 (bot_bot: 58، bot_governing_law: 398، bot_related_law: 58، bot_section: 108، bot_skill: 249، court_section: 27، court_skill: 7، exception: 55، idea_law: 58، law_bot: 127، law_law: 845، law_section: 1117، law_skill: 1738، report_law: 161، skill_mentions_skill: 22، skill_section: 99، technology_law: 121)
+- گره‌ها: 517 (skill: 38، قانون: 318، دادگاه: 7، بخش: 8، ربات: 18، وب: 0، ارجاع: 0، فناوری: 50، ایده: 20، نوع گزارش: 58)
+- یال‌ها: 5258 (bot_bot: 58، bot_governing_law: 398، bot_related_law: 58، bot_section: 108، bot_skill: 249، court_section: 27، court_skill: 7، exception: 56، idea_law: 58، law_bot: 128، law_law: 846، law_section: 1119، law_skill: 1743، report_law: 161، skill_mentions_skill: 22، skill_section: 99، technology_law: 121)
 - منابع: `~/workspace/custom-skills`، `~/workspace/your_files/platform-skills`، `~/workspace/custom-skills/platform_laws/LAWS*.md`
 
 ## بخش‌ها
@@ -13,8 +13,8 @@
 | بخش | skillها | قانون‌ها |
 |---|---|---|
 | عامل (agent) | 7 | 58 |
-| بک‌اند (backend) | 14 | 280 |
-| ربات (bot) | 12 | 260 |
+| بک‌اند (backend) | 14 | 281 |
+| ربات (bot) | 12 | 261 |
 | لبه (edge) | 6 | 59 |
 | فرانت‌اند (frontend) | 22 | 156 |
 | ناتس (nats) | 7 | 93 |
@@ -53,15 +53,15 @@
 | pvme | پی‌وی من | 8 | admitted | botpay.plan.get, kit.payments.open, svc.v1.pvme.relay | relay, owner-console, mini-app, labels, search | C-CACHE, C-PANELDIST, C-PRICE, C-RLS, C-SIGN, C-WIRE | Q56-Q60 (5 pages) |
 | shop-support | فروشگاه و پشتیبانی | 7 | admitted | botpay.plan.get, kit.payments.open, shop.order.created, shop.order.paid, shop.ticket.opened |  | C-CACHE, C-PANELDIST, C-PRICE, C-RLS, C-SHOPBASE, C-SHOPENC, C-SIGN, C-WIRE | Q42-Q49 (8 pages) |
 | uploader | آپلودر | 6 | admitted | svc.v1.ads.instance, svc.v1.creator.catalog, svc.v1.member.check | file-codes, guardian-gate, customer-sales-kit-payments | C-CACHE, C-PANELDIST, C-PRICE, C-RLS, C-SIGN, C-UPBACKUP, C-WIRE | P1-P27 (27 pages) |
-| vpn | فروش VPN | 7 | admitted | svc.v1.ads.instance, svc.v1.creator.catalog | panel-sales, customer-sales-kit-payments, renewal | C-CACHE, C-PANELDIST, C-PRICE, C-RLS, C-SIGN, C-VPNLIVE, C-VPNTEST, C-WIRE | P64-P89 (26 pages) |
+| vpn | فروش VPN | 8 | admitted | svc.v1.ads.instance, svc.v1.creator.catalog | panel-sales, customer-sales-kit-payments, renewal | C-CACHE, C-PANELDIST, C-PRICE, C-RLS, C-SIGN, C-VPNLIVE, C-VPNTEST, C-WIRE | P64-P89 (26 pages) |
 | wallet | کیف پول | 7 | draft | wallet.limits, botpay.plan.get | ledger, topup, withdraw, p2p, debit-message | C-DEBIT | web topup+history |
 
 ## skillها
 
 | skill | بخش‌ها | قانون‌ها | منبع |
 |---|---|---|---|
-| backend_operations_reliability | agent, backend, edge | 40 | ~/workspace/custom-skills/backend_operations_reliability/SKILL.md |
-| backend_security_tenancy | agent, backend, edge, nats | 101 | ~/workspace/custom-skills/backend_security_tenancy/SKILL.md |
+| backend_operations_reliability | agent, backend, edge | 41 | ~/workspace/custom-skills/backend_operations_reliability/SKILL.md |
+| backend_security_tenancy | agent, backend, edge, nats | 102 | ~/workspace/custom-skills/backend_security_tenancy/SKILL.md |
 | batch_external_downloads |  | 0 | ~/workspace/custom-skills/batch_external_downloads/SKILL.md |
 | code_graph | backend, registry | 7 | ~/workspace/custom-skills/code_graph/SKILL.md |
 | design_system | frontend, panel | 44 | ~/workspace/custom-skills/design_system/SKILL.md |
@@ -79,9 +79,9 @@
 | motion_animation | frontend, panel | 44 | ~/workspace/custom-skills/motion_animation/SKILL.md |
 | nats_contracts_acl | agent, backend, nats | 43 | ~/workspace/custom-skills/nats_contracts_acl/SKILL.md |
 | open_ui_references | frontend, panel | 45 | ~/workspace/custom-skills/open_ui_references/SKILL.md |
-| payments_wallet_ledger | backend, bot | 69 | ~/workspace/custom-skills/payments_wallet_ledger/SKILL.md |
+| payments_wallet_ledger | backend, bot | 70 | ~/workspace/custom-skills/payments_wallet_ledger/SKILL.md |
 | platform_backend_jury | agent, backend, edge, nats | 2 | ~/workspace/custom-skills/platform_backend_jury/SKILL.md<br>~/workspace/your_files/platform-skills/platform-backend-jury-SKILL.md |
-| platform_bot_jury | bot, panel | 140 | ~/workspace/custom-skills/platform_bot_jury/SKILL.md<br>~/workspace/your_files/platform-skills/platform-bot-jury-SKILL.md |
+| platform_bot_jury | bot, panel | 141 | ~/workspace/custom-skills/platform_bot_jury/SKILL.md<br>~/workspace/your_files/platform-skills/platform-bot-jury-SKILL.md |
 | platform_cache_gateway | backend, bot | 6 | ~/workspace/your_files/platform-skills/platform-cache-gateway-SKILL.md |
 | platform_frontend_jury | frontend, panel | 72 | ~/workspace/custom-skills/platform_frontend_jury/SKILL.md<br>~/workspace/your_files/platform-skills/platform-frontend-jury-SKILL.md |
 | platform_laws | agent, backend, bot, edge, frontend, nats, panel, registry | 100 | ~/workspace/custom-skills/platform_laws/SKILL.md |
@@ -92,7 +92,7 @@
 | shadcn_ui | frontend, panel | 62 | ~/workspace/custom-skills/shadcn_ui/SKILL.md |
 | tailwind_css_ui | frontend, panel | 44 | ~/workspace/custom-skills/tailwind_css_ui/SKILL.md |
 | telegram_bot_admin_panel | backend, bot, frontend, panel | 18 | ~/workspace/custom-skills/telegram_bot_admin_panel/SKILL.md |
-| telegram_bot_backend | backend, bot, panel | 169 | ~/workspace/custom-skills/telegram_bot_backend/SKILL.md |
+| telegram_bot_backend | backend, bot, panel | 170 | ~/workspace/custom-skills/telegram_bot_backend/SKILL.md |
 | telegram_bot_research_secretaries | agent, backend, bot, edge, frontend, nats, panel, registry | 40 | ~/workspace/custom-skills/telegram_bot_research_secretaries/SKILL.md |
 | telegram_text_button_jury | bot | 46 | ~/workspace/custom-skills/telegram_text_button_jury/SKILL.md |
 | verify_real_motion_in_generated_video — بیرون از پلتفرم: ویدیو/یوتیوب، بیرون از پلتفرم | registry | 0 | ~/workspace/custom-skills/verify_real_motion_in_generated_video/SKILL.md |
@@ -231,7 +231,8 @@
 | LAW-BOT-VPN-04 | wallet never negative, audited admin money, own sales kit | admitted | payments_wallet_ledger, platform_bot_jury, telegram_bot_backend | backend, bot | LAW-MONEY-01, LAW-PAY-01 |
 | LAW-BOT-VPN-05 | my-services renew/extra/location, reminders, grace removal | admitted | platform_bot_jury, telegram_bot_backend | backend, bot |  |
 | LAW-BOT-VPN-06 | backup restore empty-store only, allow-list tables/columns (foreign table e.g | admitted | backend_operations_reliability, backend_security_tenancy, platform_bot_jury, platform_frontend_jury, postgres_tenant_data, shadcn_ui, telegram_bot_backend | backend, bot, frontend, panel | LAW-DIGITS-01, LAW-PANEL-01, LAW-TENANT-01 |
-| LAW-BOT-VPN-07 | wiring signed ads.view only | admitted | backend_security_tenancy, go_service_architecture, nats_contracts_acl, payments_wallet_ledger, platform_bot_jury, telegram_bot_backend | backend, bot, nats | LAW-MONEY-01, LAW-PAY-01, LAW-SYNC-01 |
+| LAW-BOT-VPN-07 | wiring signed ads.view only | admitted | backend_security_tenancy, go_service_architecture, nats_contracts_acl, payments_wallet_ledger, platform_bot_jury, telegram_bot_backend | backend, bot, nats | LAW-MONEY-01, LAW-SYNC-01 |
+| LAW-BOT-VPN-08 | پنل واقعی مشتری، استثنای TLS و http، SSRF، توکن اشتراک و هویت نمونه — Real customer panels, TLS/http exception | admitted | backend_operations_reliability, backend_security_tenancy, payments_wallet_ledger, platform_bot_jury, telegram_bot_backend | backend, bot | LAW-MONEY-01, LAW-PAY-01 |
 | LAW-BOT-WALLET-01 | ledger only money truth, user balance never negative | draft | payments_wallet_ledger, platform_bot_jury, telegram_bot_backend | backend, bot | LAW-MONEY-01, LAW-PAY-01 |
 | LAW-BOT-WALLET-02 | only outside-money accounts may go negative, treasury cap undecided | draft | backend_security_tenancy, payments_wallet_ledger, platform_bot_jury, telegram_bot_backend | backend, bot | LAW-MONEY-01, LAW-PAY-01 |
 | LAW-BOT-WALLET-03 | debit policy per service, bot roles refused on money subjects, legacy pay.* gap | draft | payments_wallet_ledger, platform_bot_jury, telegram_bot_backend | backend, bot | LAW-MONEY-01, LAW-PAY-01 |
@@ -688,6 +689,7 @@
 | LAW-BOT-VPN-05 | law_bot | فروش VPN |  |  |
 | LAW-BOT-VPN-06 | law_bot | فروش VPN |  |  |
 | LAW-BOT-VPN-07 | law_bot | فروش VPN |  |  |
+| LAW-BOT-VPN-08 | law_bot | فروش VPN |  |  |
 | LAW-BOT-WALLET-01 | law_bot | کیف پول |  |  |
 | LAW-BOT-WALLET-02 | law_bot | کیف پول |  |  |
 | LAW-BOT-WALLET-03 | law_bot | کیف پول |  |  |
@@ -705,6 +707,7 @@
 - LAW-API-01 -> LAW-BOT-ADS-01: URLs require https or a named local exception with a startup warning; ads
 - LAW-API-01 -> bot: URLs require https or a named local exception with a startup warning; ads
 - LAW-API-01 -> registry: law reference and the advertising exception; old debt is counted in a
+- LAW-BOT-VPN-08 -> registry: - Keywords: استثنای TLS پنل مشتری، گواهی خودامضا، pin اثر انگشت، SSRF مقصد داخلی، توکن اشتراک hash sealed، هویت نمونه VPN | customer panel TLS exception, self-signed certificate pin, SSRF internal des
 - LAW-BOTADMIN-01 -> registry: silence is not an exception. Always: dashboard stats (user, message
 - LAW-CACHE-01 -> registry: written exception for separate instances stay owner decisions; the
 - LAW-CI-01 -> registry: each: upgrade, archive, or reasoned exception; no web stays verdictless.

@@ -1,6 +1,6 @@
 # ربات‌ها و skillها — جزئیات گراف مرکزی
 
-18 ربات و 38 skill در گراف مرکزی (516 گره، 5248 یال). خروجی GRAPH.json؛ نمایه کوتاه در GRAPH.md است.
+18 ربات و 38 skill در گراف مرکزی (517 گره، 5258 یال). خروجی GRAPH.json؛ نمایه کوتاه در GRAPH.md است.
 
 ## ربات‌ها
 
@@ -22,7 +22,7 @@
 | pvme | پی‌وی من | 8 | admitted |
 | shop-support | فروشگاه و پشتیبانی | 7 | admitted |
 | uploader | آپلودر | 6 | admitted |
-| vpn | فروش VPN | 7 | admitted |
+| vpn | فروش VPN | 8 | admitted |
 | wallet | کیف پول | 7 | draft |
 
 ## skillها

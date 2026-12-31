@@ -1496,7 +1496,7 @@
     "کانفیگ"
    ],
    "law_prefix": "LAW-BOT-VPN",
-   "law_count": 7,
+   "law_count": 8,
    "status": "admitted",
    "related_bots": [
     "creator",
@@ -3526,8 +3526,8 @@
    "title": "credit is not money, pack sale disabled",
    "status": "admitted",
    "sources": [
-    "~/workspace/custom-skills/platform_laws/LAWS-BOTS-COURT.md#L316",
-    "~/workspace/custom-skills/platform_laws/LAWS-DETAIL-PERBOT-REGISTRY.md#L141"
+    "~/workspace/custom-skills/platform_laws/LAWS-BOTS-COURT.md#L324",
+    "~/workspace/custom-skills/platform_laws/LAWS-DETAIL-PERBOT-REGISTRY.md#L143"
    ],
    "description": "credit is not money, pack sale disabled;",
    "bot": "ai-credit",
@@ -3571,8 +3571,8 @@
    "title": "three tiers never convertible, free = light only",
    "status": "admitted",
    "sources": [
-    "~/workspace/custom-skills/platform_laws/LAWS-BOTS-COURT.md#L316",
-    "~/workspace/custom-skills/platform_laws/LAWS-DETAIL-PERBOT-REGISTRY.md#L141"
+    "~/workspace/custom-skills/platform_laws/LAWS-BOTS-COURT.md#L324",
+    "~/workspace/custom-skills/platform_laws/LAWS-DETAIL-PERBOT-REGISTRY.md#L143"
    ],
    "description": "three tiers never convertible, free = light only;",
    "bot": "ai-credit",
@@ -3608,8 +3608,8 @@
    "title": "reserve-before-call, idempotent settle/refund, 90-day expiry, persistent local ledger (atomic JSON snapshot 06",
    "status": "admitted",
    "sources": [
-    "~/workspace/custom-skills/platform_laws/LAWS-BOTS-COURT.md#L316",
-    "~/workspace/custom-skills/platform_laws/LAWS-DETAIL-PERBOT-REGISTRY.md#L141"
+    "~/workspace/custom-skills/platform_laws/LAWS-BOTS-COURT.md#L324",
+    "~/workspace/custom-skills/platform_laws/LAWS-DETAIL-PERBOT-REGISTRY.md#L143"
    ],
    "description": "reserve-before-call, idempotent settle/refund, 90-day expiry, persistent local ledger (atomic JSON snapshot 0600, restart keeps balance/idempotency/exact-lot refund, corrupt snapshot fail-closed) — local contract, production = Postgres conditional debit + RLS (C-RLS form);",
    "bot": "ai-credit",
@@ -3654,8 +3654,8 @@
    "title": "caps before spend",
    "status": "admitted",
    "sources": [
-    "~/workspace/custom-skills/platform_laws/LAWS-BOTS-COURT.md#L316",
-    "~/workspace/custom-skills/platform_laws/LAWS-DETAIL-PERBOT-REGISTRY.md#L141"
+    "~/workspace/custom-skills/platform_laws/LAWS-BOTS-COURT.md#L324",
+    "~/workspace/custom-skills/platform_laws/LAWS-DETAIL-PERBOT-REGISTRY.md#L143"
    ],
    "description": "caps before spend;",
    "bot": "ai-credit",
@@ -3691,8 +3691,8 @@
    "title": "central provider key, production guard",
    "status": "admitted",
    "sources": [
-    "~/workspace/custom-skills/platform_laws/LAWS-BOTS-COURT.md#L316",
-    "~/workspace/custom-skills/platform_laws/LAWS-DETAIL-PERBOT-REGISTRY.md#L141"
+    "~/workspace/custom-skills/platform_laws/LAWS-BOTS-COURT.md#L324",
+    "~/workspace/custom-skills/platform_laws/LAWS-DETAIL-PERBOT-REGISTRY.md#L143"
    ],
    "description": "provider key central ai-gateway only, production guard",
    "bot": "ai-credit",
@@ -3735,8 +3735,8 @@
    "title": "per-user cache (gateway form = C-CACHE), content filter, edit/new-message contract, ad label removed from free",
    "status": "admitted",
    "sources": [
-    "~/workspace/custom-skills/platform_laws/LAWS-BOTS-COURT.md#L316",
-    "~/workspace/custom-skills/platform_laws/LAWS-DETAIL-PERBOT-REGISTRY.md#L141"
+    "~/workspace/custom-skills/platform_laws/LAWS-BOTS-COURT.md#L324",
+    "~/workspace/custom-skills/platform_laws/LAWS-DETAIL-PERBOT-REGISTRY.md#L143"
    ],
    "description": "per-user cache (gateway form = C-CACHE), content filter, edit/new-message contract, ad label removed from free user text fa/en;",
    "bot": "ai-credit",
@@ -3782,8 +3782,8 @@
    "title": "panel bound to instance",
    "status": "admitted",
    "sources": [
-    "~/workspace/custom-skills/platform_laws/LAWS-BOTS-COURT.md#L316",
-    "~/workspace/custom-skills/platform_laws/LAWS-DETAIL-PERBOT-REGISTRY.md#L141"
+    "~/workspace/custom-skills/platform_laws/LAWS-BOTS-COURT.md#L324",
+    "~/workspace/custom-skills/platform_laws/LAWS-DETAIL-PERBOT-REGISTRY.md#L143"
    ],
    "description": "panel bound to instance;",
    "bot": "ai-credit",
@@ -3826,8 +3826,8 @@
    "title": "wiring signed envelope, scoped Nil, seed unsellable",
    "status": "admitted",
    "sources": [
-    "~/workspace/custom-skills/platform_laws/LAWS-BOTS-COURT.md#L316",
-    "~/workspace/custom-skills/platform_laws/LAWS-DETAIL-PERBOT-REGISTRY.md#L141"
+    "~/workspace/custom-skills/platform_laws/LAWS-BOTS-COURT.md#L324",
+    "~/workspace/custom-skills/platform_laws/LAWS-DETAIL-PERBOT-REGISTRY.md#L143"
    ],
    "description": "wiring signed envelope 5 min, fail-closed entitlement, scoped Nil, seed Sellable=false.",
    "bot": "ai-credit",
@@ -3881,8 +3881,8 @@
    "title": "module only, standalone forbidden, real install inside chosen host still owed = C-ANON",
    "status": "admitted",
    "sources": [
-    "~/workspace/custom-skills/platform_laws/LAWS-BOTS-COURT.md#L293",
-    "~/workspace/custom-skills/platform_laws/LAWS-DETAIL-PERBOT-REGISTRY.md#L126"
+    "~/workspace/custom-skills/platform_laws/LAWS-BOTS-COURT.md#L301",
+    "~/workspace/custom-skills/platform_laws/LAWS-DETAIL-PERBOT-REGISTRY.md#L128"
    ],
    "description": "module only, standalone forbidden, real install inside chosen host still owed = C-ANON;",
    "bot": "anonymous-chat",
@@ -3913,9 +3913,9 @@
    "title": "sender identity never leaks (HMAC only",
    "status": "admitted",
    "sources": [
-    "~/workspace/custom-skills/platform_laws/LAWS-BOTS-COURT.md#L293",
+    "~/workspace/custom-skills/platform_laws/LAWS-BOTS-COURT.md#L301",
     "~/workspace/custom-skills/platform_laws/LAWS-COURT-CYCLE5.md#L176",
-    "~/workspace/custom-skills/platform_laws/LAWS-DETAIL-PERBOT-REGISTRY.md#L126"
+    "~/workspace/custom-skills/platform_laws/LAWS-DETAIL-PERBOT-REGISTRY.md#L128"
    ],
    "description": "sender identity never leaks (HMAC only);",
    "bot": "anonymous-chat",
@@ -3952,8 +3952,8 @@
    "title": "text-only filtered fresh relay",
    "status": "admitted",
    "sources": [
-    "~/workspace/custom-skills/platform_laws/LAWS-BOTS-COURT.md#L293",
-    "~/workspace/custom-skills/platform_laws/LAWS-DETAIL-PERBOT-REGISTRY.md#L126"
+    "~/workspace/custom-skills/platform_laws/LAWS-BOTS-COURT.md#L301",
+    "~/workspace/custom-skills/platform_laws/LAWS-DETAIL-PERBOT-REGISTRY.md#L128"
    ],
    "description": "text-only filtered fresh relay;",
    "bot": "anonymous-chat",
@@ -3985,9 +3985,9 @@
    "title": "personal link expiry/rotation, hash only stored",
    "status": "admitted",
    "sources": [
-    "~/workspace/custom-skills/platform_laws/LAWS-BOTS-COURT.md#L293",
+    "~/workspace/custom-skills/platform_laws/LAWS-BOTS-COURT.md#L301",
     "~/workspace/custom-skills/platform_laws/LAWS-COURT-CYCLE5.md#L176",
-    "~/workspace/custom-skills/platform_laws/LAWS-DETAIL-PERBOT-REGISTRY.md#L126"
+    "~/workspace/custom-skills/platform_laws/LAWS-DETAIL-PERBOT-REGISTRY.md#L128"
    ],
    "description": "personal link expiry/rotation, hash only stored;",
    "bot": "anonymous-chat",
@@ -4017,8 +4017,8 @@
    "title": "silent block, report snapshot encrypted 30 days, retention caps, heavy-report reviewer must be named by owner ",
    "status": "admitted",
    "sources": [
-    "~/workspace/custom-skills/platform_laws/LAWS-BOTS-COURT.md#L293",
-    "~/workspace/custom-skills/platform_laws/LAWS-DETAIL-PERBOT-REGISTRY.md#L126"
+    "~/workspace/custom-skills/platform_laws/LAWS-BOTS-COURT.md#L301",
+    "~/workspace/custom-skills/platform_laws/LAWS-DETAIL-PERBOT-REGISTRY.md#L128"
    ],
    "description": "silent block, report snapshot encrypted 30 days, retention caps, heavy-report reviewer must be named by owner = C-ANONREV;",
    "bot": "anonymous-chat",
@@ -4049,8 +4049,8 @@
    "title": "quota/rate limit, ads never inside conversation",
    "status": "admitted",
    "sources": [
-    "~/workspace/custom-skills/platform_laws/LAWS-BOTS-COURT.md#L293",
-    "~/workspace/custom-skills/platform_laws/LAWS-DETAIL-PERBOT-REGISTRY.md#L126"
+    "~/workspace/custom-skills/platform_laws/LAWS-BOTS-COURT.md#L301",
+    "~/workspace/custom-skills/platform_laws/LAWS-DETAIL-PERBOT-REGISTRY.md#L128"
    ],
    "description": "quota/rate limit, ads never inside conversation;",
    "bot": "anonymous-chat",
@@ -4084,8 +4084,8 @@
    "title": "panel slice + events carry no text/identity, production store = C-RLS",
    "status": "admitted",
    "sources": [
-    "~/workspace/custom-skills/platform_laws/LAWS-BOTS-COURT.md#L293",
-    "~/workspace/custom-skills/platform_laws/LAWS-DETAIL-PERBOT-REGISTRY.md#L126"
+    "~/workspace/custom-skills/platform_laws/LAWS-BOTS-COURT.md#L301",
+    "~/workspace/custom-skills/platform_laws/LAWS-DETAIL-PERBOT-REGISTRY.md#L128"
    ],
    "description": "panel slice + events carry no text/identity, production store = C-RLS.",
    "bot": "anonymous-chat",
@@ -4130,8 +4130,8 @@
    "title": "subscription/ free-ads, no intermediary",
    "status": "admitted",
    "sources": [
-    "~/workspace/custom-skills/platform_laws/LAWS-BOTS-COURT.md#L226",
-    "~/workspace/custom-skills/platform_laws/LAWS-DETAIL-PERBOT-REGISTRY.md#L99"
+    "~/workspace/custom-skills/platform_laws/LAWS-BOTS-COURT.md#L234",
+    "~/workspace/custom-skills/platform_laws/LAWS-DETAIL-PERBOT-REGISTRY.md#L101"
    ],
    "description": "subscription/ free-ads, no intermediary;",
    "bot": "channel-post",
@@ -4171,8 +4171,8 @@
    "title": "entitlement caps fail-closed to free",
    "status": "admitted",
    "sources": [
-    "~/workspace/custom-skills/platform_laws/LAWS-BOTS-COURT.md#L226",
-    "~/workspace/custom-skills/platform_laws/LAWS-DETAIL-PERBOT-REGISTRY.md#L99"
+    "~/workspace/custom-skills/platform_laws/LAWS-BOTS-COURT.md#L234",
+    "~/workspace/custom-skills/platform_laws/LAWS-DETAIL-PERBOT-REGISTRY.md#L101"
    ],
    "description": "entitlement caps fail-closed to free;",
    "bot": "channel-post",
@@ -4208,8 +4208,8 @@
    "title": "publishing integrity, per-destination idempotent, classified errors",
    "status": "admitted",
    "sources": [
-    "~/workspace/custom-skills/platform_laws/LAWS-BOTS-COURT.md#L226",
-    "~/workspace/custom-skills/platform_laws/LAWS-DETAIL-PERBOT-REGISTRY.md#L99"
+    "~/workspace/custom-skills/platform_laws/LAWS-BOTS-COURT.md#L234",
+    "~/workspace/custom-skills/platform_laws/LAWS-DETAIL-PERBOT-REGISTRY.md#L101"
    ],
    "description": "publishing integrity, per-destination idempotent, classified errors;",
    "bot": "channel-post",
@@ -4238,8 +4238,8 @@
    "title": "schedule/recurrence/auto-delete, 6-hour missed window",
    "status": "admitted",
    "sources": [
-    "~/workspace/custom-skills/platform_laws/LAWS-BOTS-COURT.md#L226",
-    "~/workspace/custom-skills/platform_laws/LAWS-DETAIL-PERBOT-REGISTRY.md#L99"
+    "~/workspace/custom-skills/platform_laws/LAWS-BOTS-COURT.md#L234",
+    "~/workspace/custom-skills/platform_laws/LAWS-DETAIL-PERBOT-REGISTRY.md#L101"
    ],
    "description": "schedule/recurrence/auto-delete, 6-hour missed window;",
    "bot": "channel-post",
@@ -4268,8 +4268,8 @@
    "title": "channel health, per-action admins, honest stats",
    "status": "admitted",
    "sources": [
-    "~/workspace/custom-skills/platform_laws/LAWS-BOTS-COURT.md#L226",
-    "~/workspace/custom-skills/platform_laws/LAWS-DETAIL-PERBOT-REGISTRY.md#L99"
+    "~/workspace/custom-skills/platform_laws/LAWS-BOTS-COURT.md#L234",
+    "~/workspace/custom-skills/platform_laws/LAWS-DETAIL-PERBOT-REGISTRY.md#L101"
    ],
    "description": "channel health, per-action admins, honest stats;",
    "bot": "channel-post",
@@ -4306,8 +4306,8 @@
    "title": "forced RLS, panel fail-closed, subject allowlist, duplicate anonymous inbox = C-ANON (module replaces it",
    "status": "admitted",
    "sources": [
-    "~/workspace/custom-skills/platform_laws/LAWS-BOTS-COURT.md#L226",
-    "~/workspace/custom-skills/platform_laws/LAWS-DETAIL-PERBOT-REGISTRY.md#L99"
+    "~/workspace/custom-skills/platform_laws/LAWS-BOTS-COURT.md#L234",
+    "~/workspace/custom-skills/platform_laws/LAWS-DETAIL-PERBOT-REGISTRY.md#L101"
    ],
    "description": "forced RLS, panel fail-closed, subject allowlist, duplicate anonymous inbox = C-ANON (module replaces it).",
    "bot": "channel-post",
@@ -4648,8 +4648,8 @@
    "title": "buyer pays owner directly, no escrow/commission",
    "status": "admitted",
    "sources": [
-    "~/workspace/custom-skills/platform_laws/LAWS-BOTS-COURT.md#L333",
-    "~/workspace/custom-skills/platform_laws/LAWS-DETAIL-PERBOT-REGISTRY.md#L149"
+    "~/workspace/custom-skills/platform_laws/LAWS-BOTS-COURT.md#L341",
+    "~/workspace/custom-skills/platform_laws/LAWS-DETAIL-PERBOT-REGISTRY.md#L151"
    ],
    "description": "buyer pays owner directly, no escrow/commission;",
    "bot": "digital-shop",
@@ -4687,8 +4687,8 @@
    "title": "placeholder price not sellable (NeedsPrice SKU: not in sellable catalog, no quote, no order",
    "status": "admitted",
    "sources": [
-    "~/workspace/custom-skills/platform_laws/LAWS-BOTS-COURT.md#L333",
-    "~/workspace/custom-skills/platform_laws/LAWS-DETAIL-PERBOT-REGISTRY.md#L149"
+    "~/workspace/custom-skills/platform_laws/LAWS-BOTS-COURT.md#L341",
+    "~/workspace/custom-skills/platform_laws/LAWS-DETAIL-PERBOT-REGISTRY.md#L151"
    ],
    "description": "placeholder price not sellable (NeedsPrice SKU: not in sellable catalog, no quote, no order);",
    "bot": "digital-shop",
@@ -4739,8 +4739,8 @@
    "title": "quote locks price 90 seconds",
    "status": "admitted",
    "sources": [
-    "~/workspace/custom-skills/platform_laws/LAWS-BOTS-COURT.md#L333",
-    "~/workspace/custom-skills/platform_laws/LAWS-DETAIL-PERBOT-REGISTRY.md#L149"
+    "~/workspace/custom-skills/platform_laws/LAWS-BOTS-COURT.md#L341",
+    "~/workspace/custom-skills/platform_laws/LAWS-DETAIL-PERBOT-REGISTRY.md#L151"
    ],
    "description": "quote locks price 90 seconds;",
    "bot": "digital-shop",
@@ -4791,8 +4791,8 @@
    "title": "delivery only after confirmed payment, idempotent",
    "status": "admitted",
    "sources": [
-    "~/workspace/custom-skills/platform_laws/LAWS-BOTS-COURT.md#L333",
-    "~/workspace/custom-skills/platform_laws/LAWS-DETAIL-PERBOT-REGISTRY.md#L149"
+    "~/workspace/custom-skills/platform_laws/LAWS-BOTS-COURT.md#L341",
+    "~/workspace/custom-skills/platform_laws/LAWS-DETAIL-PERBOT-REGISTRY.md#L151"
    ],
    "description": "delivery only after confirmed payment, idempotent;",
    "bot": "digital-shop",
@@ -4840,8 +4840,8 @@
    "title": "refund first, then close: refund error = `manual_review` + retryable `RetryRefund`, never closed `failed_refun",
    "status": "admitted",
    "sources": [
-    "~/workspace/custom-skills/platform_laws/LAWS-BOTS-COURT.md#L333",
-    "~/workspace/custom-skills/platform_laws/LAWS-DETAIL-PERBOT-REGISTRY.md#L149"
+    "~/workspace/custom-skills/platform_laws/LAWS-BOTS-COURT.md#L341",
+    "~/workspace/custom-skills/platform_laws/LAWS-DETAIL-PERBOT-REGISTRY.md#L151"
    ],
    "description": "refund first, then close: refund error = `manual_review` + retryable `RetryRefund`, never closed `failed_refunded` (exactly-once);",
    "bot": "digital-shop",
@@ -4879,8 +4879,8 @@
    "title": "delivery secret shown once, masked",
    "status": "admitted",
    "sources": [
-    "~/workspace/custom-skills/platform_laws/LAWS-BOTS-COURT.md#L333",
-    "~/workspace/custom-skills/platform_laws/LAWS-DETAIL-PERBOT-REGISTRY.md#L149"
+    "~/workspace/custom-skills/platform_laws/LAWS-BOTS-COURT.md#L341",
+    "~/workspace/custom-skills/platform_laws/LAWS-DETAIL-PERBOT-REGISTRY.md#L151"
    ],
    "description": "delivery secret shown once, masked;",
    "bot": "digital-shop",
@@ -4928,8 +4928,8 @@
    "title": "caps + supplier boundary fail-closed, real supplier (Stars/premium at least) + small-amount live test + Telegr",
    "status": "admitted",
    "sources": [
-    "~/workspace/custom-skills/platform_laws/LAWS-BOTS-COURT.md#L333",
-    "~/workspace/custom-skills/platform_laws/LAWS-DETAIL-PERBOT-REGISTRY.md#L149"
+    "~/workspace/custom-skills/platform_laws/LAWS-BOTS-COURT.md#L341",
+    "~/workspace/custom-skills/platform_laws/LAWS-DETAIL-PERBOT-REGISTRY.md#L151"
    ],
    "description": "caps + supplier boundary fail-closed, real supplier (Stars/premium at least) + small-amount live test + Telegram rules check = C-DIGSUP, virtual-number decision owner's;",
    "bot": "digital-shop",
@@ -4973,8 +4973,8 @@
    "title": "wiring/panel/Nil, English digits in titles/money fa",
    "status": "admitted",
    "sources": [
-    "~/workspace/custom-skills/platform_laws/LAWS-BOTS-COURT.md#L333",
-    "~/workspace/custom-skills/platform_laws/LAWS-DETAIL-PERBOT-REGISTRY.md#L149"
+    "~/workspace/custom-skills/platform_laws/LAWS-BOTS-COURT.md#L341",
+    "~/workspace/custom-skills/platform_laws/LAWS-DETAIL-PERBOT-REGISTRY.md#L151"
    ],
    "description": "wiring/panel/Nil, English digits in titles/money fa.",
    "bot": "digital-shop",
@@ -5043,8 +5043,8 @@
    "title": "public links only, user URL never fetched directly, SSRF guard",
    "status": "admitted",
    "sources": [
-    "~/workspace/custom-skills/platform_laws/LAWS-BOTS-COURT.md#L351",
-    "~/workspace/custom-skills/platform_laws/LAWS-DETAIL-PERBOT-REGISTRY.md#L155"
+    "~/workspace/custom-skills/platform_laws/LAWS-BOTS-COURT.md#L359",
+    "~/workspace/custom-skills/platform_laws/LAWS-DETAIL-PERBOT-REGISTRY.md#L157"
    ],
    "description": "public links only, user URL never fetched directly, SSRF guard;",
    "bot": "downloader",
@@ -5078,8 +5078,8 @@
    "title": "legal gate: resolver disabled until owner accepts Instagram/copyright risk = C-DOWNLEGAL (explicit informed ow",
    "status": "admitted",
    "sources": [
-    "~/workspace/custom-skills/platform_laws/LAWS-BOTS-COURT.md#L351",
-    "~/workspace/custom-skills/platform_laws/LAWS-DETAIL-PERBOT-REGISTRY.md#L155"
+    "~/workspace/custom-skills/platform_laws/LAWS-BOTS-COURT.md#L359",
+    "~/workspace/custom-skills/platform_laws/LAWS-DETAIL-PERBOT-REGISTRY.md#L157"
    ],
    "description": "legal gate: resolver disabled until owner accepts Instagram/copyright risk = C-DOWNLEGAL (explicit informed owner decision; no resolver connected before it);",
    "bot": "downloader",
@@ -5125,8 +5125,8 @@
    "title": "quota reserve/commit/release, cache half",
    "status": "admitted",
    "sources": [
-    "~/workspace/custom-skills/platform_laws/LAWS-BOTS-COURT.md#L351",
-    "~/workspace/custom-skills/platform_laws/LAWS-DETAIL-PERBOT-REGISTRY.md#L155"
+    "~/workspace/custom-skills/platform_laws/LAWS-BOTS-COURT.md#L359",
+    "~/workspace/custom-skills/platform_laws/LAWS-DETAIL-PERBOT-REGISTRY.md#L157"
    ],
    "description": "quota reserve/commit/release, cache half;",
    "bot": "downloader",
@@ -5160,8 +5160,8 @@
    "title": "priority queue, in-flight dedupe",
    "status": "admitted",
    "sources": [
-    "~/workspace/custom-skills/platform_laws/LAWS-BOTS-COURT.md#L351",
-    "~/workspace/custom-skills/platform_laws/LAWS-DETAIL-PERBOT-REGISTRY.md#L155"
+    "~/workspace/custom-skills/platform_laws/LAWS-BOTS-COURT.md#L359",
+    "~/workspace/custom-skills/platform_laws/LAWS-DETAIL-PERBOT-REGISTRY.md#L157"
    ],
    "description": "priority queue, in-flight dedupe;",
    "bot": "downloader",
@@ -5197,8 +5197,8 @@
    "title": "two-layer cache (gateway form = C-CACHE), takedown clears both layers",
    "status": "admitted",
    "sources": [
-    "~/workspace/custom-skills/platform_laws/LAWS-BOTS-COURT.md#L351",
-    "~/workspace/custom-skills/platform_laws/LAWS-DETAIL-PERBOT-REGISTRY.md#L155"
+    "~/workspace/custom-skills/platform_laws/LAWS-BOTS-COURT.md#L359",
+    "~/workspace/custom-skills/platform_laws/LAWS-DETAIL-PERBOT-REGISTRY.md#L157"
    ],
    "description": "two-layer cache (gateway form = C-CACHE), takedown clears both layers;",
    "bot": "downloader",
@@ -5233,8 +5233,8 @@
    "title": "in-bot subscription via kit/botpay, free ads mandatory",
    "status": "admitted",
    "sources": [
-    "~/workspace/custom-skills/platform_laws/LAWS-BOTS-COURT.md#L351",
-    "~/workspace/custom-skills/platform_laws/LAWS-DETAIL-PERBOT-REGISTRY.md#L155"
+    "~/workspace/custom-skills/platform_laws/LAWS-BOTS-COURT.md#L359",
+    "~/workspace/custom-skills/platform_laws/LAWS-DETAIL-PERBOT-REGISTRY.md#L157"
    ],
    "description": "in-bot subscription via kit/botpay, free ads mandatory;",
    "bot": "downloader",
@@ -5285,8 +5285,8 @@
    "title": "delivery/UX contract, English digits everywhere (Persian digit conversion removed",
    "status": "admitted",
    "sources": [
-    "~/workspace/custom-skills/platform_laws/LAWS-BOTS-COURT.md#L351",
-    "~/workspace/custom-skills/platform_laws/LAWS-DETAIL-PERBOT-REGISTRY.md#L155"
+    "~/workspace/custom-skills/platform_laws/LAWS-BOTS-COURT.md#L359",
+    "~/workspace/custom-skills/platform_laws/LAWS-DETAIL-PERBOT-REGISTRY.md#L157"
    ],
    "description": "delivery/UX contract, English digits everywhere (Persian digit conversion removed);",
    "bot": "downloader",
@@ -5329,8 +5329,8 @@
    "title": "wiring/panel/events, seed unsellable",
    "status": "admitted",
    "sources": [
-    "~/workspace/custom-skills/platform_laws/LAWS-BOTS-COURT.md#L351",
-    "~/workspace/custom-skills/platform_laws/LAWS-DETAIL-PERBOT-REGISTRY.md#L155"
+    "~/workspace/custom-skills/platform_laws/LAWS-BOTS-COURT.md#L359",
+    "~/workspace/custom-skills/platform_laws/LAWS-DETAIL-PERBOT-REGISTRY.md#L157"
    ],
    "description": "wiring/panel/ events, seed Sellable=false.",
    "bot": "downloader",
@@ -5368,8 +5368,8 @@
    "title": "free entry, organizer prize, legal disclosure, legal review of draw in owner's market still owed = C-GIVELEGAL",
    "status": "admitted",
    "sources": [
-    "~/workspace/custom-skills/platform_laws/LAWS-BOTS-COURT.md#L259",
-    "~/workspace/custom-skills/platform_laws/LAWS-DETAIL-PERBOT-REGISTRY.md#L113"
+    "~/workspace/custom-skills/platform_laws/LAWS-BOTS-COURT.md#L267",
+    "~/workspace/custom-skills/platform_laws/LAWS-DETAIL-PERBOT-REGISTRY.md#L115"
    ],
    "description": "free entry, organizer prize, legal disclosure, legal review of draw in owner's market still owed = C-GIVELEGAL (no networked demo/sale before it);",
    "bot": "giveaway",
@@ -5413,8 +5413,8 @@
    "title": "rules lock after publish",
    "status": "admitted",
    "sources": [
-    "~/workspace/custom-skills/platform_laws/LAWS-BOTS-COURT.md#L259",
-    "~/workspace/custom-skills/platform_laws/LAWS-DETAIL-PERBOT-REGISTRY.md#L113"
+    "~/workspace/custom-skills/platform_laws/LAWS-BOTS-COURT.md#L267",
+    "~/workspace/custom-skills/platform_laws/LAWS-DETAIL-PERBOT-REGISTRY.md#L115"
    ],
    "description": "rules lock after publish;",
    "bot": "giveaway",
@@ -5451,8 +5451,8 @@
    "title": "membership wall fail-closed",
    "status": "admitted",
    "sources": [
-    "~/workspace/custom-skills/platform_laws/LAWS-BOTS-COURT.md#L259",
-    "~/workspace/custom-skills/platform_laws/LAWS-DETAIL-PERBOT-REGISTRY.md#L113"
+    "~/workspace/custom-skills/platform_laws/LAWS-BOTS-COURT.md#L267",
+    "~/workspace/custom-skills/platform_laws/LAWS-DETAIL-PERBOT-REGISTRY.md#L115"
    ],
    "description": "membership wall fail-closed;",
    "bot": "giveaway",
@@ -5491,8 +5491,8 @@
    "title": "invite points 72-hour final, 168-hour revoke",
    "status": "admitted",
    "sources": [
-    "~/workspace/custom-skills/platform_laws/LAWS-BOTS-COURT.md#L259",
-    "~/workspace/custom-skills/platform_laws/LAWS-DETAIL-PERBOT-REGISTRY.md#L113"
+    "~/workspace/custom-skills/platform_laws/LAWS-BOTS-COURT.md#L267",
+    "~/workspace/custom-skills/platform_laws/LAWS-DETAIL-PERBOT-REGISTRY.md#L115"
    ],
    "description": "invite points 72-hour final, 168-hour revoke;",
    "bot": "giveaway",
@@ -5525,8 +5525,8 @@
    "title": "commit-reveal auditable draw",
    "status": "admitted",
    "sources": [
-    "~/workspace/custom-skills/platform_laws/LAWS-BOTS-COURT.md#L259",
-    "~/workspace/custom-skills/platform_laws/LAWS-DETAIL-PERBOT-REGISTRY.md#L113"
+    "~/workspace/custom-skills/platform_laws/LAWS-BOTS-COURT.md#L267",
+    "~/workspace/custom-skills/platform_laws/LAWS-DETAIL-PERBOT-REGISTRY.md#L115"
    ],
    "description": "commit-reveal auditable draw;",
    "bot": "giveaway",
@@ -5559,8 +5559,8 @@
    "title": "claim 72 hours, alternates",
    "status": "admitted",
    "sources": [
-    "~/workspace/custom-skills/platform_laws/LAWS-BOTS-COURT.md#L259",
-    "~/workspace/custom-skills/platform_laws/LAWS-DETAIL-PERBOT-REGISTRY.md#L113"
+    "~/workspace/custom-skills/platform_laws/LAWS-BOTS-COURT.md#L267",
+    "~/workspace/custom-skills/platform_laws/LAWS-DETAIL-PERBOT-REGISTRY.md#L115"
    ],
    "description": "claim 72 hours, alternates;",
    "bot": "giveaway",
@@ -5593,9 +5593,9 @@
    "title": "anti-fraud review queue",
    "status": "admitted",
    "sources": [
-    "~/workspace/custom-skills/platform_laws/LAWS-BOTS-COURT.md#L259",
+    "~/workspace/custom-skills/platform_laws/LAWS-BOTS-COURT.md#L267",
     "~/workspace/custom-skills/platform_laws/LAWS-COURT-CYCLE5.md#L334",
-    "~/workspace/custom-skills/platform_laws/LAWS-DETAIL-PERBOT-REGISTRY.md#L113"
+    "~/workspace/custom-skills/platform_laws/LAWS-DETAIL-PERBOT-REGISTRY.md#L115"
    ],
    "description": "anti-fraud review queue;",
    "bot": "giveaway",
@@ -5637,8 +5637,8 @@
    "title": "caps, fail-closed entry (no `GIVEAWAY_DEMO=1` + no secrets = explicit exit 1, webhook secret token, panel toke",
    "status": "admitted",
    "sources": [
-    "~/workspace/custom-skills/platform_laws/LAWS-BOTS-COURT.md#L259",
-    "~/workspace/custom-skills/platform_laws/LAWS-DETAIL-PERBOT-REGISTRY.md#L113"
+    "~/workspace/custom-skills/platform_laws/LAWS-BOTS-COURT.md#L267",
+    "~/workspace/custom-skills/platform_laws/LAWS-DETAIL-PERBOT-REGISTRY.md#L115"
    ],
    "description": "caps, fail-closed entry (no `GIVEAWAY_DEMO=1` + no secrets = explicit exit 1, webhook secret token, panel token from env), forced-RLS schema, signed callbacks.",
    "bot": "giveaway",
@@ -6116,8 +6116,8 @@
    "title": "central + private archives, private isolated, private wins ties",
    "status": "admitted",
    "sources": [
-    "~/workspace/custom-skills/platform_laws/LAWS-BOTS-COURT.md#L370",
-    "~/workspace/custom-skills/platform_laws/LAWS-DETAIL-PERBOT-REGISTRY.md#L179"
+    "~/workspace/custom-skills/platform_laws/LAWS-BOTS-COURT.md#L378",
+    "~/workspace/custom-skills/platform_laws/LAWS-DETAIL-PERBOT-REGISTRY.md#L181"
    ],
    "description": "central + private archives, private isolated, private wins ties;",
    "bot": "music-bot",
@@ -6148,8 +6148,8 @@
    "title": "provenance gate source/licence/reviewer/status, central ingest = pending_review invisible, approve only with c",
    "status": "admitted",
    "sources": [
-    "~/workspace/custom-skills/platform_laws/LAWS-BOTS-COURT.md#L370",
-    "~/workspace/custom-skills/platform_laws/LAWS-DETAIL-PERBOT-REGISTRY.md#L179"
+    "~/workspace/custom-skills/platform_laws/LAWS-BOTS-COURT.md#L378",
+    "~/workspace/custom-skills/platform_laws/LAWS-DETAIL-PERBOT-REGISTRY.md#L181"
    ],
    "description": "provenance gate source/licence/reviewer/status, central ingest = pending_review invisible, approve only with complete provenance, withdraw in one place, sample seed sample-only never published, real central source/licence + pre-publish reviewer = C-MUSICLIC;",
    "bot": "music-bot",
@@ -6206,8 +6206,8 @@
    "title": "plan quotas/quality/private caps fail-closed, quality above plan never delivered, empty list never panics",
    "status": "admitted",
    "sources": [
-    "~/workspace/custom-skills/platform_laws/LAWS-BOTS-COURT.md#L370",
-    "~/workspace/custom-skills/platform_laws/LAWS-DETAIL-PERBOT-REGISTRY.md#L179"
+    "~/workspace/custom-skills/platform_laws/LAWS-BOTS-COURT.md#L378",
+    "~/workspace/custom-skills/platform_laws/LAWS-DETAIL-PERBOT-REGISTRY.md#L181"
    ],
    "description": "plan quotas/quality/private caps fail-closed, quality above plan never delivered, empty list never panics;",
    "bot": "music-bot",
@@ -6247,8 +6247,8 @@
    "title": "delivery token one-time user-bound, file_id per instance",
    "status": "admitted",
    "sources": [
-    "~/workspace/custom-skills/platform_laws/LAWS-BOTS-COURT.md#L370",
-    "~/workspace/custom-skills/platform_laws/LAWS-DETAIL-PERBOT-REGISTRY.md#L179"
+    "~/workspace/custom-skills/platform_laws/LAWS-BOTS-COURT.md#L378",
+    "~/workspace/custom-skills/platform_laws/LAWS-DETAIL-PERBOT-REGISTRY.md#L181"
    ],
    "description": "delivery token one-time user-bound, file_id per instance;",
    "bot": "music-bot",
@@ -6291,8 +6291,8 @@
    "title": "voice search central TinyASR only (C-MUSICSTT",
    "status": "admitted",
    "sources": [
-    "~/workspace/custom-skills/platform_laws/LAWS-BOTS-COURT.md#L370",
-    "~/workspace/custom-skills/platform_laws/LAWS-DETAIL-PERBOT-REGISTRY.md#L179"
+    "~/workspace/custom-skills/platform_laws/LAWS-BOTS-COURT.md#L378",
+    "~/workspace/custom-skills/platform_laws/LAWS-DETAIL-PERBOT-REGISTRY.md#L181"
    ],
    "description": "voice search central TinyASR only, baseprog P0 gap",
    "bot": "music-bot",
@@ -6327,8 +6327,8 @@
    "title": "viral feature set + per-instance RLS tables",
    "status": "admitted",
    "sources": [
-    "~/workspace/custom-skills/platform_laws/LAWS-BOTS-COURT.md#L370",
-    "~/workspace/custom-skills/platform_laws/LAWS-DETAIL-PERBOT-REGISTRY.md#L179"
+    "~/workspace/custom-skills/platform_laws/LAWS-BOTS-COURT.md#L378",
+    "~/workspace/custom-skills/platform_laws/LAWS-DETAIL-PERBOT-REGISTRY.md#L181"
    ],
    "description": "viral feature set + per-instance RLS tables;",
    "bot": "music-bot",
@@ -6364,8 +6364,8 @@
    "title": "panel locked to instance: expiring per-instance token all routes (none/expired = 401), CSRF on POST (none = 40",
    "status": "admitted",
    "sources": [
-    "~/workspace/custom-skills/platform_laws/LAWS-BOTS-COURT.md#L370",
-    "~/workspace/custom-skills/platform_laws/LAWS-DETAIL-PERBOT-REGISTRY.md#L179"
+    "~/workspace/custom-skills/platform_laws/LAWS-BOTS-COURT.md#L378",
+    "~/workspace/custom-skills/platform_laws/LAWS-DETAIL-PERBOT-REGISTRY.md#L181"
    ],
    "description": "panel locked to instance: expiring per-instance token all routes (none/expired = 401), CSRF on POST (none = 403), demo only `MUSIC_DEMO=1` on 127.0.0.1:8080, production refused;",
    "bot": "music-bot",
@@ -6410,8 +6410,8 @@
    "title": "wiring, kit/payments only, seed unsellable",
    "status": "admitted",
    "sources": [
-    "~/workspace/custom-skills/platform_laws/LAWS-BOTS-COURT.md#L370",
-    "~/workspace/custom-skills/platform_laws/LAWS-DETAIL-PERBOT-REGISTRY.md#L179"
+    "~/workspace/custom-skills/platform_laws/LAWS-BOTS-COURT.md#L378",
+    "~/workspace/custom-skills/platform_laws/LAWS-DETAIL-PERBOT-REGISTRY.md#L181"
    ],
    "description": "wiring, kit/payments only, seed Sellable=false.",
    "bot": "music-bot",
@@ -6443,9 +6443,9 @@
    "title": "money direct to owner, sales fail-closed",
    "status": "admitted",
    "sources": [
-    "~/workspace/custom-skills/platform_laws/LAWS-BOTS-COURT.md#L242",
+    "~/workspace/custom-skills/platform_laws/LAWS-BOTS-COURT.md#L250",
     "~/workspace/custom-skills/platform_laws/LAWS-COURT-CYCLE5.md#L274",
-    "~/workspace/custom-skills/platform_laws/LAWS-DETAIL-PERBOT-REGISTRY.md#L106"
+    "~/workspace/custom-skills/platform_laws/LAWS-DETAIL-PERBOT-REGISTRY.md#L108"
    ],
    "description": "money direct to owner, sales fail-closed, intermediary design abolished",
    "bot": "paid-subscription",
@@ -6482,8 +6482,8 @@
    "title": "member-list Bot API limitation disclosed fa/en everywhere sold — seed + README done, console/store text still ",
    "status": "admitted",
    "sources": [
-    "~/workspace/custom-skills/platform_laws/LAWS-BOTS-COURT.md#L242",
-    "~/workspace/custom-skills/platform_laws/LAWS-DETAIL-PERBOT-REGISTRY.md#L106"
+    "~/workspace/custom-skills/platform_laws/LAWS-BOTS-COURT.md#L250",
+    "~/workspace/custom-skills/platform_laws/LAWS-DETAIL-PERBOT-REGISTRY.md#L108"
    ],
    "description": "member-list Bot API limitation disclosed fa/en everywhere sold — seed + README done, console/store text still must carry it = C-PAIDDISC (web side, same work as price);",
    "bot": "paid-subscription",
@@ -6530,8 +6530,8 @@
    "title": "invite link bound to buyer, one-time, 30 min",
    "status": "admitted",
    "sources": [
-    "~/workspace/custom-skills/platform_laws/LAWS-BOTS-COURT.md#L242",
-    "~/workspace/custom-skills/platform_laws/LAWS-DETAIL-PERBOT-REGISTRY.md#L106"
+    "~/workspace/custom-skills/platform_laws/LAWS-BOTS-COURT.md#L250",
+    "~/workspace/custom-skills/platform_laws/LAWS-DETAIL-PERBOT-REGISTRY.md#L108"
    ],
    "description": "invite link bound to buyer, one-time, 30 min;",
    "bot": "paid-subscription",
@@ -6560,9 +6560,9 @@
    "title": "lifecycle trial/reminders/grace/renewal/late-payment refund",
    "status": "admitted",
    "sources": [
-    "~/workspace/custom-skills/platform_laws/LAWS-BOTS-COURT.md#L242",
+    "~/workspace/custom-skills/platform_laws/LAWS-BOTS-COURT.md#L250",
     "~/workspace/custom-skills/platform_laws/LAWS-COURT-CYCLE5.md#L274",
-    "~/workspace/custom-skills/platform_laws/LAWS-DETAIL-PERBOT-REGISTRY.md#L106"
+    "~/workspace/custom-skills/platform_laws/LAWS-DETAIL-PERBOT-REGISTRY.md#L108"
    ],
    "description": "lifecycle trial/reminders/grace/renewal/late-payment refund;",
    "bot": "paid-subscription",
@@ -6599,8 +6599,8 @@
    "title": "channel health gate",
    "status": "admitted",
    "sources": [
-    "~/workspace/custom-skills/platform_laws/LAWS-BOTS-COURT.md#L242",
-    "~/workspace/custom-skills/platform_laws/LAWS-DETAIL-PERBOT-REGISTRY.md#L106"
+    "~/workspace/custom-skills/platform_laws/LAWS-BOTS-COURT.md#L250",
+    "~/workspace/custom-skills/platform_laws/LAWS-DETAIL-PERBOT-REGISTRY.md#L108"
    ],
    "description": "channel health gate;",
    "bot": "paid-subscription",
@@ -6641,9 +6641,9 @@
    "title": "tier caps, capacity, owner discounts",
    "status": "admitted",
    "sources": [
-    "~/workspace/custom-skills/platform_laws/LAWS-BOTS-COURT.md#L242",
+    "~/workspace/custom-skills/platform_laws/LAWS-BOTS-COURT.md#L250",
     "~/workspace/custom-skills/platform_laws/LAWS-COURT-CYCLE5.md#L308",
-    "~/workspace/custom-skills/platform_laws/LAWS-DETAIL-PERBOT-REGISTRY.md#L106"
+    "~/workspace/custom-skills/platform_laws/LAWS-DETAIL-PERBOT-REGISTRY.md#L108"
    ],
    "description": "tier caps, capacity, owner discounts;",
    "bot": "paid-subscription",
@@ -6672,8 +6672,8 @@
    "title": "tenant/panel/store/subjects, in-memory store = C-RLS",
    "status": "admitted",
    "sources": [
-    "~/workspace/custom-skills/platform_laws/LAWS-BOTS-COURT.md#L242",
-    "~/workspace/custom-skills/platform_laws/LAWS-DETAIL-PERBOT-REGISTRY.md#L106"
+    "~/workspace/custom-skills/platform_laws/LAWS-BOTS-COURT.md#L250",
+    "~/workspace/custom-skills/platform_laws/LAWS-DETAIL-PERBOT-REGISTRY.md#L108"
    ],
    "description": "tenant/panel/store/subjects, in-memory store = C-RLS.",
    "bot": "paid-subscription",
@@ -6910,8 +6910,8 @@
    "title": "two-way private relay, customer sees only own chat and owner sees all chats with user context and history",
    "status": "admitted",
    "sources": [
-    "~/workspace/custom-skills/platform_laws/LAWS-BOTS-COURT.md#L394",
-    "~/workspace/custom-skills/platform_laws/LAWS-DETAIL-PERBOT-REGISTRY.md#L162"
+    "~/workspace/custom-skills/platform_laws/LAWS-BOTS-COURT.md#L402",
+    "~/workspace/custom-skills/platform_laws/LAWS-DETAIL-PERBOT-REGISTRY.md#L164"
    ],
    "description": "two-way private relay, customer sees only own chat and owner sees all chats with user context and history;",
    "bot": "pvme",
@@ -6959,8 +6959,8 @@
    "title": "owner reply routing only by stored message mapping, forged or stale reply never routes to another customer",
    "status": "admitted",
    "sources": [
-    "~/workspace/custom-skills/platform_laws/LAWS-BOTS-COURT.md#L394",
-    "~/workspace/custom-skills/platform_laws/LAWS-DETAIL-PERBOT-REGISTRY.md#L162"
+    "~/workspace/custom-skills/platform_laws/LAWS-BOTS-COURT.md#L402",
+    "~/workspace/custom-skills/platform_laws/LAWS-DETAIL-PERBOT-REGISTRY.md#L164"
    ],
    "description": "owner reply routing only by stored message mapping, forged or stale reply never routes to another customer;",
    "bot": "pvme",
@@ -7013,8 +7013,8 @@
    "title": "Mini App owner console like Telegram chat opened by Open/web_app button, initData HMAC validated on server, in",
    "status": "admitted",
    "sources": [
-    "~/workspace/custom-skills/platform_laws/LAWS-BOTS-COURT.md#L394",
-    "~/workspace/custom-skills/platform_laws/LAWS-DETAIL-PERBOT-REGISTRY.md#L162"
+    "~/workspace/custom-skills/platform_laws/LAWS-BOTS-COURT.md#L402",
+    "~/workspace/custom-skills/platform_laws/LAWS-DETAIL-PERBOT-REGISTRY.md#L164"
    ],
    "description": "Mini App owner console like Telegram chat opened by Open/web_app button, initData HMAC validated on server, initDataUnsafe never trusted, session bound to validated user;",
    "bot": "pvme",
@@ -7078,10 +7078,10 @@
    "title": "ban, mute, labels, notes, pin, unread, search and history exist in bot and Mini App together, one truth",
    "status": "admitted",
    "sources": [
-    "~/workspace/custom-skills/platform_laws/LAWS-BOTS-COURT.md#L394",
+    "~/workspace/custom-skills/platform_laws/LAWS-BOTS-COURT.md#L402",
     "~/workspace/custom-skills/platform_laws/LAWS-COURT-CYCLE8_BACKEND-DETAIL.md#L34",
     "~/workspace/custom-skills/platform_laws/LAWS-DETAIL-DATA-AND-BOTADMIN.md#L104",
-    "~/workspace/custom-skills/platform_laws/LAWS-DETAIL-PERBOT-REGISTRY.md#L162"
+    "~/workspace/custom-skills/platform_laws/LAWS-DETAIL-PERBOT-REGISTRY.md#L164"
    ],
    "description": "standard admin panel (telegram_bot_admin_panel skill, same shape for all bots): ban/mute/labels/notes/pin/unread/search/ history, reports with user/message/request counts, last error, last-7-days new users and messages, broadcast message, broadcast forward, broadcast pin/unpin, broadcast delete with count confirmation, segment by label, scheduled broadcast, delivery report, audit log, warn, backup/restore, role-scoped admins, in bot and Mini App together",
    "bot": "pvme",
@@ -7133,8 +7133,8 @@
    "title": "anti-flood and abuse limits fail-closed, banned or blocked user receives nothing and is marked unreachable",
    "status": "admitted",
    "sources": [
-    "~/workspace/custom-skills/platform_laws/LAWS-BOTS-COURT.md#L394",
-    "~/workspace/custom-skills/platform_laws/LAWS-DETAIL-PERBOT-REGISTRY.md#L162"
+    "~/workspace/custom-skills/platform_laws/LAWS-BOTS-COURT.md#L402",
+    "~/workspace/custom-skills/platform_laws/LAWS-DETAIL-PERBOT-REGISTRY.md#L164"
    ],
    "description": "anti-flood and abuse limits fail-closed, banned or blocked user receives nothing and is marked unreachable;",
    "bot": "pvme",
@@ -7186,8 +7186,8 @@
    "title": "edit, delete, reaction and media sync through the same mapping, no customer identity or text leaks to another ",
    "status": "admitted",
    "sources": [
-    "~/workspace/custom-skills/platform_laws/LAWS-BOTS-COURT.md#L394",
-    "~/workspace/custom-skills/platform_laws/LAWS-DETAIL-PERBOT-REGISTRY.md#L162"
+    "~/workspace/custom-skills/platform_laws/LAWS-BOTS-COURT.md#L402",
+    "~/workspace/custom-skills/platform_laws/LAWS-DETAIL-PERBOT-REGISTRY.md#L164"
    ],
    "description": "edit, delete, reaction and media sync through the same mapping, no customer identity or text leaks to another customer;",
    "bot": "pvme",
@@ -7237,8 +7237,8 @@
    "title": "fa/en texts, English digits, beginner-safe, navigation edits same message",
    "status": "admitted",
    "sources": [
-    "~/workspace/custom-skills/platform_laws/LAWS-BOTS-COURT.md#L394",
-    "~/workspace/custom-skills/platform_laws/LAWS-DETAIL-PERBOT-REGISTRY.md#L162"
+    "~/workspace/custom-skills/platform_laws/LAWS-BOTS-COURT.md#L402",
+    "~/workspace/custom-skills/platform_laws/LAWS-DETAIL-PERBOT-REGISTRY.md#L164"
    ],
    "description": "fa/en texts, English digits, beginner-safe, navigation edits same message;",
    "bot": "pvme",
@@ -7298,8 +7298,8 @@
    "title": "platform wiring, everything shared comes from the shared platform files (kit, kit/payments, botpay/wallet, web",
    "status": "admitted",
    "sources": [
-    "~/workspace/custom-skills/platform_laws/LAWS-BOTS-COURT.md#L394",
-    "~/workspace/custom-skills/platform_laws/LAWS-DETAIL-PERBOT-REGISTRY.md#L162"
+    "~/workspace/custom-skills/platform_laws/LAWS-BOTS-COURT.md#L402",
+    "~/workspace/custom-skills/platform_laws/LAWS-DETAIL-PERBOT-REGISTRY.md#L164"
    ],
    "description": "platform wiring, everything shared comes from the shared platform files (kit, kit/payments, botpay/wallet, webkit, cache gateway, daftar, wiring), if a shared file is missing build it once shared for the whole platform and all bots, only the PVME-specific part lives in this bot, never own copies or duplicated code for any shared capability (LAW-BOTADMIN-01, LAW-PAY-01), cache gateway and tenant isolation at live wiring, seed unsellable until owner price.",
    "bot": "pvme",
@@ -7357,9 +7357,9 @@
    "title": "order money direct to seller, no held/escrow state",
    "status": "admitted",
    "sources": [
-    "~/workspace/custom-skills/platform_laws/LAWS-BOTS-COURT.md#L275",
+    "~/workspace/custom-skills/platform_laws/LAWS-BOTS-COURT.md#L283",
     "~/workspace/custom-skills/platform_laws/LAWS-COURT-CYCLE5.md#L274",
-    "~/workspace/custom-skills/platform_laws/LAWS-DETAIL-PERBOT-REGISTRY.md#L119"
+    "~/workspace/custom-skills/platform_laws/LAWS-DETAIL-PERBOT-REGISTRY.md#L121"
    ],
    "description": "order money direct to seller, no held/escrow state;",
    "bot": "shop-support",
@@ -7396,9 +7396,9 @@
    "title": "order idempotency, price from DB, never callback",
    "status": "admitted",
    "sources": [
-    "~/workspace/custom-skills/platform_laws/LAWS-BOTS-COURT.md#L275",
+    "~/workspace/custom-skills/platform_laws/LAWS-BOTS-COURT.md#L283",
     "~/workspace/custom-skills/platform_laws/LAWS-COURT-CYCLE5.md#L334",
-    "~/workspace/custom-skills/platform_laws/LAWS-DETAIL-PERBOT-REGISTRY.md#L119"
+    "~/workspace/custom-skills/platform_laws/LAWS-DETAIL-PERBOT-REGISTRY.md#L121"
    ],
    "description": "order idempotency, price from DB, never callback;",
    "bot": "shop-support",
@@ -7443,9 +7443,9 @@
    "title": "digital stock once, manual delivery, stock encryption still owed = C-SHOPENC",
    "status": "admitted",
    "sources": [
-    "~/workspace/custom-skills/platform_laws/LAWS-BOTS-COURT.md#L275",
+    "~/workspace/custom-skills/platform_laws/LAWS-BOTS-COURT.md#L283",
     "~/workspace/custom-skills/platform_laws/LAWS-COURT-CYCLE5.md#L335",
-    "~/workspace/custom-skills/platform_laws/LAWS-DETAIL-PERBOT-REGISTRY.md#L119"
+    "~/workspace/custom-skills/platform_laws/LAWS-DETAIL-PERBOT-REGISTRY.md#L121"
    ],
    "description": "digital stock once, manual delivery, stock encryption still owed = C-SHOPENC;",
    "bot": "shop-support",
@@ -7477,8 +7477,8 @@
    "title": "channel import only with ownership + approval, no invented price",
    "status": "admitted",
    "sources": [
-    "~/workspace/custom-skills/platform_laws/LAWS-BOTS-COURT.md#L275",
-    "~/workspace/custom-skills/platform_laws/LAWS-DETAIL-PERBOT-REGISTRY.md#L119"
+    "~/workspace/custom-skills/platform_laws/LAWS-BOTS-COURT.md#L283",
+    "~/workspace/custom-skills/platform_laws/LAWS-DETAIL-PERBOT-REGISTRY.md#L121"
    ],
    "description": "channel import only with ownership + approval, no invented price;",
    "bot": "shop-support",
@@ -7526,8 +7526,8 @@
    "title": "support ticket lifecycle",
    "status": "admitted",
    "sources": [
-    "~/workspace/custom-skills/platform_laws/LAWS-BOTS-COURT.md#L275",
-    "~/workspace/custom-skills/platform_laws/LAWS-DETAIL-PERBOT-REGISTRY.md#L119"
+    "~/workspace/custom-skills/platform_laws/LAWS-BOTS-COURT.md#L283",
+    "~/workspace/custom-skills/platform_laws/LAWS-DETAIL-PERBOT-REGISTRY.md#L121"
    ],
    "description": "support ticket lifecycle;",
    "bot": "shop-support",
@@ -7560,9 +7560,9 @@
    "title": "Stars digital gate closed by default until owner decides (court proposal: only with seller's own Stars account",
    "status": "admitted",
    "sources": [
-    "~/workspace/custom-skills/platform_laws/LAWS-BOTS-COURT.md#L275",
+    "~/workspace/custom-skills/platform_laws/LAWS-BOTS-COURT.md#L283",
     "~/workspace/custom-skills/platform_laws/LAWS-COURT-CYCLE5.md#L275",
-    "~/workspace/custom-skills/platform_laws/LAWS-DETAIL-PERBOT-REGISTRY.md#L119"
+    "~/workspace/custom-skills/platform_laws/LAWS-DETAIL-PERBOT-REGISTRY.md#L121"
    ],
    "description": "Stars digital gate closed by default until owner decides (court proposal: only with seller's own Stars account; proposal, not owner law);",
    "bot": "shop-support",
@@ -7595,8 +7595,8 @@
    "title": "caps from backend plan, RLS commented out = C-RLS, whether this local build becomes the official shop base is ",
    "status": "admitted",
    "sources": [
-    "~/workspace/custom-skills/platform_laws/LAWS-BOTS-COURT.md#L275",
-    "~/workspace/custom-skills/platform_laws/LAWS-DETAIL-PERBOT-REGISTRY.md#L119"
+    "~/workspace/custom-skills/platform_laws/LAWS-BOTS-COURT.md#L283",
+    "~/workspace/custom-skills/platform_laws/LAWS-DETAIL-PERBOT-REGISTRY.md#L121"
    ],
    "description": "caps from backend plan, RLS commented out = C-RLS, whether this local build becomes the official shop base is the owner's decision = C-SHOPBASE (decide, then one shop truth; two shop codebases selling = written wrong).",
    "bot": "shop-support",
@@ -8117,11 +8117,11 @@
     "~/workspace/custom-skills/platform_laws/LAWS-BOTS-COURT.md#L201",
     "~/workspace/custom-skills/platform_laws/LAWS-DETAIL-PERBOT-REGISTRY.md#L86"
    ],
-   "description": "wiring signed ads.view only. Bot+sales test packages timed out at 600 s = C-VPNTEST (full clean run before sale).",
+   "description": "wiring signed ads.view only, PriceSet=false",
    "bot": "vpn",
    "title_fa": "فروش VPN — wiring signed ads.view only",
    "keywords": [
-    "C-VPNTEST",
+    "PriceSet",
     "ads",
     "campaign",
     "nats",
@@ -8151,6 +8151,47 @@
     "فروش VPN — wiring signed ads.view only",
     "فروشVPN—wiringsignedads.viewonly",
     "فروش‌VPN‌—‌wiring‌signed‌ads.view‌only"
+   ]
+  },
+  {
+   "id": "law:LAW-BOT-VPN-08",
+   "type": "law",
+   "name": "LAW-BOT-VPN-08",
+   "title": "پنل واقعی مشتری، استثنای TLS و http، SSRF، توکن اشتراک و هویت نمونه — Real customer panels, TLS/http exception",
+   "status": "admitted",
+   "sources": [
+    "~/workspace/custom-skills/platform_laws/LAWS-BOTS-COURT.md#L201",
+    "~/workspace/custom-skills/platform_laws/LAWS-BOTS-COURT.md#L209",
+    "~/workspace/custom-skills/platform_laws/LAWS-DETAIL-PERBOT-REGISTRY.md#L86",
+    "~/workspace/custom-skills/platform_laws/LAWS-DETAIL-PERBOT-REGISTRY.md#L92",
+    "~/workspace/custom-skills/platform_laws/LAWS-RULESSKILL.md#L498"
+   ],
+   "description": "real customer panels: written TLS/http exception with certificate pinning, SSRF destination guard, subscription token hash+sealed, backup identifier allow-list, per-instance identity with no shared secret. Bot+sales test packages timed out at 600 s = C-VPNTEST (full clean run before sale).",
+   "bot": "vpn",
+   "title_fa": "فروش VPN — پنل واقعی مشتری، استثنای TLS و http، SSRF، توکن اشتراک و هویت نمونه — Real customer panels, TLS/http exception",
+   "keywords": [
+    "C-VPNTEST",
+    "api",
+    "http",
+    "security",
+    "ssrf",
+    "vpn",
+    "webhook",
+    "اشتراک",
+    "امنیت",
+    "فروش VPN",
+    "فروشVPN",
+    "فروش‌VPN",
+    "وی پی ان",
+    "ویپیان",
+    "وی‌پی‌ان",
+    "کانفیگ"
+   ],
+   "primary_keywords": [],
+   "aliases": [
+    "فروش VPN — پنل واقعی مشتری، استثنای TLS و http، SSRF، توکن اشتراک و هویت نمونه — Real customer panels, TLS/http exception",
+    "فروشVPN—پنلواقعیمشتری،استثنایTLSوhttp،SSRF،توکناشتراکوهویتنمونه—Realcustomerpanels,TLS/httpexception",
+    "فروش‌VPN‌—‌پنل‌واقعی‌مشتری،‌استثنای‌TLS‌و‌http،‌SSRF،‌توکن‌اشتراک‌و‌هویت‌نمونه‌—‌Real‌customer‌panels,‌TLS/http‌exception"
    ]
   },
   {
@@ -8431,7 +8472,7 @@
    "title": "Standard Telegram bot admin panel, same shape for all bots",
    "status": "approved",
    "sources": [
-    "~/workspace/custom-skills/platform_laws/LAWS-BOTS-COURT.md#L405",
+    "~/workspace/custom-skills/platform_laws/LAWS-BOTS-COURT.md#L413",
     "~/workspace/custom-skills/platform_laws/LAWS-CATALOG.md#L4",
     "~/workspace/custom-skills/platform_laws/LAWS-COURT-CYCLE8.md#L73",
     "~/workspace/custom-skills/platform_laws/LAWS-COURT-CYCLE8.md#L75",
@@ -8863,7 +8904,7 @@
    "sources": [
     "~/workspace/custom-skills/platform_laws/LAWS-BOTS-COURT.md#L7",
     "~/workspace/custom-skills/platform_laws/LAWS-BOTS-COURT.md#L82",
-    "~/workspace/custom-skills/platform_laws/LAWS-BOTS-COURT.md#L425",
+    "~/workspace/custom-skills/platform_laws/LAWS-BOTS-COURT.md#L433",
     "~/workspace/custom-skills/platform_laws/LAWS-COURT-CYCLE1.md#L249",
     "~/workspace/custom-skills/platform_laws/LAWS-COURT-CYCLE1.md#L345",
     "~/workspace/custom-skills/platform_laws/LAWS-COURT-CYCLE1_BACKEND-DETAIL.md#L171",
@@ -8912,7 +8953,7 @@
     "~/workspace/custom-skills/platform_laws/LAWS-DETAIL-COURTS-AND-AUDITS.md#L56",
     "~/workspace/custom-skills/platform_laws/LAWS-DETAIL-COURTS-AND-AUDITS.md#L174",
     "~/workspace/custom-skills/platform_laws/LAWS-DETAIL-DATA-AND-BOTADMIN.md#L145",
-    "~/workspace/custom-skills/platform_laws/LAWS-DETAIL-PERBOT-REGISTRY.md#L245",
+    "~/workspace/custom-skills/platform_laws/LAWS-DETAIL-PERBOT-REGISTRY.md#L247",
     "~/workspace/custom-skills/platform_laws/LAWS-GAME.md#L10",
     "~/workspace/custom-skills/platform_laws/LAWS-NFT.md#L13",
     "~/workspace/custom-skills/platform_laws/LAWS-SECRETARIES.md#L11",
@@ -9958,8 +9999,8 @@
     "~/workspace/custom-skills/platform_laws/LAWS-COURT-CYCLE8.md#L31",
     "~/workspace/custom-skills/platform_laws/LAWS-COURT-CYCLE8.md#L96",
     "~/workspace/custom-skills/platform_laws/LAWS-DETAIL-COURTS-AND-AUDITS.md#L174",
-    "~/workspace/custom-skills/platform_laws/LAWS-DETAIL-PERBOT-REGISTRY.md#L139",
-    "~/workspace/custom-skills/platform_laws/LAWS-DETAIL-PERBOT-REGISTRY.md#L196",
+    "~/workspace/custom-skills/platform_laws/LAWS-DETAIL-PERBOT-REGISTRY.md#L141",
+    "~/workspace/custom-skills/platform_laws/LAWS-DETAIL-PERBOT-REGISTRY.md#L198",
     "~/workspace/custom-skills/platform_laws/LAWS-SECRETARIES.md#L115",
     "~/workspace/custom-skills/platform_laws/LAWS-WEB.md#L49",
     "~/workspace/custom-skills/platform_laws/LAWS-WEBPROJECT.md#L130",
@@ -11546,7 +11587,7 @@
     "~/workspace/custom-skills/platform_laws/LAWS-DETAIL-COURTS-AND-AUDITS.md#L64",
     "~/workspace/custom-skills/platform_laws/LAWS-DETAIL-OPS-REGISTRY-BACKUP.md#L36",
     "~/workspace/custom-skills/platform_laws/LAWS-DETAIL-OPS-REGISTRY-BACKUP.md#L272",
-    "~/workspace/custom-skills/platform_laws/LAWS-DETAIL-PERBOT-REGISTRY.md#L266",
+    "~/workspace/custom-skills/platform_laws/LAWS-DETAIL-PERBOT-REGISTRY.md#L268",
     "~/workspace/custom-skills/platform_laws/LAWS-GAME.md#L9",
     "~/workspace/custom-skills/platform_laws/LAWS-NFT.md#L10",
     "~/workspace/custom-skills/platform_laws/LAWS-SECRETARIES.md#L10",
@@ -11960,8 +12001,8 @@
     "~/workspace/custom-skills/platform_laws/LAWS-DETAIL-DATA-AND-BOTADMIN.md#L136",
     "~/workspace/custom-skills/platform_laws/LAWS-DETAIL-OPS-REGISTRY-BACKUP.md#L192",
     "~/workspace/custom-skills/platform_laws/LAWS-DETAIL-PERBOT-REGISTRY.md#L55",
-    "~/workspace/custom-skills/platform_laws/LAWS-DETAIL-PERBOT-REGISTRY.md#L234",
-    "~/workspace/custom-skills/platform_laws/LAWS-DETAIL-PERBOT-REGISTRY.md#L235",
+    "~/workspace/custom-skills/platform_laws/LAWS-DETAIL-PERBOT-REGISTRY.md#L236",
+    "~/workspace/custom-skills/platform_laws/LAWS-DETAIL-PERBOT-REGISTRY.md#L237",
     "~/workspace/custom-skills/platform_laws/LAWS-GAME.md#L9",
     "~/workspace/custom-skills/platform_laws/LAWS-GAME.md#L88",
     "~/workspace/custom-skills/platform_laws/LAWS-NFT.md#L10",
@@ -12759,7 +12800,7 @@
     "~/workspace/custom-skills/platform_laws/LAWS-AGENT.md#L306",
     "~/workspace/custom-skills/platform_laws/LAWS-BOTS-COURT.md#L12",
     "~/workspace/custom-skills/platform_laws/LAWS-BOTS-COURT.md#L27",
-    "~/workspace/custom-skills/platform_laws/LAWS-BOTS-COURT.md#L430",
+    "~/workspace/custom-skills/platform_laws/LAWS-BOTS-COURT.md#L438",
     "~/workspace/custom-skills/platform_laws/LAWS-CATALOG.md#L4",
     "~/workspace/custom-skills/platform_laws/LAWS-COURT-CYCLE1_BACKEND-DETAIL.md#L19",
     "~/workspace/custom-skills/platform_laws/LAWS-COURT-CYCLE1_BACKEND-DETAIL.md#L50",
@@ -12832,7 +12873,7 @@
     "~/workspace/custom-skills/platform_laws/LAWS-DETAIL-OPS-REGISTRY-BACKUP.md#L60",
     "~/workspace/custom-skills/platform_laws/LAWS-DETAIL-OPS-REGISTRY-BACKUP.md#L217",
     "~/workspace/custom-skills/platform_laws/LAWS-DETAIL-PERBOT-REGISTRY.md#L24",
-    "~/workspace/custom-skills/platform_laws/LAWS-DETAIL-PERBOT-REGISTRY.md#L204",
+    "~/workspace/custom-skills/platform_laws/LAWS-DETAIL-PERBOT-REGISTRY.md#L206",
     "~/workspace/custom-skills/platform_laws/LAWS-EDGE.md#L10",
     "~/workspace/custom-skills/platform_laws/LAWS-EDGE.md#L52",
     "~/workspace/custom-skills/platform_laws/LAWS-EDGE.md#L71",
@@ -13067,7 +13108,7 @@
    "sources": [
     "~/workspace/custom-skills/platform_laws/LAWS-BOTS-COURT.md#L8",
     "~/workspace/custom-skills/platform_laws/LAWS-BOTS-COURT.md#L108",
-    "~/workspace/custom-skills/platform_laws/LAWS-BOTS-COURT.md#L424",
+    "~/workspace/custom-skills/platform_laws/LAWS-BOTS-COURT.md#L432",
     "~/workspace/custom-skills/platform_laws/LAWS-COURT-CYCLE1_PRODUCT-FRONTEND-DETAIL.md#L76",
     "~/workspace/custom-skills/platform_laws/LAWS-COURT-CYCLE1_PRODUCT-FRONTEND-DETAIL.md#L102",
     "~/workspace/custom-skills/platform_laws/LAWS-COURT-CYCLE1_PRODUCT-FRONTEND-DETAIL.md#L116",
@@ -13772,7 +13813,7 @@
     "~/workspace/custom-skills/platform_laws/LAWS-ADS.md#L57",
     "~/workspace/custom-skills/platform_laws/LAWS-BOTS-COURT.md#L4",
     "~/workspace/custom-skills/platform_laws/LAWS-BOTS-COURT.md#L50",
-    "~/workspace/custom-skills/platform_laws/LAWS-BOTS-COURT.md#L405",
+    "~/workspace/custom-skills/platform_laws/LAWS-BOTS-COURT.md#L413",
     "~/workspace/custom-skills/platform_laws/LAWS-CATALOG.md#L4",
     "~/workspace/custom-skills/platform_laws/LAWS-COURT-CYCLE1_BACKEND-DETAIL.md#L40",
     "~/workspace/custom-skills/platform_laws/LAWS-COURT-CYCLE1_BACKEND-DETAIL.md#L52",
@@ -13834,7 +13875,7 @@
     "~/workspace/custom-skills/platform_laws/LAWS-DETAIL-COURTS-AND-AUDITS.md#L165",
     "~/workspace/custom-skills/platform_laws/LAWS-DETAIL-DATA-AND-BOTADMIN.md#L135",
     "~/workspace/custom-skills/platform_laws/LAWS-DETAIL-PERBOT-REGISTRY.md#L83",
-    "~/workspace/custom-skills/platform_laws/LAWS-DETAIL-PERBOT-REGISTRY.md#L237",
+    "~/workspace/custom-skills/platform_laws/LAWS-DETAIL-PERBOT-REGISTRY.md#L239",
     "~/workspace/custom-skills/platform_laws/LAWS-GAME.md#L9",
     "~/workspace/custom-skills/platform_laws/LAWS-NATS.md#L92",
     "~/workspace/custom-skills/platform_laws/LAWS-NFT.md#L11",
@@ -15562,7 +15603,7 @@
     "~/workspace/custom-skills/platform_laws/LAWS-DETAIL-COURTS-AND-AUDITS.md#L91",
     "~/workspace/custom-skills/platform_laws/LAWS-DETAIL-COURTS-AND-AUDITS.md#L212",
     "~/workspace/custom-skills/platform_laws/LAWS-DETAIL-OPS-REGISTRY-BACKUP.md#L218",
-    "~/workspace/custom-skills/platform_laws/LAWS-DETAIL-PERBOT-REGISTRY.md#L138",
+    "~/workspace/custom-skills/platform_laws/LAWS-DETAIL-PERBOT-REGISTRY.md#L140",
     "~/workspace/custom-skills/platform_laws/LAWS-NFT.md#L73",
     "~/workspace/custom-skills/platform_laws/LAWS-SECRETARIES.md#L13",
     "~/workspace/custom-skills/platform_laws/LAWS-SECRETARIES.md#L63",
@@ -27383,6 +27424,12 @@
    "note": "law reference and the advertising exception; old debt is counted in a"
   },
   {
+   "from": "law:LAW-BOT-VPN-08",
+   "to": "section:registry",
+   "type": "exception",
+   "note": "- Keywords: استثنای TLS پنل مشتری، گواهی خودامضا، pin اثر انگشت، SSRF مقصد داخلی، توکن اشتراک hash sealed، هویت نمونه VPN | customer panel TLS exception, self-signed certificate pin, SSRF internal des"
+  },
+  {
    "from": "law:LAW-BOTADMIN-01",
    "to": "section:registry",
    "type": "exception",
@@ -28734,6 +28781,12 @@
   },
   {
    "from": "law:LAW-BOT-VPN-07",
+   "to": "bot:vpn",
+   "type": "law_bot",
+   "note": ""
+  },
+  {
+   "from": "law:LAW-BOT-VPN-08",
    "to": "bot:vpn",
    "type": "law_bot",
    "note": ""
@@ -30540,13 +30593,19 @@
   },
   {
    "from": "law:LAW-BOT-VPN-07",
-   "to": "law:LAW-PAY-01",
+   "to": "law:LAW-SYNC-01",
    "type": "law_law",
    "note": "governing platform law"
   },
   {
-   "from": "law:LAW-BOT-VPN-07",
-   "to": "law:LAW-SYNC-01",
+   "from": "law:LAW-BOT-VPN-08",
+   "to": "law:LAW-MONEY-01",
+   "type": "law_law",
+   "note": "governing platform law"
+  },
+  {
+   "from": "law:LAW-BOT-VPN-08",
+   "to": "law:LAW-PAY-01",
    "type": "law_law",
    "note": "governing platform law"
   },
@@ -35791,6 +35850,18 @@
   {
    "from": "law:LAW-BOT-VPN-07",
    "to": "section:nats",
+   "type": "law_section",
+   "note": ""
+  },
+  {
+   "from": "law:LAW-BOT-VPN-08",
+   "to": "section:backend",
+   "type": "law_section",
+   "note": ""
+  },
+  {
+   "from": "law:LAW-BOT-VPN-08",
+   "to": "section:bot",
    "type": "law_section",
    "note": ""
   },
@@ -43386,6 +43457,36 @@
   },
   {
    "from": "law:LAW-BOT-VPN-07",
+   "to": "skill:telegram_bot_backend",
+   "type": "law_skill",
+   "note": "bot law subject"
+  },
+  {
+   "from": "law:LAW-BOT-VPN-08",
+   "to": "skill:backend_operations_reliability",
+   "type": "law_skill",
+   "note": "bot law subject"
+  },
+  {
+   "from": "law:LAW-BOT-VPN-08",
+   "to": "skill:backend_security_tenancy",
+   "type": "law_skill",
+   "note": "bot law subject"
+  },
+  {
+   "from": "law:LAW-BOT-VPN-08",
+   "to": "skill:payments_wallet_ledger",
+   "type": "law_skill",
+   "note": "bot law subject"
+  },
+  {
+   "from": "law:LAW-BOT-VPN-08",
+   "to": "skill:platform_bot_jury",
+   "type": "law_skill",
+   "note": "bot law subject"
+  },
+  {
+   "from": "law:LAW-BOT-VPN-08",
    "to": "skill:telegram_bot_backend",
    "type": "law_skill",
    "note": "bot law subject"
@@ -53403,13 +53504,13 @@
   "ops": []
  },
  "counts": {
-  "nodes": 516,
-  "edges": 5248,
+  "nodes": 517,
+  "edges": 5258,
   "nodes_by_type": {
    "bot": 18,
    "court": 7,
    "idea": 20,
-   "law": 317,
+   "law": 318,
    "report": 58,
    "section": 8,
    "skill": 38,
@@ -53423,12 +53524,12 @@
    "bot_skill": 249,
    "court_section": 27,
    "court_skill": 7,
-   "exception": 55,
+   "exception": 56,
    "idea_law": 58,
-   "law_bot": 127,
-   "law_law": 845,
-   "law_section": 1117,
-   "law_skill": 1738,
+   "law_bot": 128,
+   "law_law": 846,
+   "law_section": 1119,
+   "law_skill": 1743,
    "report_law": 161,
    "skill_mentions_skill": 22,
    "skill_section": 99,

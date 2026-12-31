@@ -83,13 +83,15 @@ panel dist (guardian/member/promo/vpn), frontend parity unverified.
   platform money out, own sales via kit/payments (LAW-PAY-01 text
   conflict); 04 AES-256-GCM secrets, no key = no boot; 05 guardian
   pairing one-place membership; 06 wiring, full backup missing.
-- vpn (7): LAW-BOT-VPN-01 clean-room only; 02 own panels behind one
+- vpn (8): LAW-BOT-VPN-01 clean-room only; 02 own panels behind one
   driver, unhealthy panel never sold, live panel approval gap; 03
   one payment = at most one config, failure = full refund; 04
   wallet never negative, audited admin money, own sales kit; 05
   my-services renew/extra/location, reminders, grace removal; 06
   backup restore empty-store allow-list, credentials excluded; 07
-  wiring signed ads.view only, PriceSet=false.
+  wiring signed ads.view only, PriceSet=false; 08 LAW-BOT-VPN-08
+  TLS/http written exception with pin, SSRF guard, token hash+sealed,
+  backup allow-list, per-instance identity, no shared secret.
 
 ### New bots group A — 35 laws
 Source: bot-wiring-new-a; report platform-bot-wiring-new-a-fa.md
