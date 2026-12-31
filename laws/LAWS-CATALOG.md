@@ -7,7 +7,7 @@ programmer, jury 12. Verdict and dissent are in the part report
 (`hidden_files/sale-ready/part-catalog-prices-fa.md`). Local, fake/test data,
 no push, no real money.
 
-## LAW-CATALOG-01 — Owner price catalog, one PriceSet, TON rate only in botpay
+## LAW-CATALOG-01 — Owner price catalog, one PriceSet, TON rate from baseprog
 
 - Status: approved 2026-12-31. Source: owner prices given 2026-12-31.
 - Scope: backend, frontend/web, bot, panel — Creator catalog, customer
@@ -25,18 +25,24 @@ no push, no real money.
   proxy, expiry backup/restore, inspector) is proven.
 - Platform bots are catalogued but not sold separately; they are the
   platform. Their separate price is not invented.
-- TON equivalent is computed only from the specified, changeable rate in
-  botpay/wallet (`BOTPAY_TOMAN_PER_TON`, Toman per 1 TON). No rate is
-  hard-coded anywhere. Unset or non-positive rate fails closed: no TON
-  quote, no sale at a guessed rate. Conversion is integer nanoTON,
-  rounded up, never float.
+- TON equivalent is computed only from the live rate baseprog already
+  fetches: walletd (botpay's successor) asks baseprog's currency service
+  over NATS, `svc.v1.currency.symbol` with symbol `gram` in IRT, and
+  answers the one shared quote subject `svc.v1.wallet.ton.quote`.
+  kit/payments takes the rate only through that path (its TONRate hook);
+  no bot, panel or env var keeps its own rate and no rate is hard-coded
+  anywhere. A missing, wrong-symbol, non-positive or stale (older than
+  5 minutes) quote fails closed: no TON quote, no sale at a guessed
+  rate. Conversion is integer nanoTON, rounded up, never float. The
+  rate source is settled by the owner (2026-12-31); it is not an open
+  owner decision.
 - How parts meet: Creator catalog code is the one price truth; the
   customer catalog and admin catalog contracts carry the same fields;
   panel and Creator bot display them; entitlement purchase requires
   PriceSet plus a verified payment reference, so a price alone never
   opens real sale.
 - Test: catalog unit tests (18 entries, owner numbers, package/RAM
-  quote, non-multiple refusal, TON ceil + fail-closed), Creator API and
+  quote, non-multiple refusal, TON ceil + stale/missing-rate fail-closed), Creator API and
   panel type/build checks, entitlement tests.
 
 ## LAW-CATALOG-02 — Previous-bot user extraction section in every creation journey

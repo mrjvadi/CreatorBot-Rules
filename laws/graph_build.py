@@ -657,7 +657,7 @@ def parse_laws(laws_dir):
                             "inspector gate","sellable false","آماده فروش نیست"],
         # sale-ready part 1 court 2026-12-31 (owner prices + extraction section)
         "LAW-CATALOG-01": ["کاتالوگ","قیمت مالک","50000","300000","100000","PriceSet",
-                           "catalog","owner price","botpay rate","نرخ botpay","رم"],
+                           "catalog","owner price","botpay rate","نرخ botpay","رم","نرخ تون","baseprog rate","svc.v1.wallet.ton.quote","svc.v1.currency.symbol","gram"],
         "LAW-CATALOG-02": ["استخراج کاربران","ربات قبلی","extraction","previous bot",
                            "migrated_user_ids","رد کردن استخراج"],
     }
