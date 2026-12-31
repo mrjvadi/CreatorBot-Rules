@@ -1,0 +1,56 @@
+# Court cycle 1 registry — technology, idea and report types
+
+Detail for `LAWS-COURT-CYCLE1.md`. Status meanings: adopt = approved choice, trial = measured trial only, hold = waiting on an owner answer. Every entry names its governing laws; the graph builder turns each line into a node with law edges, searchable in Persian and English (LAW-GRAPH-01). Keep each entry on one line in this exact form — `graph_build.py` parses these lines from `LAWS*.md` files. Open this file when choosing a technology, idea or report type, or when checking an entry's status.
+
+- TECH-go-1-25 — Go 1.25 end of support 2026-08-19, radar hold court cycle 2 | status: hold | laws: LAW-RUN-01, LAW-CI-01, LAW-TEST-01 | keywords: فناوری, technology, go, golang, synctest
+- TECH-jetstream — NATS JetStream durable consumer, dedupe, replayable DLQ | status: adopt | laws: LAW-QUEUE-01, LAW-NATS-02 | keywords: فناوری, technology, صف, queue, jetstream, nats
+- TECH-transactional-outbox — Transactional outbox and inbox | status: adopt | laws: LAW-QUEUE-01, LAW-IDEMP-01 | keywords: فناوری, technology, صف, queue, outbox, inbox
+- TECH-keyset-pagination — Keyset pagination on (created_at, id) | status: adopt | laws: LAW-TENANT-01, LAW-API-01 | keywords: فناوری, technology, داده, database, pagination, صفحه‌بندی
+- TECH-expand-contract — Expand-contract migrations, concurrent index | status: adopt | laws: LAW-MIGRATE-01 | keywords: فناوری, technology, مهاجرت, migration
+- TECH-dragonfly — Dragonfly cache, licence question open | status: hold | laws: LAW-CACHE-01 | keywords: فناوری, technology, کش, cache, dragonfly
+- TECH-cache-gateway — Cache gateway as the only cache path | status: adopt | laws: LAW-CACHE-01, LAW-TENANT-01 | keywords: فناوری, technology, کش, cache, gateway
+- TECH-opentelemetry — OpenTelemetry trace, metric, log with semconv | status: trial | laws: LAW-OBS-01 | keywords: فناوری, technology, مشاهده‌پذیری, observability, opentelemetry, trace
+- TECH-pprof — pprof on internal operator-only endpoint | status: adopt | laws: LAW-OBS-01 | keywords: فناوری, technology, عملکرد, performance, pprof, پروفایل
+- TECH-flight-recorder — Go Flight Recorder for last-seconds trace | status: trial | laws: LAW-OBS-01 | keywords: فناوری, technology, عملکرد, performance, flight recorder
+- TECH-green-tea-gc — Green Tea GC experiment, benchmark-gated only | status: trial | laws: LAW-OBS-01, LAW-RUN-01 | keywords: فناوری, technology, عملکرد, performance, gc
+- TECH-telegram-bot-api-10-5 — Telegram Bot API 10.5 in shared kit client | status: adopt | laws: LAW-BOTUI-01, LAW-WEBHOOK-01, LAW-CREATE-01 | keywords: فناوری, technology, تلگرام, telegram, bot api
+- TECH-k6 — k6 local load test with thresholds, report first | status: trial | laws: LAW-TEST-01, LAW-CACHE-01 | keywords: فناوری, technology, تست بار, load test, k6, عملکرد
+- TECH-playwright — Playwright visual regression at 390, 768, 1440 | status: trial | laws: LAW-FE-A11Y-01, LAW-PANEL-01, LAW-TEST-01 | keywords: فناوری, technology, تست, test, playwright, موبایل, mobile
+- TECH-axe-core — axe-core accessibility gate | status: trial | laws: LAW-FE-A11Y-01 | keywords: فناوری, technology, دسترس‌پذیری, accessibility, axe
+- TECH-govulncheck — govulncheck reachable-vulnerability gate | status: adopt | laws: LAW-CI-01 | keywords: فناوری, technology, امنیت, security, govulncheck
+- TECH-golangci-lint — golangci-lint with staticcheck and gosec | status: trial | laws: LAW-CI-01 | keywords: فناوری, technology, کیفیت, quality, staticcheck, gosec
+- TECH-motion-reduced-motion — Motion reducedMotion=user with motion budget | status: adopt | laws: LAW-FE-A11Y-01, LAW-PANEL-01 | keywords: فناوری, technology, انیمیشن, motion, دسترس‌پذیری
+- TECH-react-compiler — React Compiler, profile-gated trial only | status: trial | laws: LAW-FE-PERF-01 | keywords: فناوری, technology, عملکرد, performance, react
+- TECH-nkey-per-instance — NKey identity per service and per instance | status: adopt | laws: LAW-SIGN-01, LAW-NATS-02, LAW-TENANT-01 | keywords: فناوری, technology, امنیت, security, کلید, key, nkey
+- TECH-envelope-encryption — Envelope encryption with DEK, KEK and key_version | status: adopt | laws: LAW-TOKEN-01, LAW-PRIVACY-01 | keywords: فناوری, technology, راز, secret, رمزنگاری, encryption
+- TECH-sbom-cosign — SBOM, image digest and cosign signature before install | status: trial | laws: LAW-SERVER-05, LAW-RUN-01, LAW-CI-01 | keywords: فناوری, technology, امنیت, security, sbom, زنجیره تأمین, supply chain
+- TECH-wcag-2-2 — WCAG 2.2 AA panel standard | status: adopt | laws: LAW-FE-A11Y-01, LAW-PANEL-01 | keywords: فناوری, technology, دسترس‌پذیری, accessibility, wcag
+- TECH-core-web-vitals — Core Web Vitals budget LCP, INP, CLS | status: adopt | laws: LAW-FE-PERF-01 | keywords: فناوری, technology, عملکرد, performance, core web vitals
+- TECH-singleflight — Singleflight and bounded workers with backpressure | status: adopt | laws: LAW-OBS-01, LAW-CACHE-01, LAW-TENANT-01 | keywords: فناوری, technology, همزمانی, concurrency, singleflight
+- TECH-base-ui-vs-radix — Panel component base Base UI or Radix, owner confirms | status: hold | laws: LAW-PANEL-01, LAW-RUN-01 | keywords: فناوری, technology, پنل, panel, shadcn, radix, base ui
+- IDEA-connection-budget — Per-instance database connection budget | status: adopt | laws: LAW-TENANT-01 | keywords: ایده, idea, داده, database, اتصال, connection
+- IDEA-bounded-worker — Bounded workers, backpressure and deadlines everywhere | status: adopt | laws: LAW-OBS-01, LAW-TENANT-01, LAW-CACHE-01 | keywords: ایده, idea, همزمانی, concurrency, صف, queue
+- IDEA-activation-checklist — Activation checklist 3 to 5 steps, time to first value | status: adopt | laws: LAW-PRODUCT-01 | keywords: ایده, idea, سفر مشتری, journey, فعال‌سازی, activation
+- IDEA-subscription-growth-loop — Subscription growth loop without intermediary | status: adopt | laws: LAW-GROWTH-01, LAW-MONEY-01 | keywords: ایده, idea, رشد, growth
+- IDEA-risk-score — Risk score and rate caps on money and ads paths | status: trial | laws: LAW-SIGN-01, LAW-MONEY-01, LAW-PAY-01 | keywords: ایده, idea, ضدتقلب, fraud, امنیت, security
+- IDEA-sale-gate-checklist — Sale gate checklist in the graph, no sale before P0 closure | status: adopt | laws: LAW-SUBSCRIPTION-01, LAW-MONEY-01, LAW-GRAPH-01, LAW-RUN-01 | keywords: ایده, idea, دروازه فروش, sale gate, قیمت, price
+- IDEA-code-review-checklist — Court code-review checklist with evidence per item | status: adopt | laws: LAW-NOSKIP-01, LAW-TENANT-01, LAW-PAY-01, LAW-CI-01 | keywords: ایده, idea, بازبینی کد, code review, کیفیت, quality
+- IDEA-versioned-price-catalog — Versioned immutable price catalog, one PriceSet | status: adopt | laws: LAW-SUBSCRIPTION-01, LAW-PAY-01 | keywords: ایده, idea, قیمت, price, priceset, اشتراک
+- REPORT-version-reference-matrix — Go version and reference-tree matrix | status: adopt | laws: LAW-RUN-01, LAW-CI-01 | keywords: گزارش, report, نسخه, version, درخت مرجع
+- REPORT-rls-matrix — RLS matrix per tenant table | status: adopt | laws: LAW-TENANT-01, LAW-TEST-01 | keywords: گزارش, report, مستاجر, tenant, rls, داده, database, امنیت
+- REPORT-subject-acl-inventory — Subject and ACL inventory, legacy removal count | status: adopt | laws: LAW-SIGN-01, LAW-NATS-05, LAW-LEGACY-01 | keywords: گزارش, report, امنیت, security, subject, acl
+- REPORT-daily-reconciliation — Daily ledger reconciliation against botpay and TON | status: adopt | laws: LAW-LEDGER-01, LAW-PAY-01 | keywords: گزارش, report, دفتر, ledger, تطبیق, reconciliation, پول
+- REPORT-intermediary-paths-inventory — Escrow and refund paths outside ads inventory | status: adopt | laws: LAW-MONEY-01, LAW-SIGN-01 | keywords: گزارش, report, واسطه, escrow, refund, تبلیغات
+- REPORT-sale-gate — Sale gate evidence per checklist item | status: adopt | laws: LAW-SUBSCRIPTION-01, LAW-GRAPH-01 | keywords: گزارش, report, دروازه فروش, sale gate
+- REPORT-support-sla-csat — Support SLA and CSAT report | status: adopt | laws: LAW-FE-SUPPORT-01 | keywords: گزارش, report, پشتیبانی, support, sla, csat
+- REPORT-text-button-matrix — Text and button matrix per bot, fa and en keys | status: adopt | laws: LAW-BOTUI-01, LAW-FE-I18N-01, LAW-DIGITS-01 | keywords: گزارش, report, متن, text, دکمه, button, تلگرام, telegram
+- REPORT-design-visual-critique — Visual design critique screenshots 390, 768, 1440 | status: adopt | laws: LAW-PANEL-01, LAW-FE-A11Y-01, LAW-FE-CARD-01 | keywords: گزارش, report, موبایل, mobile, طراحی, design, کیفیت
+- REPORT-law-test-matrix — Law to proving-test matrix | status: adopt | laws: LAW-TEST-01, LAW-NOSKIP-01, LAW-GRAPH-01 | keywords: گزارش, report, تست, test, کیفیت, quality, قانون
+- REPORT-local-load — Local load report with p95 and error rate | status: adopt | laws: LAW-TEST-01, LAW-OBS-01 | keywords: گزارش, report, تست بار, load, عملکرد, performance
+- REPORT-docs-health — Documentation health: digits, links, governing law header | status: adopt | laws: LAW-GRAPH-01, LAW-DIGITS-01, LAW-SYNC-01 | keywords: گزارش, report, سند, documentation, مستندات
+- REPORT-code-review — Code review report with checklist evidence | status: adopt | laws: LAW-NOSKIP-01, LAW-CI-01 | keywords: گزارش, report, بازبینی, review, کیفیت, quality
+- REPORT-hot-path-benchmark — Hot-path benchmark before and after | status: adopt | laws: LAW-OBS-01, LAW-RUN-01 | keywords: گزارش, report, عملکرد, performance, بنچمارک, benchmark
+- REPORT-failure-restore-drill — Failure injection and restore drill with timings | status: adopt | laws: LAW-BACKUP-01, LAW-OBS-01, LAW-RUN-01 | keywords: گزارش, report, بازیابی, restore, پشتیبان, backup, قابلیت اطمینان
+- REPORT-release-evidence — Release evidence: digest, SBOM, signature, running commit | status: adopt | laws: LAW-SERVER-05, LAW-RUN-01, LAW-CI-01 | keywords: گزارش, report, تحویل نرم‌افزار, release, امنیت, security
+- REPORT-tenant-deletion — Tenant and user deletion proof across services and backup | status: adopt | laws: LAW-PRIVACY-01, LAW-BACKUP-01 | keywords: گزارش, report, حذف داده, حریم خصوصی, privacy, مستاجر
+- REPORT-compliance-checklist-17-bots — Telegram compliance checklist for all 17 bots | status: adopt | laws: LAW-PRIVACY-01, LAW-PAY-01 | keywords: گزارش, report, حقوقی, legal, تلگرام, telegram, انطباق, compliance

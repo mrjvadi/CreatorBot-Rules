@@ -1,0 +1,5 @@
+name: "platform_laws"
+title: "Platform laws"
+description: "Single law book for the CreatorBot platform: read before any backend, frontend or bot work; anything to be written first enters the laws list, written once for all sections together (e.g. plan in backend and front and Creator bot), brought by section specialists from real source and judged by chief/backend/frontend/bot judges with a 12-person jury."
+category: "Creation"
+include_in_prompt: true

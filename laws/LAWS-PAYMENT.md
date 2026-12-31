@@ -1,0 +1,9 @@
+# Payment laws (قوانین پرداخت) — draft, court pending 2026-12-30
+Source: src/wallet, src/products/kit/payments. No standalone botpay service; wallet is its rewrite, legacy inside wallet.
+Ledger double-entry append-only, sum 0 per asset, idempotency key mandatory, replay same, conflict different; user/hold never negative; only chain:ton, system:issuance:CREDIT, system:treasury (card/manual topup, no chain backing — open risk) negative; external:ton source only except approved withdrawal payout. TON 9 decimals integer, CREDIT internal non-withdrawable, never mixed.
+Debit policy: creator=user:*,treasury,external; ads=user:*,system:ads; aigate=user:*; bots refused on public money subjects. HMAC identity only (shared secret P0).
+Topup: walletbot amount->confirm->address+memo; creator claim->credit topup:<id>->approved crash-safe; ton from chain, card/manual from treasury.
+Spend: CREDIT first then TON 1:1 atomic; spendable vs withdrawable separate. Debit notice after pay/capture: amount, reason, balance after, outbox at-least-once, dedupe debit:<tx>, 10 tries dead.
+Withdraw: request+operator, no server private key; hold on request, cancel/reject refund, approve hold->chain (amount-fee)+revenue fee; tx_hash unique; min 1 TON, fee 0.05 TON, 1 open request. P2P TON only, existing wallet, 5 TON/day, 2 TON each. Limits read from wallet.limits, bot never invents.
+kit/payments per product bot own money/keys/cards DB RLS; methods wallet/card/stars/ton/tron+gateways; card random with daily cap Tehran day, 1h deadline max 1440min, SMS unique +1..999 toman, receipt unique, review, one settle path; held not failed; edge callbacks 72h; no secret/card/URL logged. Card-to-card in kit conflicts LAW-PAY-01 text (botpay only) — court/owner decision.
+Legacy pay.* float64, codes 0/1/2/3, wallet.updated mandatory, bypasses debit policy — removal gap.

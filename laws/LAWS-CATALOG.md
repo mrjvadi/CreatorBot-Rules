@@ -1,0 +1,68 @@
+# Catalog and extraction laws — court 2026-12-31 (sale-ready part 1)
+
+Governing laws read first: LAW-GRAPH-01, LAW-SUBSCRIPTION-01, LAW-MONEY-01,
+LAW-PAY-01, LAW-SYNC-01, LAW-NOSKIP-01, LAW-DIGITS-01, LAW-BOTADMIN-01.
+Court: chief/backend/frontend/bot judges + customer/tester/defensive-hacker/
+programmer, jury 12. Verdict and dissent are in the part report
+(`hidden_files/sale-ready/part-catalog-prices-fa.md`). Local, fake/test data,
+no push, no real money.
+
+## LAW-CATALOG-01 — Owner price catalog, one PriceSet, TON rate only in botpay
+
+- Status: approved 2026-12-31. Source: owner prices given 2026-12-31.
+- Scope: backend, frontend/web, bot, panel — Creator catalog, customer
+  console, platform management, entitlement purchase gate.
+- Rule: one versioned catalog (`owner-2026-12-31`) holds all 18 bots
+  (15 product bots + 3 platform bots: creator, wallet, ads) and the
+  platform itself. Owner prices, monthly, in Toman: one bot 50000;
+  every 10 bots inside a package plan 300000; each 1 GB RAM 100000.
+  No other price number is invented: a package quote whose bot count is
+  not a multiple of 10 is refused until the owner prices it, and no
+  discount, grace or proration number is derived from examples.
+  PriceSet=true for these owner prices. PriceSet is not Sellable:
+  Sellable stays false for every bot until its whole chain (live NATS
+  identity, shared payment, Postgres/RLS, real Telegram journey, panel
+  proxy, expiry backup/restore, inspector) is proven.
+- Platform bots are catalogued but not sold separately; they are the
+  platform. Their separate price is not invented.
+- TON equivalent is computed only from the specified, changeable rate in
+  botpay/wallet (`BOTPAY_TOMAN_PER_TON`, Toman per 1 TON). No rate is
+  hard-coded anywhere. Unset or non-positive rate fails closed: no TON
+  quote, no sale at a guessed rate. Conversion is integer nanoTON,
+  rounded up, never float.
+- How parts meet: Creator catalog code is the one price truth; the
+  customer catalog and admin catalog contracts carry the same fields;
+  panel and Creator bot display them; entitlement purchase requires
+  PriceSet plus a verified payment reference, so a price alone never
+  opens real sale.
+- Test: catalog unit tests (18 entries, owner numbers, package/RAM
+  quote, non-multiple refusal, TON ceil + fail-closed), Creator API and
+  panel type/build checks, entitlement tests.
+
+## LAW-CATALOG-02 — Previous-bot user extraction section in every creation journey
+
+- Status: approved 2026-12-31. Source: owner correction 2026-12-31 —
+  the extraction *section*, not an extraction price. No extraction price
+  is set, suggested or charged under this law.
+- Scope: backend, bot, frontend/web, panel — Creator bot creation
+  (single plan, inside package, Managed Bots and manual token), panel
+  new-bot journey, catalog/panel capability display.
+- Rule: before a bot is completed, the customer may open the
+  «استخراج کاربران ربات قبلی» section, supply the previous bot's token,
+  and only on the explicit «استخراج کن» press are its users extracted
+  (deduplicated, bots excluded, capped) and carried into the new bot's
+  settings as `migrated_user_ids`. Skip is always present and creation
+  continues automatically. Managed Bots creation does not need
+  extraction, but the optional section is offered there too for a
+  customer arriving from a previous bot; it is never forced.
+- Safety: the previous token message is deleted, the token is sealed
+  bound to user+flow, never logged or stored in panel draft storage,
+  and is dropped after extraction/skip. Extraction without the token
+  plus the explicit press is forbidden; a forged callback extracts
+  nothing.
+- Catalog/panel: every product bot entry states extraction is
+  available in its creation journey; platform bots state it is not a
+  customer creation feature. The same truth in Creator, panel and
+  catalog (LAW-SYNC-01).
+- Test: botui extraction tests (explicit press only, skip, managed
+  offer), panel build, catalog tests.

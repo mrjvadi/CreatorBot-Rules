@@ -1,0 +1,233 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>گراف مرکزی پلتفرم — LAW-GRAPH-01</title>
+<style>
+  :root{--bg:#0f1115;--card:#1a1e27;--card2:#222836;--text:#f2f4f8;--muted:#a7b0c0;
+        --line:#313a4d;--accent:#5ea8ff;--ok:#4cc38a;--warn:#e5b567;--err:#f0837a}
+  *{box-sizing:border-box} body{margin:0;background:var(--bg);color:var(--text);
+    font-family:system-ui,"Segoe UI",Tahoma,sans-serif;line-height:1.7}
+  header{padding:20px;max-width:1200px;margin:auto}
+  h1{font-size:24px;margin:0 0 4px} .muted{color:var(--muted)}
+  main{max-width:1200px;margin:auto;padding:0 20px 40px;display:grid;gap:16px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px}
+  .stats{display:flex;gap:10px;flex-wrap:wrap}
+  .stat{background:var(--card2);border-radius:12px;padding:10px 16px;min-width:110px}
+  .stat b{font-size:22px;display:block}
+  input,select,textarea{background:var(--card2);color:var(--text);border:1px solid var(--line);
+    border-radius:10px;padding:10px 12px;font:inherit;width:100%}
+  button{background:var(--accent);color:#08111f;border:0;border-radius:10px;
+    padding:10px 16px;font:inherit;font-weight:700;cursor:pointer}
+  button.ghost{background:var(--card2);color:var(--text);border:1px solid var(--line)}
+  button.danger{background:transparent;color:var(--err);border:1px solid var(--err);padding:4px 10px}
+  .row{display:flex;gap:10px;flex-wrap:wrap;align-items:end}
+  .row>*{flex:1;min-width:160px} .row>button{flex:0}
+  label{display:block;color:var(--muted);font-size:14px;margin-bottom:4px}
+  .law{border-top:1px solid var(--line);padding:12px 4px;cursor:pointer}
+  .law:hover{background:var(--card2)} .law b{color:var(--accent)}
+  .chip{display:inline-block;background:var(--card2);border:1px solid var(--line);
+    border-radius:999px;padding:2px 10px;margin:2px;font-size:13px}
+  .chip button{background:none;color:var(--err);padding:0 2px;font-weight:700}
+  #msg{white-space:pre-wrap} .ok{color:var(--ok)} .err{color:var(--err)} .warn{color:var(--warn)}
+  svg{width:100%;height:420px;background:var(--card2);border-radius:12px}
+  svg text{fill:var(--text);font-size:11px} svg line{stroke:var(--line)}
+  svg circle{cursor:pointer;stroke:var(--bg);stroke-width:2}
+  .grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+  @media(max-width:800px){.grid2{grid-template-columns:1fr}}
+  code{direction:ltr;unicode-bidi:embed}
+</style>
+</head>
+<body>
+<header>
+  <h1>گراف مرکزی پلتفرم</h1>
+  <div class="muted">LAW-GRAPH-01 — جستجو، ویرایش قانون/بخش، وصل قانون به بخش/ربات/وب، ارجاع به فایل/جا. ذخیره در <code>GRAPH.json</code> و بازسازی <code>GRAPH.md</code>.</div>
+  <div class="stats" id="stats" style="margin-top:14px"></div>
+  <p id="msg"></p>
+</header>
+<main>
+  <section class="card">
+    <div class="row">
+      <div style="flex:3"><label>جستجو در گره‌ها</label>
+        <input id="q" placeholder="مثلاً آپلودر یا پرداخت یا LAW-BOT-UPLOADER-02 یا member.check"></div>
+      <div><label>نوع</label><select id="type">
+        <option value="">همه</option><option value="law">قانون</option>
+        <option value="section">بخش</option><option value="skill">skill</option>
+        <option value="court">دادگاه</option><option value="bot">ربات</option>
+        <option value="web">وب</option><option value="reference">ارجاع</option>
+      </select></div>
+      <button onclick="doSearch()">جستجو</button>
+    </div>
+    <div id="results"></div>
+  </section>
+
+  <section class="card">
+    <h2>نمایش گراف <span class="muted" id="graphTitle"></span></h2>
+    <svg id="svg" viewBox="0 0 900 420"></svg>
+    <div class="muted">گره انتخاب‌شده و همسایه‌هایش؛ روی هر گره بزن تا انتخاب شود.</div>
+  </section>
+
+  <div class="grid2">
+    <section class="card" id="detail"><h2>جزئیات گره</h2><p class="muted">یک قانون یا گره انتخاب کن.</p></section>
+    <section class="card">
+      <h2>افزودن</h2>
+      <label>قانون تازه (نام مثل LAW-AREA-01) + بخش‌ها با کاما</label>
+      <div class="row"><input id="newLaw" placeholder="LAW-EXAMPLE-01">
+        <input id="newLawTitle" placeholder="عنوان"><input id="newLawSecs" placeholder="backend,bot">
+        <button onclick="addLaw()">افزودن قانون</button></div>
+      <label style="margin-top:14px">بخش تازه</label>
+      <div class="row"><input id="newSec" placeholder="slug"><input id="newSecTitle" placeholder="عنوان فارسی">
+        <button onclick="addNode('section','newSec','newSecTitle')">افزودن بخش</button></div>
+      <label style="margin-top:14px">ربات / وب تازه</label>
+      <div class="row"><select id="newTargetType"><option value="bot">ربات</option><option value="web">وب</option></select>
+        <input id="newTarget" placeholder="slug"><input id="newTargetTitle" placeholder="عنوان">
+        <button onclick="addTarget()">افزودن</button></div>
+      <h2 style="margin-top:22px">اعتبارسنجی</h2>
+      <button class="ghost" onclick="doValidate()">بررسی کامل گراف</button>
+      <div id="validation"></div>
+    </section>
+  </div>
+
+  <section class="card"><h2>فهرست قوانین</h2><div id="laws"></div></section>
+</main>
+<script>
+let G=null, selected="law:LAW-GRAPH-01";
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const byId=id=>G.nodes.find(n=>n.id===id);
+const out=(id,t)=>G.edges.filter(e=>e.from===id&&(!t||e.type===t));
+const inc=(id,t)=>G.edges.filter(e=>e.to===id&&(!t||e.type===t));
+function msg(t,cls){$("msg").textContent=t;$("msg").className=cls||""}
+async function api(path,body){
+  const r=await fetch(path,body?{method:"POST",headers:{"Content-Type":"application/json"},
+    body:JSON.stringify(body)}:{});
+  const d=await r.json();
+  if(!r.ok) throw new Error(d.error||r.status);
+  return d;
+}
+async function load(){
+  G=await api("/api/graph");
+  const c=G.counts,bt=c.nodes_by_type;
+  $("stats").innerHTML=[["گره",c.nodes],["یال",c.edges],["قانون",bt.law||0],["skill",bt.skill||0],
+    ["بخش",bt.section||0],["دادگاه",bt.court||0],["ربات",bt.bot||0],["وب",bt.web||0],["ارجاع",bt.reference||0]]
+    .map(([k,v])=>`<div class="stat"><b>${v}</b>${k}</div>`).join("");
+  renderLaws(); select(selected,false);
+}
+function renderLaws(){
+  $("laws").innerHTML=G.nodes.filter(n=>n.type==="law").map(n=>{
+    const secs=out(n.id,"law_section").map(e=>byId(e.to)?.name).join(", ");
+    const links=out(n.id).filter(e=>["law_bot","law_web","law_reference"].includes(e.type))
+      .map(e=>`${e.type}: ${esc(byId(e.to)?.title||e.to)}`).join(" | ");
+    return `<div class="law" onclick="select('${n.id}')"><b>${esc(n.name)}</b> — ${esc(n.title)}
+      <span class="muted">[${esc(n.status||"")}] بخش‌ها: ${esc(secs)||'<span class="warn">بدون بخش</span>'}
+      ${links?"<br>"+links:""}</span></div>`;
+  }).join("");
+}
+async function doSearch(){
+  const d=await api(`/api/search?q=${encodeURIComponent($("q").value)}&type=${$("type").value}`);
+  $("results").innerHTML=`<p>${d.results.length} نتیجه${d.results.length>100?" — 100 نتیجه اول نشان داده می‌شود":""}</p>`+d.results.slice(0,100).map(n=>
+    `<div class="law" onclick="select('${n.id}')"><b>${esc(n.id)}</b> — ${esc(n.title_fa||n.title||"")}
+      <span class="muted">[${esc(n.type)}${n.status?" | "+esc(n.status):""}${n.bot?" | "+esc(n.bot):""}]</span></div>`).join("");
+}
+function drawGraph(){
+  const center=byId(selected); if(!center) return;
+  $("graphTitle").textContent="— "+center.id;
+  const neigh=[...new Set([...out(selected),...inc(selected)]
+    .map(e=>e.from===selected?e.to:e.from))].slice(0,60);
+  const ids=[selected,...neigh], pos={};
+  ids.forEach((id,i)=>{
+    if(i===0){pos[id]=[450,210];return}
+    const a=2*Math.PI*(i-1)/Math.max(1,neigh.length);
+    pos[id]=[450+360*Math.cos(a),210+175*Math.sin(a)];
+  });
+  const color={law:"#5ea8ff",section:"#4cc38a",skill:"#b18cff",court:"#e5b567",
+               bot:"#f0837a",web:"#6ee7d8",reference:"#a7b0c0"};
+  const lines=G.edges.filter(e=>pos[e.from]&&pos[e.to]).map(e=>
+    `<line x1="${pos[e.from][0]}" y1="${pos[e.from][1]}" x2="${pos[e.to][0]}" y2="${pos[e.to][1]}"/>`).join("");
+  const circles=ids.map(id=>{const n=byId(id);if(!n)return"";
+    return `<g onclick="select('${id}')"><circle cx="${pos[id][0]}" cy="${pos[id][1]}"
+      r="${id===selected?16:10}" fill="${color[n.type]||"#999"}"/>
+      <text x="${pos[id][0]+14}" y="${pos[id][1]+4}">${esc(n.name)}</text></g>`}).join("");
+  $("svg").innerHTML=lines+circles;
+}
+function chip(e,label,removable){
+  return `<span class="chip">${esc(label)}${removable?
+    ` <button title="حذف یال" onclick="removeEdge('${e.from}','${e.to}','${e.type}')">×</button>`:""}</span>`;
+}
+function select(id,scroll=true){
+  selected=id; const n=byId(id); if(!n) return;
+  drawGraph();
+  let h=`<h2>${esc(n.id)}</h2><p class="muted">نوع: ${esc(n.type)} ${n.status?"| وضعیت: "+esc(n.status):""}
+    ${n.path?"<br>جا: <code>"+esc(n.path)+"</code>":""}
+    ${(n.sources||[]).length?"<br>منبع: "+n.sources.map(esc).join(", "):""}</p>`;
+  const meta=[["توضیح",n.description],["کلیدواژه",(n.keywords||[]).join(", ")],
+    ["subject",(n.subjects||[]).join(", ")],["capability",(n.capabilities||[]).join(", ")],
+    ["رویداد",(n.events||[]).join(", ")],["دستور اصلاحی",(n.orders||[]).join(", ")],
+    ["صفحه پنل",n.panel_pages],["قانون‌ها",n.law_count]].filter(([,v])=>v);
+  if(meta.length) h+=meta.map(([k,v])=>`<p><b>${k}:</b> ${esc(v)}</p>`).join("");
+  const relTypes=["law_bot","bot_governing_law","bot_related_law","law_law","bot_bot"];
+  const rel=[...out(id),...inc(id)].filter(e=>relTypes.includes(e.type))
+    .map(e=>({e,other:e.from===id?e.to:e.from}));
+  if(rel.length) h+=`<h3>مرتبط مستقیم (قانون/ربات، بدون عبور از بخش و skill)</h3>`+
+    rel.map(({e,other})=>`<span class="chip" onclick="select('${other}')" style="cursor:pointer">${esc(e.type)}: ${esc(byId(other)?.name||other)}</span>`).join("");
+  if(n.type==="law"||n.type==="section"||n.type==="bot"||n.type==="web"||n.type==="reference"){
+    h+=`<label>عنوان</label><div class="row"><input id="editTitle" value="${esc(n.title||n.title_fa||"")}">
+      <button onclick="editNode()">ذخیره ویرایش</button></div>`;
+  }
+  if(n.type==="law"){
+    const secs=out(id,"law_section"), secIds=new Set(secs.map(e=>e.to));
+    h+=`<h3>بخش‌ها</h3>`+secs.map(e=>chip(e,byId(e.to)?.name,true)).join("");
+    h+=`<div class="row" style="margin-top:8px"><select id="addSec">${
+      G.nodes.filter(s=>s.type==="section"&&!secIds.has(s.id))
+        .map(s=>`<option value="${s.id}">${esc(s.name)}</option>`).join("")}</select>
+      <button onclick="addEdge('${id}',$('addSec').value,'law_section')">افزودن قانون به بخش</button></div>`;
+    const links=out(id).filter(e=>["law_bot","law_web"].includes(e.type));
+    h+=`<h3>ربات/وب وصل</h3>`+(links.map(e=>chip(e,`${e.type}: ${byId(e.to)?.title||e.to}`,true)).join("")||'<span class="muted">ندارد</span>');
+    h+=`<div class="row" style="margin-top:8px"><select id="linkType"><option value="bot">ربات</option>
+      <option value="web">وب</option></select><input id="linkName" placeholder="slug ربات/وب">
+      <input id="linkTitle" placeholder="عنوان"><button onclick="linkLaw()">وصل کن</button></div>`;
+    const refs=out(id,"law_reference");
+    h+=`<h3>ارجاع به فایل/جا</h3>`+(refs.map(e=>chip(e,
+      `${byId(e.to)?.title||e.to} — ${byId(e.to)?.path||""}`,true)).join("")||'<span class="muted">ندارد</span>');
+    h+=`<div class="row" style="margin-top:8px"><input id="refLabel" placeholder="برچسب ارجاع">
+      <input id="refPath" placeholder="مسیر فایل یا URL"><button onclick="addRef()">ارجاع بده</button></div>`;
+    h+=`<h3>skillها</h3>`+out(id,"law_skill").map(e=>chip(e,byId(e.to)?.name,false)).join("");
+    h+=`<h3>قانون‌های مرتبط</h3>`+out(id,"law_law").map(e=>chip(e,byId(e.to)?.name,true)).join("");
+  } else {
+    h+=`<h3>یال‌های ورودی</h3>`+inc(id).slice(0,80).map(e=>chip(e,`${e.type}: ${byId(e.from)?.name||e.from}`,false)).join("");
+    h+=`<h3>یال‌های خروجی</h3>`+out(id).slice(0,80).map(e=>chip(e,`${e.type}: ${byId(e.to)?.name||e.to}`,false)).join("");
+    if(["bot","web","reference"].includes(n.type))
+      h+=`<p><button class="danger" onclick="deleteNode('${id}')">حذف این گره</button></p>`;
+  }
+  $("detail").innerHTML=h;
+  if(scroll) $("detail").scrollIntoView({behavior:"smooth",block:"nearest"});
+}
+async function act(fn,ok){try{await fn();msg(ok,"ok");await load()}catch(e){msg("خطا: "+e.message,"err")}}
+const editNode=()=>act(()=>api("/api/edit",{id:selected,
+  fields:byId(selected).type==="section"?{title_fa:$("editTitle").value}:{title:$("editTitle").value}}),"ویرایش ذخیره شد.");
+const addEdge=(f,t,ty)=>act(()=>api("/api/edges",{from:f,to:t,type:ty}),"یال اضافه و ذخیره شد.");
+const removeEdge=(f,t,ty)=>act(()=>api("/api/edges/remove",{from:f,to:t,type:ty}),"یال حذف و ذخیره شد.");
+const linkLaw=()=>act(()=>api("/api/link",{law_id:selected,target_type:$("linkType").value,
+  target_name:$("linkName").value,target_title:$("linkTitle").value}),"قانون وصل و ذخیره شد.");
+const addRef=()=>act(()=>api("/api/reference",{law_id:selected,label:$("refLabel").value,
+  path:$("refPath").value}),"ارجاع ذخیره شد.");
+const addLaw=()=>act(()=>api("/api/nodes",{type:"law",name:$("newLaw").value,title:$("newLawTitle").value,
+  sections:$("newLawSecs").value.split(",").map(s=>s.trim()).filter(Boolean)}),"قانون اضافه شد.");
+const addNode=(type,nameId,titleId)=>act(()=>api("/api/nodes",
+  {type,name:$(nameId).value,title:$(titleId).value}),"گره اضافه شد.");
+const addTarget=()=>act(()=>api("/api/nodes",{type:$("newTargetType").value,
+  name:$("newTarget").value,title:$("newTargetTitle").value}),"ربات/وب اضافه شد.");
+const deleteNode=id=>act(()=>api("/api/nodes/delete",{id}),"گره حذف شد.");
+async function doValidate(){
+  const v=await api("/api/validate");
+  $("validation").innerHTML=`<p class="${v.errors.length?"err":"ok"}">خطا: ${v.errors.length}</p>`
+    +v.errors.map(e=>`<div class="err">${esc(e)}</div>`).join("")
+    +`<p class="warn">هشدار: ${v.warnings.length}</p>`
+    +v.warnings.map(w=>`<div class="warn">${esc(w)}</div>`).join("");
+}
+$("q").addEventListener("keydown",e=>{if(e.key==="Enter")doSearch()});
+load().catch(e=>msg("خطا: "+e.message,"err"));
+</script>
+</body>
+</html>

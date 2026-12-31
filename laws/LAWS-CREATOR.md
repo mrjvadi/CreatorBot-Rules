@@ -1,0 +1,10 @@
+# Creator laws (قوانین Creator) — draft, court pending 2026-12-30
+Source: platform-local-stack/src/creator internal/botui + lang/fa.json (432 keys, 48 buttons, 36 screens; fa only, no en/switch).
+Home: store, my bots, purchases, balance, packages (only if backend plans+switch), wallet link, ads link; attention warning (7 days/grace/ended/unhealthy/stopped). Commands /start /menu /help /cancel /panel_login /panel_password; deep links packages, buy_<plan>, bot_<id>.
+Store/product/plan dynamic catalog; plan table duration/price, domain cap, sponsor note, full note; long plan id -> buy on web.
+Creation: Managed Bots (inline+reply request_managed_bot, token fetch+rotate, AES-GCM seal bound user/plan, 5-min one-time confirm, remove_keyboard after success/insufficient), manual token fallback (message deleted, getMe check), extraction only manual path (old token, extract press, skip button, max 10000, pending updates; no MTProto yet), price recheck, idempotent retry, progress refresh button (no auto %).
+Packages: list own+for sale (bots/CPU/RAM/price/duration/allowed products), buy confirm, create bot inside active package with room; NO package renew/cancel in chat (panel).
+My bots/bot page: status, expiry, renew cost, auto-renew state honest (not executed), renew, auto-renew off/on confirm, copy web address, panel direct login (one-time 10 min), refresh. Purchases 5/page + tracking. Balance spendable TON+CREDIT separate; topup/withdraw only wallet bot. Panel login/password one-time 5 min, rate 5/min, private chat only.
+Switches: shop/packages/renew/bot-settings/panel-link/custom-emoji/rich/broadcast; exempt home/purchases/my bots/balance/auto-renew off.
+Notifications: expiry 7/3/1/grace/stopped bot+package, topup credited/rejected/underpaid, versions/upgrades/fix/security, egress address change.
+Absent: en, search/filter, support/ticket, campaign management, topup/withdraw/transfer/history, rented-bot settings, stop/delete/restart/rename/token swap, refund cancel, package renew, version install.
