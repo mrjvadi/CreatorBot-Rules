@@ -1,180 +1,188 @@
 # وصل قانون به ربات و استثناها — جزئیات گراف مرکزی
 
-127 وصل قانون به ربات و 37 استثنای گراف مرکزی به تاریخ 2026-12-31
-(451 گره، 4225 یال). ستون‌های جا/فایل و یادداشت وصل‌ها خالی‌اند و
-یادداشت بعضی استثناها بریده است؛ متن معتبر قانون‌ها در `LAWS*.md` است.
-بعد از بازسازی گراف با `graph_build.py`، این فهرست را با `GRAPH.json`
-تازه بسنج. نمایه‌ی کوتاه گراف در `GRAPH.md` کنار همین فایل است.
+127 وصل قانون به ربات و 55 استثنا (516 گره، 5248 یال).
 
-## وصل قانون به ربات/وب و ارجاع‌ها (graph-app)
-
-| قانون | نوع | مقصد | جا/فایل | یادداشت |
-|---|---|---|---|---|
-| LAW-BOT-ADS-01 | law_bot | تبلیغات پلتفرم |  |  |
-| LAW-BOT-ADS-02 | law_bot | تبلیغات پلتفرم |  |  |
-| LAW-BOT-ADS-03 | law_bot | تبلیغات پلتفرم |  |  |
-| LAW-BOT-ADS-04 | law_bot | تبلیغات پلتفرم |  |  |
-| LAW-BOT-ADS-05 | law_bot | تبلیغات پلتفرم |  |  |
-| LAW-BOT-ADS-06 | law_bot | تبلیغات پلتفرم |  |  |
-| LAW-BOT-ADS-07 | law_bot | تبلیغات پلتفرم |  |  |
-| LAW-BOT-AICREDIT-01 | law_bot | هوش مصنوعی اعتباری |  |  |
-| LAW-BOT-AICREDIT-02 | law_bot | هوش مصنوعی اعتباری |  |  |
-| LAW-BOT-AICREDIT-03 | law_bot | هوش مصنوعی اعتباری |  |  |
-| LAW-BOT-AICREDIT-04 | law_bot | هوش مصنوعی اعتباری |  |  |
-| LAW-BOT-AICREDIT-05 | law_bot | هوش مصنوعی اعتباری |  |  |
-| LAW-BOT-AICREDIT-06 | law_bot | هوش مصنوعی اعتباری |  |  |
-| LAW-BOT-AICREDIT-07 | law_bot | هوش مصنوعی اعتباری |  |  |
-| LAW-BOT-AICREDIT-08 | law_bot | هوش مصنوعی اعتباری |  |  |
-| LAW-BOT-ANONCHAT-01 | law_bot | صندوق پیام ناشناس |  |  |
-| LAW-BOT-ANONCHAT-02 | law_bot | صندوق پیام ناشناس |  |  |
-| LAW-BOT-ANONCHAT-03 | law_bot | صندوق پیام ناشناس |  |  |
-| LAW-BOT-ANONCHAT-04 | law_bot | صندوق پیام ناشناس |  |  |
-| LAW-BOT-ANONCHAT-05 | law_bot | صندوق پیام ناشناس |  |  |
-| LAW-BOT-ANONCHAT-06 | law_bot | صندوق پیام ناشناس |  |  |
-| LAW-BOT-ANONCHAT-07 | law_bot | صندوق پیام ناشناس |  |  |
-| LAW-BOT-CHANNELPOST-01 | law_bot | مدیریت کانال |  |  |
-| LAW-BOT-CHANNELPOST-02 | law_bot | مدیریت کانال |  |  |
-| LAW-BOT-CHANNELPOST-03 | law_bot | مدیریت کانال |  |  |
-| LAW-BOT-CHANNELPOST-04 | law_bot | مدیریت کانال |  |  |
-| LAW-BOT-CHANNELPOST-05 | law_bot | مدیریت کانال |  |  |
-| LAW-BOT-CHANNELPOST-06 | law_bot | مدیریت کانال |  |  |
-| LAW-BOT-CREATOR-01 | law_bot | کریتور |  |  |
-| LAW-BOT-CREATOR-02 | law_bot | کریتور |  |  |
-| LAW-BOT-CREATOR-03 | law_bot | کریتور |  |  |
-| LAW-BOT-CREATOR-04 | law_bot | کریتور |  |  |
-| LAW-BOT-CREATOR-05 | law_bot | کریتور |  |  |
-| LAW-BOT-CREATOR-06 | law_bot | کریتور |  |  |
-| LAW-BOT-CREATOR-07 | law_bot | کریتور |  |  |
-| LAW-BOT-DIGITALSHOP-01 | law_bot | فروشگاه کالای دیجیتال |  |  |
-| LAW-BOT-DIGITALSHOP-02 | law_bot | فروشگاه کالای دیجیتال |  |  |
-| LAW-BOT-DIGITALSHOP-03 | law_bot | فروشگاه کالای دیجیتال |  |  |
-| LAW-BOT-DIGITALSHOP-04 | law_bot | فروشگاه کالای دیجیتال |  |  |
-| LAW-BOT-DIGITALSHOP-05 | law_bot | فروشگاه کالای دیجیتال |  |  |
-| LAW-BOT-DIGITALSHOP-06 | law_bot | فروشگاه کالای دیجیتال |  |  |
-| LAW-BOT-DIGITALSHOP-07 | law_bot | فروشگاه کالای دیجیتال |  |  |
-| LAW-BOT-DIGITALSHOP-08 | law_bot | فروشگاه کالای دیجیتال |  |  |
-| LAW-BOT-DOWNLOADER-01 | law_bot | دانلودر |  |  |
-| LAW-BOT-DOWNLOADER-02 | law_bot | دانلودر |  |  |
-| LAW-BOT-DOWNLOADER-03 | law_bot | دانلودر |  |  |
-| LAW-BOT-DOWNLOADER-04 | law_bot | دانلودر |  |  |
-| LAW-BOT-DOWNLOADER-05 | law_bot | دانلودر |  |  |
-| LAW-BOT-DOWNLOADER-06 | law_bot | دانلودر |  |  |
-| LAW-BOT-DOWNLOADER-07 | law_bot | دانلودر |  |  |
-| LAW-BOT-DOWNLOADER-08 | law_bot | دانلودر |  |  |
-| LAW-BOT-GIVEAWAY-01 | law_bot | قرعه‌کشی دعوت |  |  |
-| LAW-BOT-GIVEAWAY-02 | law_bot | قرعه‌کشی دعوت |  |  |
-| LAW-BOT-GIVEAWAY-03 | law_bot | قرعه‌کشی دعوت |  |  |
-| LAW-BOT-GIVEAWAY-04 | law_bot | قرعه‌کشی دعوت |  |  |
-| LAW-BOT-GIVEAWAY-05 | law_bot | قرعه‌کشی دعوت |  |  |
-| LAW-BOT-GIVEAWAY-06 | law_bot | قرعه‌کشی دعوت |  |  |
-| LAW-BOT-GIVEAWAY-07 | law_bot | قرعه‌کشی دعوت |  |  |
-| LAW-BOT-GIVEAWAY-08 | law_bot | قرعه‌کشی دعوت |  |  |
-| LAW-BOT-GUARDIAN-01 | law_bot | محافظ |  |  |
-| LAW-BOT-GUARDIAN-02 | law_bot | محافظ |  |  |
-| LAW-BOT-GUARDIAN-03 | law_bot | محافظ |  |  |
-| LAW-BOT-GUARDIAN-04 | law_bot | محافظ |  |  |
-| LAW-BOT-GUARDIAN-05 | law_bot | محافظ |  |  |
-| LAW-BOT-GUARDIAN-06 | law_bot | محافظ |  |  |
-| LAW-BOT-MEMBER-01 | law_bot | ممبر |  |  |
-| LAW-BOT-MEMBER-02 | law_bot | ممبر |  |  |
-| LAW-BOT-MEMBER-03 | law_bot | ممبر |  |  |
-| LAW-BOT-MEMBER-04 | law_bot | ممبر |  |  |
-| LAW-BOT-MEMBER-05 | law_bot | ممبر |  |  |
-| LAW-BOT-MEMBER-06 | law_bot | ممبر |  |  |
-| LAW-BOT-MUSICBOT-01 | law_bot | موسیقی |  |  |
-| LAW-BOT-MUSICBOT-02 | law_bot | موسیقی |  |  |
-| LAW-BOT-MUSICBOT-03 | law_bot | موسیقی |  |  |
-| LAW-BOT-MUSICBOT-04 | law_bot | موسیقی |  |  |
-| LAW-BOT-MUSICBOT-05 | law_bot | موسیقی |  |  |
-| LAW-BOT-MUSICBOT-06 | law_bot | موسیقی |  |  |
-| LAW-BOT-MUSICBOT-07 | law_bot | موسیقی |  |  |
-| LAW-BOT-MUSICBOT-08 | law_bot | موسیقی |  |  |
-| LAW-BOT-PAIDSUB-01 | law_bot | اشتراک کانال خصوصی |  |  |
-| LAW-BOT-PAIDSUB-02 | law_bot | اشتراک کانال خصوصی |  |  |
-| LAW-BOT-PAIDSUB-03 | law_bot | اشتراک کانال خصوصی |  |  |
-| LAW-BOT-PAIDSUB-04 | law_bot | اشتراک کانال خصوصی |  |  |
-| LAW-BOT-PAIDSUB-05 | law_bot | اشتراک کانال خصوصی |  |  |
-| LAW-BOT-PAIDSUB-06 | law_bot | اشتراک کانال خصوصی |  |  |
-| LAW-BOT-PAIDSUB-07 | law_bot | اشتراک کانال خصوصی |  |  |
-| LAW-BOT-PROMO-01 | law_bot | تبلیغات مشتری |  |  |
-| LAW-BOT-PROMO-02 | law_bot | تبلیغات مشتری |  |  |
-| LAW-BOT-PROMO-03 | law_bot | تبلیغات مشتری |  |  |
-| LAW-BOT-PROMO-04 | law_bot | تبلیغات مشتری |  |  |
-| LAW-BOT-PROMO-05 | law_bot | تبلیغات مشتری |  |  |
-| LAW-BOT-PROMO-06 | law_bot | تبلیغات مشتری |  |  |
-| LAW-BOT-PVME-01 | law_bot | پی‌وی من |  |  |
-| LAW-BOT-PVME-02 | law_bot | پی‌وی من |  |  |
-| LAW-BOT-PVME-03 | law_bot | پی‌وی من |  |  |
-| LAW-BOT-PVME-04 | law_bot | پی‌وی من |  |  |
-| LAW-BOT-PVME-05 | law_bot | پی‌وی من |  |  |
-| LAW-BOT-PVME-06 | law_bot | پی‌وی من |  |  |
-| LAW-BOT-PVME-07 | law_bot | پی‌وی من |  |  |
-| LAW-BOT-PVME-08 | law_bot | پی‌وی من |  |  |
-| LAW-BOT-SHOPSUPPORT-01 | law_bot | فروشگاه و پشتیبانی |  |  |
-| LAW-BOT-SHOPSUPPORT-02 | law_bot | فروشگاه و پشتیبانی |  |  |
-| LAW-BOT-SHOPSUPPORT-03 | law_bot | فروشگاه و پشتیبانی |  |  |
-| LAW-BOT-SHOPSUPPORT-04 | law_bot | فروشگاه و پشتیبانی |  |  |
-| LAW-BOT-SHOPSUPPORT-05 | law_bot | فروشگاه و پشتیبانی |  |  |
-| LAW-BOT-SHOPSUPPORT-06 | law_bot | فروشگاه و پشتیبانی |  |  |
-| LAW-BOT-SHOPSUPPORT-07 | law_bot | فروشگاه و پشتیبانی |  |  |
-| LAW-BOT-UPLOADER-01 | law_bot | آپلودر |  |  |
-| LAW-BOT-UPLOADER-02 | law_bot | آپلودر |  |  |
-| LAW-BOT-UPLOADER-03 | law_bot | آپلودر |  |  |
-| LAW-BOT-UPLOADER-04 | law_bot | آپلودر |  |  |
-| LAW-BOT-UPLOADER-05 | law_bot | آپلودر |  |  |
-| LAW-BOT-UPLOADER-06 | law_bot | آپلودر |  |  |
-| LAW-BOT-VPN-01 | law_bot | فروش VPN |  |  |
-| LAW-BOT-VPN-02 | law_bot | فروش VPN |  |  |
-| LAW-BOT-VPN-03 | law_bot | فروش VPN |  |  |
-| LAW-BOT-VPN-04 | law_bot | فروش VPN |  |  |
-| LAW-BOT-VPN-05 | law_bot | فروش VPN |  |  |
-| LAW-BOT-VPN-06 | law_bot | فروش VPN |  |  |
-| LAW-BOT-VPN-07 | law_bot | فروش VPN |  |  |
-| LAW-BOT-WALLET-01 | law_bot | کیف پول |  |  |
-| LAW-BOT-WALLET-02 | law_bot | کیف پول |  |  |
-| LAW-BOT-WALLET-03 | law_bot | کیف پول |  |  |
-| LAW-BOT-WALLET-04 | law_bot | کیف پول |  |  |
-| LAW-BOT-WALLET-05 | law_bot | کیف پول |  |  |
-| LAW-BOT-WALLET-06 | law_bot | کیف پول |  |  |
-| LAW-BOT-WALLET-07 | law_bot | کیف پول |  |  |
-
-## استثناها
-
-- LAW-ADS-REG-01 -> registry: and claims only with no income. The intermediary exception is only
-- LAW-AGENT-REG-01 -> registry: than admission; 8 agentd runs as root (narrow caps; exception or
-- LAW-API-01 -> LAW-BOT-ADS-01: local exception with a startup warning; ads media gets rate cap, cache and
-- LAW-API-01 -> bot: local exception with a startup warning; ads media gets rate cap, cache and
-- LAW-API-01 -> registry: explicit documented exceptions that take their own deadline through
-- LAW-BOTADMIN-01 -> registry: bot's law section; silence is not an exception.
-- LAW-CACHE-01 -> registry: written exception for separate instances stay owner decisions; the
-- LAW-CI-01 -> registry: an explicit verdict each: upgrade, archive, or reasoned exception; no web
-- LAW-FE-CARD-01 -> registry: exceptions in this registry.
-- LAW-FE-I18N-01 -> registry: the only scan exceptions. Incomplete en stays honestly labelled.
-- LAW-FRAUD-01 -> registry: is removed, or it carries an explicit owner exception; there is no third
-- LAW-GAME-06 -> registry: explicitly approves an exception with legal review. TON Connect is
-- LAW-GRAPH-01 -> LAW-BOT-ADS-01: without a law reference and the ads exception turns red; legacy debt is a
-- LAW-GRAPH-01 -> bot: without a law reference and the ads exception turns red; legacy debt is a
-- LAW-GRAPH-01 -> registry: reasons; the Persian-digit exception for normalization character classes
-- LAW-MONEY-01 -> LAW-BOT-ADS-01: the owner ads exception in LAW-MONEY-01 itself. Card-to-card
-- LAW-MONEY-01 -> bot: the owner ads exception in LAW-MONEY-01 itself. Card-to-card
-- LAW-MONEY-01 -> registry: needs the owner's explicit exception.
-- LAW-NATS-09 -> registry: panel, agent, webhook and legacy path — no exceptions by family.
-- LAW-NFT-02 -> LAW-MONEY-01: explicit LAW-MONEY-01 exception. Settlement is atomic through
-- LAW-NOSKIP-01 -> LAW-BOT-ADS-01: LAW-NOSKIP-01, LAW-SYNC-01, LAW-GRAPH-01, LAW-MONEY-01 (ads exception
-- LAW-NOSKIP-01 -> LAW-GRAPH-01: LAW-NOSKIP-01, LAW-SYNC-01, LAW-GRAPH-01, LAW-MONEY-01 (ads exception
-- LAW-NOSKIP-01 -> LAW-MONEY-01: LAW-NOSKIP-01, LAW-SYNC-01, LAW-GRAPH-01, LAW-MONEY-01 (ads exception
-- LAW-NOSKIP-01 -> LAW-SYNC-01: LAW-NOSKIP-01, LAW-SYNC-01, LAW-GRAPH-01, LAW-MONEY-01 (ads exception
-- LAW-NOSKIP-01 -> backend: only, not the other bots (owner, 2026-12-31). Exception: backend to backend — when a bot must connect to the platform or the reverse, both the bot's own laws and the platform laws govern together.
-- LAW-NOSKIP-01 -> bot: LAW-NOSKIP-01, LAW-SYNC-01, LAW-GRAPH-01, LAW-MONEY-01 (ads exception
-- LAW-PANEL-01 -> registry: mapped to the shared constants 768 and 1100 or a named exception with a
-- LAW-PAY-01 -> registry: explicit owner exception for NFT commission), LAW-PAY-01,
-- LAW-RESEARCH-09 -> registry: explicit owner exception and legal review. The digital-shop
-- LAW-RUN-01 -> registry: exception.
-- LAW-SIGN-01 -> LAW-MONEY-01: removed or kept only by explicit owner exception (LAW-MONEY-01).
-- LAW-SYNC-01 -> registry: holds in backend, bot, and web — explicit exception or model
-- LAW-TENANT-01 -> registry: translation exception, and a daftar record with reason when an operator
-- LAW-TEST-01 -> LAW-BOT-ADS-01: a fresh diff without a law reference and the ads exception turns red;
-- LAW-TEST-01 -> bot: a fresh diff without a law reference and the ads exception turns red;
-- LAW-TEST-01 -> registry: exception stays green.
-- LAW-WEBPROJ-05 -> registry: not popups (named Confirm/sheet exceptions only), no refresh or scroll
-
+| قانون | نوع | مقصد | یادداشت |
+|---|---|---|---|
+| law:LAW-BOT-ADS-01 | law_bot | bot:ads |  |
+| law:LAW-BOT-ADS-02 | law_bot | bot:ads |  |
+| law:LAW-BOT-ADS-03 | law_bot | bot:ads |  |
+| law:LAW-BOT-ADS-04 | law_bot | bot:ads |  |
+| law:LAW-BOT-ADS-05 | law_bot | bot:ads |  |
+| law:LAW-BOT-ADS-06 | law_bot | bot:ads |  |
+| law:LAW-BOT-ADS-07 | law_bot | bot:ads |  |
+| law:LAW-BOT-AICREDIT-01 | law_bot | bot:ai-credit |  |
+| law:LAW-BOT-AICREDIT-02 | law_bot | bot:ai-credit |  |
+| law:LAW-BOT-AICREDIT-03 | law_bot | bot:ai-credit |  |
+| law:LAW-BOT-AICREDIT-04 | law_bot | bot:ai-credit |  |
+| law:LAW-BOT-AICREDIT-05 | law_bot | bot:ai-credit |  |
+| law:LAW-BOT-AICREDIT-06 | law_bot | bot:ai-credit |  |
+| law:LAW-BOT-AICREDIT-07 | law_bot | bot:ai-credit |  |
+| law:LAW-BOT-AICREDIT-08 | law_bot | bot:ai-credit |  |
+| law:LAW-BOT-ANONCHAT-01 | law_bot | bot:anonymous-chat |  |
+| law:LAW-BOT-ANONCHAT-02 | law_bot | bot:anonymous-chat |  |
+| law:LAW-BOT-ANONCHAT-03 | law_bot | bot:anonymous-chat |  |
+| law:LAW-BOT-ANONCHAT-04 | law_bot | bot:anonymous-chat |  |
+| law:LAW-BOT-ANONCHAT-05 | law_bot | bot:anonymous-chat |  |
+| law:LAW-BOT-ANONCHAT-06 | law_bot | bot:anonymous-chat |  |
+| law:LAW-BOT-ANONCHAT-07 | law_bot | bot:anonymous-chat |  |
+| law:LAW-BOT-CHANNELPOST-01 | law_bot | bot:channel-post |  |
+| law:LAW-BOT-CHANNELPOST-02 | law_bot | bot:channel-post |  |
+| law:LAW-BOT-CHANNELPOST-03 | law_bot | bot:channel-post |  |
+| law:LAW-BOT-CHANNELPOST-04 | law_bot | bot:channel-post |  |
+| law:LAW-BOT-CHANNELPOST-05 | law_bot | bot:channel-post |  |
+| law:LAW-BOT-CHANNELPOST-06 | law_bot | bot:channel-post |  |
+| law:LAW-BOT-CREATOR-01 | law_bot | bot:creator |  |
+| law:LAW-BOT-CREATOR-02 | law_bot | bot:creator |  |
+| law:LAW-BOT-CREATOR-03 | law_bot | bot:creator |  |
+| law:LAW-BOT-CREATOR-04 | law_bot | bot:creator |  |
+| law:LAW-BOT-CREATOR-05 | law_bot | bot:creator |  |
+| law:LAW-BOT-CREATOR-06 | law_bot | bot:creator |  |
+| law:LAW-BOT-CREATOR-07 | law_bot | bot:creator |  |
+| law:LAW-BOT-DIGITALSHOP-01 | law_bot | bot:digital-shop |  |
+| law:LAW-BOT-DIGITALSHOP-02 | law_bot | bot:digital-shop |  |
+| law:LAW-BOT-DIGITALSHOP-03 | law_bot | bot:digital-shop |  |
+| law:LAW-BOT-DIGITALSHOP-04 | law_bot | bot:digital-shop |  |
+| law:LAW-BOT-DIGITALSHOP-05 | law_bot | bot:digital-shop |  |
+| law:LAW-BOT-DIGITALSHOP-06 | law_bot | bot:digital-shop |  |
+| law:LAW-BOT-DIGITALSHOP-07 | law_bot | bot:digital-shop |  |
+| law:LAW-BOT-DIGITALSHOP-08 | law_bot | bot:digital-shop |  |
+| law:LAW-BOT-DOWNLOADER-01 | law_bot | bot:downloader |  |
+| law:LAW-BOT-DOWNLOADER-02 | law_bot | bot:downloader |  |
+| law:LAW-BOT-DOWNLOADER-03 | law_bot | bot:downloader |  |
+| law:LAW-BOT-DOWNLOADER-04 | law_bot | bot:downloader |  |
+| law:LAW-BOT-DOWNLOADER-05 | law_bot | bot:downloader |  |
+| law:LAW-BOT-DOWNLOADER-06 | law_bot | bot:downloader |  |
+| law:LAW-BOT-DOWNLOADER-07 | law_bot | bot:downloader |  |
+| law:LAW-BOT-DOWNLOADER-08 | law_bot | bot:downloader |  |
+| law:LAW-BOT-GIVEAWAY-01 | law_bot | bot:giveaway |  |
+| law:LAW-BOT-GIVEAWAY-02 | law_bot | bot:giveaway |  |
+| law:LAW-BOT-GIVEAWAY-03 | law_bot | bot:giveaway |  |
+| law:LAW-BOT-GIVEAWAY-04 | law_bot | bot:giveaway |  |
+| law:LAW-BOT-GIVEAWAY-05 | law_bot | bot:giveaway |  |
+| law:LAW-BOT-GIVEAWAY-06 | law_bot | bot:giveaway |  |
+| law:LAW-BOT-GIVEAWAY-07 | law_bot | bot:giveaway |  |
+| law:LAW-BOT-GIVEAWAY-08 | law_bot | bot:giveaway |  |
+| law:LAW-BOT-GUARDIAN-01 | law_bot | bot:guardian |  |
+| law:LAW-BOT-GUARDIAN-02 | law_bot | bot:guardian |  |
+| law:LAW-BOT-GUARDIAN-03 | law_bot | bot:guardian |  |
+| law:LAW-BOT-GUARDIAN-04 | law_bot | bot:guardian |  |
+| law:LAW-BOT-GUARDIAN-05 | law_bot | bot:guardian |  |
+| law:LAW-BOT-GUARDIAN-06 | law_bot | bot:guardian |  |
+| law:LAW-BOT-MEMBER-01 | law_bot | bot:member |  |
+| law:LAW-BOT-MEMBER-02 | law_bot | bot:member |  |
+| law:LAW-BOT-MEMBER-03 | law_bot | bot:member |  |
+| law:LAW-BOT-MEMBER-04 | law_bot | bot:member |  |
+| law:LAW-BOT-MEMBER-05 | law_bot | bot:member |  |
+| law:LAW-BOT-MEMBER-06 | law_bot | bot:member |  |
+| law:LAW-BOT-MUSICBOT-01 | law_bot | bot:music-bot |  |
+| law:LAW-BOT-MUSICBOT-02 | law_bot | bot:music-bot |  |
+| law:LAW-BOT-MUSICBOT-03 | law_bot | bot:music-bot |  |
+| law:LAW-BOT-MUSICBOT-04 | law_bot | bot:music-bot |  |
+| law:LAW-BOT-MUSICBOT-05 | law_bot | bot:music-bot |  |
+| law:LAW-BOT-MUSICBOT-06 | law_bot | bot:music-bot |  |
+| law:LAW-BOT-MUSICBOT-07 | law_bot | bot:music-bot |  |
+| law:LAW-BOT-MUSICBOT-08 | law_bot | bot:music-bot |  |
+| law:LAW-BOT-PAIDSUB-01 | law_bot | bot:paid-subscription |  |
+| law:LAW-BOT-PAIDSUB-02 | law_bot | bot:paid-subscription |  |
+| law:LAW-BOT-PAIDSUB-03 | law_bot | bot:paid-subscription |  |
+| law:LAW-BOT-PAIDSUB-04 | law_bot | bot:paid-subscription |  |
+| law:LAW-BOT-PAIDSUB-05 | law_bot | bot:paid-subscription |  |
+| law:LAW-BOT-PAIDSUB-06 | law_bot | bot:paid-subscription |  |
+| law:LAW-BOT-PAIDSUB-07 | law_bot | bot:paid-subscription |  |
+| law:LAW-BOT-PROMO-01 | law_bot | bot:promo |  |
+| law:LAW-BOT-PROMO-02 | law_bot | bot:promo |  |
+| law:LAW-BOT-PROMO-03 | law_bot | bot:promo |  |
+| law:LAW-BOT-PROMO-04 | law_bot | bot:promo |  |
+| law:LAW-BOT-PROMO-05 | law_bot | bot:promo |  |
+| law:LAW-BOT-PROMO-06 | law_bot | bot:promo |  |
+| law:LAW-BOT-PVME-01 | law_bot | bot:pvme |  |
+| law:LAW-BOT-PVME-02 | law_bot | bot:pvme |  |
+| law:LAW-BOT-PVME-03 | law_bot | bot:pvme |  |
+| law:LAW-BOT-PVME-04 | law_bot | bot:pvme |  |
+| law:LAW-BOT-PVME-05 | law_bot | bot:pvme |  |
+| law:LAW-BOT-PVME-06 | law_bot | bot:pvme |  |
+| law:LAW-BOT-PVME-07 | law_bot | bot:pvme |  |
+| law:LAW-BOT-PVME-08 | law_bot | bot:pvme |  |
+| law:LAW-BOT-SHOPSUPPORT-01 | law_bot | bot:shop-support |  |
+| law:LAW-BOT-SHOPSUPPORT-02 | law_bot | bot:shop-support |  |
+| law:LAW-BOT-SHOPSUPPORT-03 | law_bot | bot:shop-support |  |
+| law:LAW-BOT-SHOPSUPPORT-04 | law_bot | bot:shop-support |  |
+| law:LAW-BOT-SHOPSUPPORT-05 | law_bot | bot:shop-support |  |
+| law:LAW-BOT-SHOPSUPPORT-06 | law_bot | bot:shop-support |  |
+| law:LAW-BOT-SHOPSUPPORT-07 | law_bot | bot:shop-support |  |
+| law:LAW-BOT-UPLOADER-01 | law_bot | bot:uploader |  |
+| law:LAW-BOT-UPLOADER-02 | law_bot | bot:uploader |  |
+| law:LAW-BOT-UPLOADER-03 | law_bot | bot:uploader |  |
+| law:LAW-BOT-UPLOADER-04 | law_bot | bot:uploader |  |
+| law:LAW-BOT-UPLOADER-05 | law_bot | bot:uploader |  |
+| law:LAW-BOT-UPLOADER-06 | law_bot | bot:uploader |  |
+| law:LAW-BOT-VPN-01 | law_bot | bot:vpn |  |
+| law:LAW-BOT-VPN-02 | law_bot | bot:vpn |  |
+| law:LAW-BOT-VPN-03 | law_bot | bot:vpn |  |
+| law:LAW-BOT-VPN-04 | law_bot | bot:vpn |  |
+| law:LAW-BOT-VPN-05 | law_bot | bot:vpn |  |
+| law:LAW-BOT-VPN-06 | law_bot | bot:vpn |  |
+| law:LAW-BOT-VPN-07 | law_bot | bot:vpn |  |
+| law:LAW-BOT-WALLET-01 | law_bot | bot:wallet |  |
+| law:LAW-BOT-WALLET-02 | law_bot | bot:wallet |  |
+| law:LAW-BOT-WALLET-03 | law_bot | bot:wallet |  |
+| law:LAW-BOT-WALLET-04 | law_bot | bot:wallet |  |
+| law:LAW-BOT-WALLET-05 | law_bot | bot:wallet |  |
+| law:LAW-BOT-WALLET-06 | law_bot | bot:wallet |  |
+| law:LAW-BOT-WALLET-07 | law_bot | bot:wallet |  |
+| law:LAW-ADS-REG-01 | exception | law:LAW-BOT-ADS-01 | intermediary exception is only these two ads event types (LAW-BOT-ADS-02); |
+| law:LAW-ADS-REG-01 | exception | law:LAW-BOT-ADS-02 | intermediary exception is only these two ads event types (LAW-BOT-ADS-02); |
+| law:LAW-ADS-REG-01 | exception | section:bot | intermediary exception is only these two ads event types (LAW-BOT-ADS-02); |
+| law:LAW-AGENT-REG-01 | exception | section:registry | caps; exception or non-root owed). Court: chief/backend/frontend/ |
+| law:LAW-API-01 | exception | law:LAW-BOT-ADS-01 | URLs require https or a named local exception with a startup warning; ads |
+| law:LAW-API-01 | exception | section:bot | URLs require https or a named local exception with a startup warning; ads |
+| law:LAW-API-01 | exception | section:registry | law reference and the advertising exception; old debt is counted in a |
+| law:LAW-BOTADMIN-01 | exception | section:registry | silence is not an exception. Always: dashboard stats (user, message |
+| law:LAW-CACHE-01 | exception | section:registry | written exception for separate instances stay owner decisions; the |
+| law:LAW-CI-01 | exception | section:registry | each: upgrade, archive, or reasoned exception; no web stays verdictless. |
+| law:LAW-DAFTAR-01 | exception | section:registry | standing rule, why and exceptions are LAW-DAFTAR-01 in `LAWS.md`. |
+| law:LAW-DBSEC-01 | exception | law:LAW-TENANT-01 | - LAW-DBSEC-01 to 06 extend LAW-TENANT-01 and LAW-TENANT-02; no database exception |
+| law:LAW-DBSEC-01 | exception | law:LAW-TENANT-02 | - LAW-DBSEC-01 to 06 extend LAW-TENANT-01 and LAW-TENANT-02; no database exception |
+| law:LAW-DBSEC-03 | exception | law:LAW-DBSEC-06 | exists without the written exception form of LAW-DBSEC-03 and LAW-DBSEC-06. |
+| law:LAW-DBSEC-03 | exception | section:registry | - Exception: Only explicit in the project law with reason, court approver, compensating control, maximum duration and review date; after the review date the exception expires and the law applies in fu |
+| law:LAW-DBSEC-06 | exception | section:registry | - Exception: Only explicit in the project law with reason, court approver, compensating control, maximum duration and review date; after the review date the exception expires and the law applies in fu |
+| law:LAW-EXTCONN-01 | exception | section:registry | - Rule (EN): Every kind of external connection without exception is under the security law; owner, purpose and data in and out are registered, only necessary data and least privilege are sent, and an  |
+| law:LAW-FE-CARD-01 | exception | section:registry | exceptions in the laws registry. |
+| law:LAW-FE-I18N-01 | exception | section:registry | exceptions. Incomplete en stays honestly labelled. |
+| law:LAW-FILEPKG-01 | exception | section:registry | - Exception: Only explicit in the project law with reason, court approver, compensating control, maximum duration and review date; after the review date the exception expires and the law applies in fu |
+| law:LAW-FILEPKG-02 | exception | section:registry | - Exception: Only explicit in the project law with reason, court approver, compensating control, maximum duration and review date; after the review date the exception expires and the law applies in fu |
+| law:LAW-FILEPKG-03 | exception | section:registry | - Exception: Only explicit in the project law with reason, court approver, compensating control, maximum duration and review date; after the review date the exception expires and the law applies in fu |
+| law:LAW-FILEPKG-04 | exception | section:registry | - Exception: Only explicit in the project law with reason, court approver, compensating control, maximum duration and review date; after the review date the exception expires and the law applies in fu |
+| law:LAW-FRAUD-01 | exception | section:registry | is removed, or it carries an explicit owner exception; there is no third |
+| law:LAW-GAME-06 | exception | section:registry | explicitly approves an exception with legal review. TON Connect is |
+| law:LAW-GEN-15 | exception | section:registry | - Rule (EN): Laws and explanations inside this pack are entirely in English so they are identical and precise in every language and for every model. Reports to the user are in the user's own language. |
+| law:LAW-GRAPH-01 | exception | law:LAW-BOT-ADS-01 | ads exception turns red; legacy debt is a counted baseline and only fresh debt |
+| law:LAW-GRAPH-01 | exception | section:bot | ads exception turns red; legacy debt is a counted baseline and only fresh debt |
+| law:LAW-GRAPH-01 | exception | section:registry | اضافه کنیم؛ هر پروژه اول گراف مرکزی را می‌خواند.» Exceptions: |
+| law:LAW-MONEY-01 | exception | law:LAW-BOT-ADS-01 | the owner ads exception in LAW-MONEY-01 itself. Card-to-card |
+| law:LAW-MONEY-01 | exception | section:bot | the owner ads exception in LAW-MONEY-01 itself. Card-to-card |
+| law:LAW-MONEY-01 | exception | section:registry | the conflict and needs the owner's explicit exception. Two |
+| law:LAW-NATS-09 | exception | section:registry | panel, agent, webhook and legacy path — no exceptions by family. |
+| law:LAW-NFT-02 | exception | law:LAW-MONEY-01 | explicit LAW-MONEY-01 exception. Settlement is atomic through |
+| law:LAW-NOSKIP-01 | exception | section:registry | that same bot only, not the other bots. Exception: backend to |
+| law:LAW-PANEL-01 | exception | section:registry | actions become full pages; named exceptions only: small Confirm, |
+| law:LAW-PANELGEN-02 | exception | section:registry | - Scope: Every panel and every web user interface, without exception. |
+| law:LAW-PANELGEN-03 | exception | section:registry | - Test: Click every management path to a full page; existing popups are only in the exception list. |
+| law:LAW-PANELGEN-06 | exception | section:registry | - Exception: Only user data with the full text reachable. |
+| law:LAW-PANELGEN-13 | exception | section:registry | - Exception: Breakpoint numbers may change when recorded in the project law. |
+| law:LAW-PANELGEN-15 | exception | section:registry | - Exception: Brand or chart color recorded in the design system. |
+| law:LAW-PAY-01 | exception | law:LAW-BOT-ADS-01 | the ads exception); LAW-PAY-01 card-to-card botpay-only vs kit card |
+| law:LAW-PAY-01 | exception | law:LAW-CACHE-01 | (ads exception unchanged), LAW-PAY-01, LAW-TENANT-01, LAW-CACHE-01, |
+| law:LAW-PAY-01 | exception | law:LAW-TENANT-01 | (ads exception unchanged), LAW-PAY-01, LAW-TENANT-01, LAW-CACHE-01, |
+| law:LAW-PAY-01 | exception | section:bot | the ads exception); LAW-PAY-01 card-to-card botpay-only vs kit card |
+| law:LAW-PAY-01 | exception | section:registry | explicit owner exception for NFT commission), LAW-PAY-01, |
+| law:LAW-RESEARCH-09 | exception | section:registry | explicit owner exception and legal review. The digital-shop |
+| law:LAW-RUN-01 | exception | section:registry | exception. |
+| law:LAW-SIGN-01 | exception | law:LAW-MONEY-01 | either removed or kept only by explicit owner exception (LAW-MONEY-01). |
+| law:LAW-TENANT-01 | exception | section:registry | test for the public-to-internal id translation exception, and a daftar record |
+| law:LAW-TEST-01 | exception | law:LAW-BOT-ADS-01 | diff without a law reference and the ads exception turns red; legacy debt is |
+| law:LAW-TEST-01 | exception | section:bot | diff without a law reference and the ads exception turns red; legacy debt is |
+| law:LAW-TEST-01 | exception | section:registry | exception stays green. |
+| law:LAW-TGACC-10 | exception | section:registry | tgagent are maintenance, not an exception to ownership. |
+| law:LAW-WEBPROJ-05 | exception | section:registry | not popups (named Confirm/sheet exceptions only), no refresh or scroll |

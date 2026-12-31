@@ -9,12 +9,14 @@
 1. [pack-rules](pack-rules/SKILL.md) — قوانین مشترک و خاص پروژه، خواندن گراف و قوانین قبل از هر کار، no-gap.
 2. [pack-graph](pack-graph/SKILL.md) — گراف مرکزی، جست‌وجوی fa/en، افزودن گره و یال، برنامه گراف.
 3. [pack-secretaries](pack-secretaries/SKILL.md) — منشی‌های تحقیق، زنجیره منشی به منشی، مهندس ناظر، بازاریاب، مهندس UI، مهندس مشتری‌داری و اجتماعی، 3 منشی نام‌دار.
-4. [pack-court](pack-court/SKILL.md) — دادگاه: قاضی ارشد قوانین، قاضی بک‌اند و فرانت‌اند و ربات، هیئت 24 نفره، اعمال همان چرخه.
+4. [pack-court](pack-court/SKILL.md) — دادگاه: قاضی ارشد قوانین، قاضی بک‌اند و فرانت‌اند و ربات، هیئت 12 نفره، اعمال همان چرخه.
 5. [pack-board](pack-board/SKILL.md) — هیئت مدیره هر بخش و حدود اختیار هر مدیر.
 6. [pack-specialists](pack-specialists/SKILL.md) — متخصص‌ها چطور بالا می‌آیند: مشتری، تستر، هکر دفاعی، برنامه‌نویس و متخصص هر بخش.
 7. [pack-inspector](pack-inspector/SKILL.md) — بازرس با 10 تا 15 متخصص بعد از هر بخش، تا تایید.
 8. [pack-project-onboarding](pack-project-onboarding/SKILL.md) — چطور پروژه یا ربات تازه این بسته را می‌گیرد، چک‌لیست شروع و پایان.
 9. [pack-models](pack-models/SKILL.md) — مدل ربات تلگرام، مدل برنامه وب/پنل، مدل سرویس بک‌اند، مدل پروژه کامل چندبخشی.
+10. [pack-panel-uiux](pack-panel-uiux/SKILL.md) — قوانین پنل UI/UX و Motion (LAW-PANELGEN-01 تا 25).
+11. [pack-database-security](pack-database-security/SKILL.md) — امنیت SQL و دیتابیس (LAW-DBSEC-01 تا 06).
 
 هر اسکیل `SKILL.md` و `skill.yaml` دارد، بخش‌بندی روشن، ورودی و خروجی و چک‌لیست و قالب گزارش دارد و به قوانین و گراف ارجاع می‌دهد، بدون تکثیر متن قوانین.
 

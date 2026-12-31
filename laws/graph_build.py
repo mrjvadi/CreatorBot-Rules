@@ -130,6 +130,13 @@ LAW_SKILLS = {
     "RESEARCH": ["telegram_bot_research_secretaries", "platform_laws", "project_court_24h"],
     "WEBSEC": ["backend_security_tenancy", "platform_laws", "go_service_architecture",
                "payments_wallet_ledger", "platform_frontend_jury"],
+    "GEN": ["platform_laws", "project_court_24h", "telegram_bot_research_secretaries"],
+    "PANELGEN": PANEL_SKILLS + ["frontend_performance", "web_accessibility", "i18n_rtl"],
+    "FILEPKG": ["platform_laws", "go_service_architecture", "code_graph"],
+    "DBSEC": ["postgres_tenant_data", "backend_security_tenancy", "platform_laws"],
+    "SEC": ["backend_security_tenancy", "platform_laws"],
+    "EXTCONN": ["backend_security_tenancy", "go_service_architecture", "platform_laws"],
+    "UNUSED": ["platform_laws", "code_graph", "backend_operations_reliability"],
 }
 MONEY_BOTS = set()  # filled after BOTS below
 LAW_SECTIONS = {
@@ -162,6 +169,10 @@ LAW_SECTIONS = {
     "GAME": ["bot", "backend", "frontend", "panel", "nats"],
     "RESEARCH": list(SECTIONS),
     "WEBSEC": ["backend", "frontend", "panel", "bot"],
+    "GEN": list(SECTIONS), "PANELGEN": ["frontend", "panel"],
+    "FILEPKG": ["backend", "frontend", "bot", "panel"],
+    "DBSEC": ["backend", "bot"], "SEC": list(SECTIONS),
+    "EXTCONN": ["backend", "bot", "edge", "nats"], "UNUSED": list(SECTIONS),
 }
 # Every bot is a first-class node. slug: (law prefix, fa, aliases, related bots, money/customer-sales)
 BOTS = {
@@ -188,7 +199,9 @@ BOT_BY_PREFIX = {v[0]: k for k, v in BOTS.items()}
 MONEY_BOTS = {v[0] for v in BOTS.values() if v[4]}
 GOVERNING_LAWS = ["LAW-MONEY-01","LAW-PAY-01","LAW-DIGITS-01","LAW-CACHE-01",
  "LAW-TENANT-01","LAW-BOTUI-01","LAW-PANEL-01","LAW-BOTADMIN-01","LAW-SOURCE-01","LAW-SYNC-01",
- "LAW-NOSKIP-01","LAW-GRAPH-01","LAW-DAFTAR-01"]
+ "LAW-NOSKIP-01","LAW-GRAPH-01","LAW-DAFTAR-01","LAW-GEN-15","LAW-GEN-16",
+ "LAW-SEC-01","LAW-EXTCONN-01","LAW-DBSEC-01","LAW-FILEPKG-01","LAW-PANELGEN-01",
+ "LAW-PANELGEN-02","LAW-UNUSED-01"]
 # concept: (trigger substrings in law/bot text, search keywords fa+en)
 CONCEPTS = [
  (["payment","pay","wallet","botpay","money","sales","sell","price","charge","debit","ledger"],
@@ -268,6 +281,14 @@ CONCEPTS = [
  (["design"], ["طراحی","design"]),
  (["outbox","inbox"], ["آوت‌باکس","outbox","inbox"]),
  (["digits","digit"], ["رقم انگلیسی","ارقام انگلیسی","رقم","digits"]),
+ (["defensive hacker","always-on"], ["هکر دفاعی همیشه حاضر","هکر دفاعی","defensive hacker","always-on defensive hacker"]),
+ (["external connection"], ["امنیت اتصال خارجی","اتصال خارجی","external connection security","external connection"]),
+ (["database security","sql injection"], ["امنیت دیتابیس","امنیت SQL","تزریق SQL","database security","sql injection"]),
+ (["file and package standard","duplicate code","not all code in one file"], ["استاندارد فایل و پکیج","کد تکراری ممنوع","file and package standard","duplicate code"]),
+ (["central level in two parts","code under the laws"], ["سطح مرکزی قوانین و کد","کد زیر نظر قوانین","central level laws and code","code under the laws"]),
+ (["laws and explanations in english","reports in the user language"], ["قوانین انگلیسی گزارش فارسی","زبان قانون و گزارش","laws english report user language"]),
+ (["unused","unlawed"], ["کد استفاده‌نشده","کد بی‌قانون","unused code","unlawed code"]),
+ (["motion animation for everyone"], ["انیمیشن با Motion برای همه","Motion animation for everyone"]),
 ]
 def normalize_fa(s):
     """ZWNJ/space and Arabic/Persian letter variants of a keyword (court cycle 2).
@@ -345,13 +366,13 @@ def _segments(text, start, end):
 
 def parse_laws(laws_dir):
     laws, blocks, exceptions = {}, {}, []
-    def ensure(lid, source, status=None, title=None, description=None):
+    def ensure(lid, source, status=None, title=None, description=None, force_title=False):
         e = laws.setdefault(lid, {"id": f"law:{lid}", "type": "law", "name": lid,
                                   "title": lid, "status": "referenced", "sources": []})
         if source and source not in e["sources"]: e["sources"].append(source)
         rank = {"referenced": 0, "draft": 1, "registered": 2, "admitted": 3, "approved": 3}
         if status and rank.get(status, 0) >= rank.get(e["status"], 0): e["status"] = status
-        if title and e["title"] == lid: e["title"] = title
+        if title and (e["title"] == lid or force_title): e["title"] = title
         if description and len(description) > len(e.get("description", "")):
             e["description"] = re.sub(r"\s+", " ", description).strip()[:600]
         prefix, sub = law_prefix(lid)
@@ -376,7 +397,7 @@ def parse_laws(laws_dir):
             if hm:
                 current = hm.group(1)
                 ensure(current, src, file_status or "registered",
-                       _clean_title(hm.group(2), current), hm.group(2))
+                       _clean_title(hm.group(2), current), hm.group(2), force_title=True)
                 blocks.setdefault(current, [])
             elif re.match(r"^#{1,3}\s", line):
                 current = None
@@ -420,7 +441,7 @@ def parse_laws(laws_dir):
             for lid in LAW_RE.findall(line):
                 tail = line.split(lid, 1)[1] if lid in line else ""
                 ensure(lid, src, None, _clean_title(tail, lid) if tail else None)
-            if re.search(r"exception|استثنا", line, re.I):
+            if re.search(r"exception|استثنا", line, re.I) and not re.search(r"exception:\s*none", line, re.I):
                 ids = LAW_RE.findall(line)
                 owner = current or (ids[0] if ids else None)
                 if owner: exceptions.append((owner, line.strip()[:200]))
@@ -677,6 +698,18 @@ def parse_laws(laws_dir):
                            "migrated_user_ids","رد کردن استخراج"],
         "LAW-CRM-01": ["CRM","سی آر ام","افزونه CRM","CRM مشتری","خرید افزونه","VIP","وی آی پی","شامل پلن","بدون دوباره پرداخت","crm add-on","customer crm","included in vip","no double payment"],
         "LAW-TRAFFIC-01": ["ترافیک","ترافیک حساب","موجودی مشترک ترافیک","خرید ترافیک","دانلود و آپلود","traffic","account traffic","shared traffic balance","traffic purchase","download upload","baseprog traffic"],
+        "LAW-GEN-15": ["قوانین انگلیسی گزارش فارسی","زبان قانون و گزارش","laws english report user language","law and report language"],
+        "LAW-GEN-16": ["سطح مرکزی قوانین و کد","کد زیر نظر قوانین","central level laws and code","code under the laws"],
+        "LAW-PANELGEN-01": ["کامپوننت واقعی پنل","real panel components","shadcn ui"],
+        "LAW-PANELGEN-02": ["انیمیشن با Motion برای همه","Motion animation for everyone","reduced motion"],
+        "LAW-FILEPKG-01": ["استاندارد فایل و پکیج","file and package standard","professional file structure"],
+        "LAW-FILEPKG-02": ["کد تکراری ممنوع","پکیج مشترک","no duplicate code","shared package"],
+        "LAW-DBSEC-01": ["امنیت دیتابیس","بررسی امنیتی SQL","database security","sql security review"],
+        "LAW-DBSEC-02": ["تزریق SQL","جدایی مستاجر","sql injection","tenant isolation"],
+        "LAW-SEC-01": ["هکر دفاعی همیشه حاضر","هکر دفاعی","always-on defensive hacker","defensive hacker"],
+        "LAW-SEC-02": ["تست منفی امنیتی","دروازه P0","security negative tests","p0 gate"],
+        "LAW-EXTCONN-01": ["امنیت اتصال خارجی","اتصال خارجی","external connection security","external connection"],
+        "LAW-UNUSED-01": ["کد استفاده‌نشده","کد بی‌قانون","unused code","unlawed code"],
     }
     for lid, e in laws.items():
         text = " ".join([lid, e.get("title","")])  # title only: description concepts are noise
