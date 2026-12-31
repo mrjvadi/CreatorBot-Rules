@@ -4,8 +4,8 @@
 برای هر پروژه دوباره اضافه نمی‌شود. بازسازی: `python3 graph_build.py` —
 بررسی ناسازگاری: `python3 graph_build.py --check`
 
-- گره‌ها: 457 (skill: 38، قانون: 258، دادگاه: 7، بخش: 8، ربات: 18، وب: 0، ارجاع: 0، فناوری: 50، ایده: 20، نوع گزارش: 58)
-- یال‌ها: 4244 (bot_bot: 58، bot_governing_law: 236، bot_related_law: 58، bot_section: 108، bot_skill: 249، court_section: 27، court_skill: 7، exception: 39، idea_law: 58، law_bot: 127، law_law: 823، law_section: 866، law_skill: 1185، report_law: 161، skill_mentions_skill: 22، skill_section: 99، technology_law: 121)
+- گره‌ها: 458 (skill: 38، قانون: 259، دادگاه: 7، بخش: 8، ربات: 18، وب: 0، ارجاع: 0، فناوری: 50، ایده: 20، نوع گزارش: 58)
+- یال‌ها: 4254 (bot_bot: 58، bot_governing_law: 236، bot_related_law: 58، bot_section: 108، bot_skill: 249، court_section: 27، court_skill: 7، exception: 39، idea_law: 58، law_bot: 127، law_law: 825، law_section: 870، law_skill: 1189، report_law: 161، skill_mentions_skill: 22، skill_section: 99، technology_law: 121)
 - منابع: `~/workspace/custom-skills`، `~/workspace/your_files/platform-skills`، `~/workspace/custom-skills/platform_laws/LAWS*.md`
 
 ## بخش‌ها
@@ -13,12 +13,12 @@
 | بخش | skillها | قانون‌ها |
 |---|---|---|
 | عامل (agent) | 7 | 39 |
-| بک‌اند (backend) | 14 | 246 |
-| ربات (bot) | 12 | 226 |
+| بک‌اند (backend) | 14 | 247 |
+| ربات (bot) | 12 | 227 |
 | لبه (edge) | 6 | 37 |
-| فرانت‌اند (frontend) | 22 | 106 |
+| فرانت‌اند (frontend) | 22 | 107 |
 | ناتس (nats) | 7 | 70 |
-| پنل (panel) | 24 | 122 |
+| پنل (panel) | 24 | 123 |
 | دفترخانه (registry) | 7 | 20 |
 
 ## دادگاه‌ها
@@ -79,12 +79,12 @@
 | motion_animation | frontend, panel | 19 | ~/workspace/custom-skills/motion_animation/SKILL.md |
 | nats_contracts_acl | agent, backend, nats | 42 | ~/workspace/custom-skills/nats_contracts_acl/SKILL.md |
 | open_ui_references | frontend, panel | 20 | ~/workspace/custom-skills/open_ui_references/SKILL.md |
-| payments_wallet_ledger | backend, bot | 67 | ~/workspace/custom-skills/payments_wallet_ledger/SKILL.md |
+| payments_wallet_ledger | backend, bot | 68 | ~/workspace/custom-skills/payments_wallet_ledger/SKILL.md |
 | platform_backend_jury | agent, backend, edge, nats | 2 | ~/workspace/custom-skills/platform_backend_jury/SKILL.md<br>~/workspace/your_files/platform-skills/platform-backend-jury-SKILL.md |
 | platform_bot_jury | bot, panel | 140 | ~/workspace/custom-skills/platform_bot_jury/SKILL.md<br>~/workspace/your_files/platform-skills/platform-bot-jury-SKILL.md |
 | platform_cache_gateway | backend, bot | 6 | ~/workspace/your_files/platform-skills/platform-cache-gateway-SKILL.md |
-| platform_frontend_jury | frontend, panel | 46 | ~/workspace/custom-skills/platform_frontend_jury/SKILL.md<br>~/workspace/your_files/platform-skills/platform-frontend-jury-SKILL.md |
-| platform_laws | agent, backend, bot, edge, frontend, nats, panel, registry | 67 | ~/workspace/custom-skills/platform_laws/SKILL.md |
+| platform_frontend_jury | frontend, panel | 47 | ~/workspace/custom-skills/platform_frontend_jury/SKILL.md<br>~/workspace/your_files/platform-skills/platform-frontend-jury-SKILL.md |
+| platform_laws | agent, backend, bot, edge, frontend, nats, panel, registry | 68 | ~/workspace/custom-skills/platform_laws/SKILL.md |
 | postgres_tenant_data | backend | 16 | ~/workspace/custom-skills/postgres_tenant_data/SKILL.md |
 | project_court_24h | agent, backend, bot, edge, frontend, nats, panel, registry | 15 | ~/workspace/custom-skills/project_court_24h/SKILL.md |
 | rtl_mobile_ux | bot, frontend, panel | 20 | ~/workspace/custom-skills/rtl_mobile_ux/SKILL.md |
@@ -92,7 +92,7 @@
 | shadcn_ui | frontend, panel | 37 | ~/workspace/custom-skills/shadcn_ui/SKILL.md |
 | tailwind_css_ui | frontend, panel | 19 | ~/workspace/custom-skills/tailwind_css_ui/SKILL.md |
 | telegram_bot_admin_panel | backend, bot, frontend, panel | 18 | ~/workspace/custom-skills/telegram_bot_admin_panel/SKILL.md |
-| telegram_bot_backend | backend, bot, panel | 167 | ~/workspace/custom-skills/telegram_bot_backend/SKILL.md |
+| telegram_bot_backend | backend, bot, panel | 168 | ~/workspace/custom-skills/telegram_bot_backend/SKILL.md |
 | telegram_bot_research_secretaries | agent, backend, bot, edge, frontend, nats, panel, registry | 24 | ~/workspace/custom-skills/telegram_bot_research_secretaries/SKILL.md |
 | telegram_text_button_jury | bot | 46 | ~/workspace/custom-skills/telegram_text_button_jury/SKILL.md |
 | verify_real_motion_in_generated_video — بیرون از پلتفرم: ویدیو/یوتیوب، بیرون از پلتفرم | registry | 0 | ~/workspace/custom-skills/verify_real_motion_in_generated_video/SKILL.md |
@@ -245,6 +245,7 @@
 | LAW-CATALOG-02 | Previous-bot user extraction section in every creation journey | registered | payments_wallet_ledger, platform_frontend_jury, platform_laws, telegram_bot_backend | backend, bot, frontend, panel | LAW-SYNC-01 |
 | LAW-CI-01 | CI gates: race, govulncheck, static analysis, frontend checks, one Go version | approved | backend_operations_reliability, platform_laws | backend, bot, frontend, panel, registry | LAW-BASEPROG-01, LAW-DIGITS-01, LAW-FE-PERF-01, LAW-GRAPH-01, LAW-LEGACY-01, LAW-NOSKIP-01, LAW-PANEL-01, LAW-RUN-01, LAW-SERVER-05, LAW-SOURCE-01, LAW-SYNC-01, LAW-TEST-01, LAW-WEBPROJ-01, LAW-WEBPROJ-08 |
 | LAW-CREATE-01 | Loading, empty, error and retry states are designed per page, in fa | registered | go_service_architecture, platform_bot_jury, telegram_bot_backend | backend, bot, frontend |  |
+| LAW-CRM-01 | Customer CRM: buyable add-on and included in VIP/higher plan | registered | payments_wallet_ledger, platform_frontend_jury, platform_laws, telegram_bot_backend | backend, bot, frontend, panel | LAW-CATALOG-01, LAW-SYNC-01 |
 | LAW-DAFTAR-01 | Append-only registry with Head anchor, read identically by panel and Creator (amendment | approved | backend_operations_reliability, backend_security_tenancy, go_service_architecture, platform_laws | backend, bot, frontend, panel, registry | LAW-ADS-01, LAW-BOT-WALLET-01, LAW-DEBIT-01, LAW-FRAUD-01, LAW-IDEMP-01, LAW-LEDGER-01, LAW-MONEY-01, LAW-OBS-01, LAW-PANEL-01, LAW-PAY-01, LAW-SYNC-01, LAW-TENANT-01, LAW-WEBPROJ-03, LAW-WEBPROJ-06 |
 | LAW-DEBIT-01 | LAW-TENANT-01, LAW-WEBPROJ-03 | draft | payments_wallet_ledger | backend, bot, frontend |  |
 | LAW-DIGITS-01 | English digits | registered | i18n_rtl, platform_frontend_jury, rtl_mobile_ux, telegram_text_button_jury | agent, backend, bot, edge, frontend, nats, panel, registry |  |

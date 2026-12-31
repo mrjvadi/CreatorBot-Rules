@@ -146,3 +146,44 @@ no push, no real money.
 - Test: traffic status opens only past the balance, price closed until
   owner sets it, kit meter counts once and resets, NATS role tests for
   product/baseprog/creatorbot/panel subjects, catalog/package tests.
+
+## LAW-CRM-01 — Customer CRM: buyable add-on and included in VIP/higher plan
+
+- Status: approved 2026-12-31. Source: owner decision 2026-12-31
+  («هم میتونه افزونه بخره هم میتونه VIP» — heard as VPN, read as VIP:
+  the CRM design already uses VIP as the customer label/tier and the
+  customer CRM as a paid module or included in higher plans; a VPN
+  reading has no meaning in the CRM context, so it is not legislated).
+- Scope: backend, frontend/web, bot, panel — Creator catalog and
+  packages, customer console, platform management, entitlement.
+- Rule: the customer CRM (the in-bot CRM the customer runs for their
+  own bot's users) is reachable both ways, never only one: the
+  customer can buy it as a separate add-on, and it is also included
+  inside VIP or the higher plan. Both paths grant the same CRM
+  entitlement; the customer console and Creator bot show one clear
+  subscription status (add-on, included in VIP/plan, or inactive,
+  with expiry) in both places (LAW-SYNC-01).
+- No double payment: a customer who already pays for the CRM add-on
+  and then takes VIP or a higher plan that includes CRM is not
+  charged for CRM twice, and a VIP/higher-plan customer is never
+  offered the CRM add-on as a separate charge while it is included.
+  When VIP/the higher plan ends, an unexpired separately bought CRM
+  add-on keeps CRM active until its own expiry; when neither is
+  active, CRM closes without deleting its data.
+- Price: the CRM add-on price, when the owner sets it, is a fixed TON
+  price in source like every catalog price (LAW-CATALOG-01); local
+  currency is display only, converted at display time with the day's
+  baseprog rate. The owner has not set the CRM add-on price or which
+  VIP/plan tier includes it yet, so PriceSet=false for the add-on and
+  its sale is closed; no price or tier is invented. The owner CRM
+  (platform management CRM for the owner) is not sold and is not this
+  add-on.
+- Where it lives: design only so far — `crm-core.md` two-layer CRM
+  design (owner CRM + customer CRM module); no CRM code exists yet.
+  Build order (owner CRM first or customer CRM first) is still the
+  owner's open decision. When built, the entitlement check is the one
+  shared path (add-on OR VIP/plan inclusion), never a per-bot copy.
+- Test: when built — add-on purchase grants CRM, VIP/plan inclusion
+  grants CRM, both together charge once, VIP expiry with live add-on
+  keeps CRM, neither active closes CRM and keeps data, status shown
+  the same in console and Creator bot.

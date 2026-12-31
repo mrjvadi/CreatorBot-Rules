@@ -8832,6 +8832,7 @@
    "status": "registered",
    "sources": [
     "~/workspace/custom-skills/platform_laws/LAWS-CATALOG.md#L10",
+    "~/workspace/custom-skills/platform_laws/LAWS-CATALOG.md#L174",
     "~/workspace/custom-skills/platform_laws/LAWS-COURT-CYCLE3.md#L108"
    ],
    "description": "Owner price catalog, one PriceSet, TON rate from baseprog",
@@ -9166,6 +9167,99 @@
     "ساخت‌ربات",
     "سلامت",
     "پیشرفت"
+   ],
+   "aliases": []
+  },
+  {
+   "id": "law:LAW-CRM-01",
+   "type": "law",
+   "name": "LAW-CRM-01",
+   "title": "Customer CRM: buyable add-on and included in VIP/higher plan",
+   "status": "registered",
+   "sources": [
+    "~/workspace/custom-skills/platform_laws/LAWS-CATALOG.md#L150"
+   ],
+   "description": "Customer CRM: buyable add-on and included in VIP/higher plan",
+   "keywords": [
+    "CRM",
+    "CRM مشتری",
+    "CRMمشتری",
+    "CRM‌مشتری",
+    "VIP",
+    "crm add-on",
+    "crmadd-on",
+    "crm‌add-on",
+    "customer crm",
+    "customercrm",
+    "customer‌crm",
+    "entitlement",
+    "included in vip",
+    "includedinvip",
+    "included‌in‌vip",
+    "no double payment",
+    "nodoublepayment",
+    "no‌double‌payment",
+    "package",
+    "plan",
+    "subscription",
+    "اشتراک",
+    "افزونه CRM",
+    "افزونهCRM",
+    "افزونه‌CRM",
+    "بدون دوباره پرداخت",
+    "بدوندوبارهپرداخت",
+    "بدون‌دوباره‌پرداخت",
+    "بسته",
+    "خرید افزونه",
+    "خریدافزونه",
+    "خرید‌افزونه",
+    "سی آر ام",
+    "سیآرام",
+    "سی‌آر‌ام",
+    "شامل پلن",
+    "شاملپلن",
+    "شامل‌پلن",
+    "وی آی پی",
+    "ویآیپی",
+    "وی‌آی‌پی",
+    "پلن"
+   ],
+   "primary_keywords": [
+    "CRM",
+    "CRM مشتری",
+    "CRMمشتری",
+    "CRM‌مشتری",
+    "VIP",
+    "crm add-on",
+    "crmadd-on",
+    "crm‌add-on",
+    "customer crm",
+    "customercrm",
+    "customer‌crm",
+    "included in vip",
+    "includedinvip",
+    "included‌in‌vip",
+    "no double payment",
+    "nodoublepayment",
+    "no‌double‌payment",
+    "افزونه CRM",
+    "افزونهCRM",
+    "افزونه‌CRM",
+    "بدون دوباره پرداخت",
+    "بدوندوبارهپرداخت",
+    "بدون‌دوباره‌پرداخت",
+    "خرید افزونه",
+    "خریدافزونه",
+    "خرید‌افزونه",
+    "سی آر ام",
+    "سیآرام",
+    "سی‌آر‌ام",
+    "شامل پلن",
+    "شاملپلن",
+    "شامل‌پلن",
+    "وی آی پی",
+    "ویآیپی",
+    "وی‌آی‌پی"
    ],
    "aliases": []
   },
@@ -13721,6 +13815,7 @@
     "~/workspace/custom-skills/platform_laws/LAWS-BOTS-COURT.md#L11",
     "~/workspace/custom-skills/platform_laws/LAWS-CATALOG.md#L4",
     "~/workspace/custom-skills/platform_laws/LAWS-CATALOG.md#L91",
+    "~/workspace/custom-skills/platform_laws/LAWS-CATALOG.md#L165",
     "~/workspace/custom-skills/platform_laws/LAWS-COURT-CYCLE1.md#L371",
     "~/workspace/custom-skills/platform_laws/LAWS-COURT-CYCLE1_BACKEND-DETAIL.md#L199",
     "~/workspace/custom-skills/platform_laws/LAWS-COURT-CYCLE1_BACKEND-DETAIL.md#L217",
@@ -27954,6 +28049,18 @@
    "note": "cross-reference"
   },
   {
+   "from": "law:LAW-CRM-01",
+   "to": "law:LAW-CATALOG-01",
+   "type": "law_law",
+   "note": "cross-reference"
+  },
+  {
+   "from": "law:LAW-CRM-01",
+   "to": "law:LAW-SYNC-01",
+   "type": "law_law",
+   "note": "cross-reference"
+  },
+  {
    "from": "law:LAW-DAFTAR-01",
    "to": "law:LAW-ADS-01",
    "type": "law_law",
@@ -32936,6 +33043,30 @@
   {
    "from": "law:LAW-CREATE-01",
    "to": "section:frontend",
+   "type": "law_section",
+   "note": ""
+  },
+  {
+   "from": "law:LAW-CRM-01",
+   "to": "section:backend",
+   "type": "law_section",
+   "note": ""
+  },
+  {
+   "from": "law:LAW-CRM-01",
+   "to": "section:bot",
+   "type": "law_section",
+   "note": ""
+  },
+  {
+   "from": "law:LAW-CRM-01",
+   "to": "section:frontend",
+   "type": "law_section",
+   "note": ""
+  },
+  {
+   "from": "law:LAW-CRM-01",
+   "to": "section:panel",
    "type": "law_section",
    "note": ""
   },
@@ -39073,6 +39204,30 @@
   },
   {
    "from": "law:LAW-CREATE-01",
+   "to": "skill:telegram_bot_backend",
+   "type": "law_skill",
+   "note": ""
+  },
+  {
+   "from": "law:LAW-CRM-01",
+   "to": "skill:payments_wallet_ledger",
+   "type": "law_skill",
+   "note": ""
+  },
+  {
+   "from": "law:LAW-CRM-01",
+   "to": "skill:platform_frontend_jury",
+   "type": "law_skill",
+   "note": ""
+  },
+  {
+   "from": "law:LAW-CRM-01",
+   "to": "skill:platform_laws",
+   "type": "law_skill",
+   "note": ""
+  },
+  {
+   "from": "law:LAW-CRM-01",
    "to": "skill:telegram_bot_backend",
    "type": "law_skill",
    "note": ""
@@ -45514,13 +45669,13 @@
   "ops": []
  },
  "counts": {
-  "nodes": 457,
-  "edges": 4244,
+  "nodes": 458,
+  "edges": 4254,
   "nodes_by_type": {
    "bot": 18,
    "court": 7,
    "idea": 20,
-   "law": 258,
+   "law": 259,
    "report": 58,
    "section": 8,
    "skill": 38,
@@ -45537,9 +45692,9 @@
    "exception": 39,
    "idea_law": 58,
    "law_bot": 127,
-   "law_law": 823,
-   "law_section": 866,
-   "law_skill": 1185,
+   "law_law": 825,
+   "law_section": 870,
+   "law_skill": 1189,
    "report_law": 161,
    "skill_mentions_skill": 22,
    "skill_section": 99,
