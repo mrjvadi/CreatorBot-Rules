@@ -1,0 +1,5 @@
+name: "rules"
+title: "RulesSkill — Platform Laws"
+description: "Single law book process for the CreatorBot platform: read the central graph (../../laws/GRAPH.md) and this skill before any backend, frontend or bot work; anything to be written first enters the laws list (../../laws/LAWS.md), written once for all sections together, researched by the secretaries (../secretaries/), judged by chief/backend/frontend/bot judges with a jury in the court (../project-court/), and passed through the inspector gate before the next part."
+category: "Creation"
+include_in_prompt: true
