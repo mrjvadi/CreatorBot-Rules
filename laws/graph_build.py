@@ -120,6 +120,7 @@ LAW_SKILLS = {
     "PRIVACY": ["backend_security_tenancy", "platform_laws", "telegram_bot_backend"],
     "SUBSCRIPTION": ["payments_wallet_ledger", "platform_laws", "telegram_bot_backend"],
     "CATALOG": ["payments_wallet_ledger", "platform_laws", "telegram_bot_backend", "platform_frontend_jury"],
+    "TRAFFIC": ["payments_wallet_ledger", "platform_laws", "telegram_bot_backend", "platform_frontend_jury", "backend_operations_reliability", "nats_contracts_acl"],
     "FRAUD": ["backend_security_tenancy", "payments_wallet_ledger", "platform_laws"],
     "BASEPROG": ["backend_security_tenancy", "backend_operations_reliability",
                  "go_service_architecture", "nats_contracts_acl", "platform_laws"],
@@ -154,7 +155,7 @@ LAW_SECTIONS = {
     "API": ["backend", "bot", "frontend", "panel"], "QUEUE": ["backend", "bot", "nats"],
     "TEST": ["backend", "bot", "frontend", "panel"], "CI": ["backend", "bot", "frontend", "panel", "registry"],
     "PRODUCT": ["backend", "frontend", "bot", "panel"], "GROWTH": ["backend", "frontend", "bot", "panel"],
-    "PRIVACY": ["backend", "frontend", "bot", "panel"], "SUBSCRIPTION": ["backend", "frontend", "bot", "panel"], "CATALOG": ["backend", "frontend", "bot", "panel"],
+    "PRIVACY": ["backend", "frontend", "bot", "panel"], "SUBSCRIPTION": ["backend", "frontend", "bot", "panel"], "CATALOG": ["backend", "frontend", "bot", "panel"], "TRAFFIC": ["backend", "frontend", "bot", "panel", "nats"],
     "FRAUD": ["backend", "bot", "frontend", "panel", "nats"],
     "BASEPROG": ["backend", "nats", "edge", "agent", "panel"],
     "GAME": ["bot", "backend", "frontend", "panel", "nats"],
@@ -672,6 +673,7 @@ def parse_laws(laws_dir):
                            "catalog","owner price","botpay rate","نرخ botpay","رم","رم و CPU","قیمت ثابت TON","نمایش تومان","fixed TON price","display only","nanoTON","236079569","نرخ تون","baseprog rate","svc.v1.wallet.ton.quote","svc.v1.currency.symbol","gram"],
         "LAW-CATALOG-02": ["استخراج کاربران","ربات قبلی","extraction","previous bot",
                            "migrated_user_ids","رد کردن استخراج"],
+        "LAW-TRAFFIC-01": ["ترافیک","ترافیک حساب","موجودی مشترک ترافیک","خرید ترافیک","دانلود و آپلود","traffic","account traffic","shared traffic balance","traffic purchase","download upload","baseprog traffic"],
     }
     for lid, e in laws.items():
         text = " ".join([lid, e.get("title","")])  # title only: description concepts are noise

@@ -91,3 +91,58 @@ no push, no real money.
   catalog (LAW-SYNC-01).
 - Test: botui extraction tests (explicit press only, skip, managed
   offer), panel build, catalog tests.
+
+## LAW-TRAFFIC-01 — Account traffic balance, one global fixed TON price
+
+- Status: approved 2026-12-31 by the traffic court (traffic/network,
+  payment/backend, panel/console and tester/customer/defensive-hacker
+  specialists; chief/backend/frontend/bot judges; jury 12-0 conditional).
+  Source: owner model 2026-12-31, replacing the earlier per-bot included
+  traffic model. Example amounts the owner gave are examples only and are
+  never a constant or a form default anywhere.
+- Scope: backend, frontend/web, bot, panel, NATS — Creator catalog and
+  packages, customer console, platform management, Creator bot, every
+  product bot/project that transfers traffic, and baseprog reporting.
+- Rule: traffic belongs to the customer account, not to a bot. A plan
+  (single-bot plan or package plan) carries the traffic amount the owner
+  enters when adding it in management; buying or renewing that plan adds
+  exactly that amount to the customer's one account traffic balance.
+  Buying another plan adds its amount to the same balance. No balance is
+  stamped on individual bots.
+- Account truth: for every account, total granted, used and remaining are
+  known; usage is reported per bot/project so it is clear which bot
+  consumes most, but every bot deducts from the same account balance.
+  Management sees every account and per-bot usage and can edit an
+  account's total traffic; every edit is audited in the traffic ledger
+  with a reason and an idempotency key.
+- Metering: every project measures its traffic and reports it to the
+  server (`svc.v1.creator.traffic.report`, shared `kit/traffic` meter in
+  Products). baseprog likewise measures download and upload of its
+  services separately and reports them to the requesting project with
+  source `baseprog` and the service name, attributed to that project's
+  instance. A byte is reported by exactly one source: a bot never counts
+  traffic baseprog already reported, and the server deduplicates by
+  report id, so usage is deducted once from the shared balance. The
+  account is derived from the instance, never from a customer field.
+- Customer journey: until the account passes its traffic, the console
+  shows no traffic purchase section and does not say traffic must be
+  bought. When usage passes the balance, the customer is messaged and the
+  traffic purchase section opens in the customer console (and the Creator
+  bot asks the same status/purchase subjects). Purchased traffic is one
+  shared balance for all the customer's bots, never a per-bot purchase.
+- Price: traffic has one global fixed price in fixed TON for the whole
+  platform, never a per-project price. Local currency is display only,
+  converted at display time; the TON amount charged never moves with the
+  rate. The owner has not set the global price or its unit yet, so
+  PriceSet=false and traffic sale is closed; no price or unit is invented.
+- Where it lives: CreatorBot `creator/migrations/0038_traffic.sql`,
+  `creator/internal/store/traffic.go`, `creator/internal/api/traffic.go`,
+  `platform-contracts/creator/v1/traffic.go`, panel hub/console traffic
+  routes, panel `pages/Traffic.tsx` and `pages/admin/Traffic.tsx`, plan
+  and package traffic fields in admin catalog; Products
+  `products/kit/traffic`. baseprog side still to build: per-request
+  download/upload metering in its services and the report call above;
+  its API document carries the coordination contract.
+- Test: traffic status opens only past the balance, price closed until
+  owner sets it, kit meter counts once and resets, NATS role tests for
+  product/baseprog/creatorbot/panel subjects, catalog/package tests.

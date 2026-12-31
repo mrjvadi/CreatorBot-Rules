@@ -15273,6 +15273,93 @@
    "aliases": []
   },
   {
+   "id": "law:LAW-TRAFFIC-01",
+   "type": "law",
+   "name": "LAW-TRAFFIC-01",
+   "title": "Account traffic balance, one global fixed TON price",
+   "status": "registered",
+   "sources": [
+    "~/workspace/custom-skills/platform_laws/LAWS-CATALOG.md#L95"
+   ],
+   "description": "Account traffic balance, one global fixed TON price",
+   "keywords": [
+    "account traffic",
+    "accounttraffic",
+    "account‌traffic",
+    "baseprog traffic",
+    "baseprogtraffic",
+    "baseprog‌traffic",
+    "download upload",
+    "downloadupload",
+    "download‌upload",
+    "money",
+    "payment",
+    "price",
+    "priceset",
+    "sales",
+    "sellable",
+    "shared traffic balance",
+    "sharedtrafficbalance",
+    "shared‌traffic‌balance",
+    "traffic",
+    "traffic purchase",
+    "trafficpurchase",
+    "traffic‌purchase",
+    "ترافیک",
+    "ترافیک حساب",
+    "ترافیکحساب",
+    "ترافیک‌حساب",
+    "خرید ترافیک",
+    "خریدترافیک",
+    "خرید‌ترافیک",
+    "دانلود و آپلود",
+    "دانلودوآپلود",
+    "دانلود‌و‌آپلود",
+    "فروش",
+    "قیمت",
+    "قیمت واقعی",
+    "قیمتواقعی",
+    "قیمت‌واقعی",
+    "موجودی مشترک ترافیک",
+    "موجودیمشترکترافیک",
+    "موجودی‌مشترک‌ترافیک",
+    "پرداخت",
+    "پول"
+   ],
+   "primary_keywords": [
+    "account traffic",
+    "accounttraffic",
+    "account‌traffic",
+    "baseprog traffic",
+    "baseprogtraffic",
+    "baseprog‌traffic",
+    "download upload",
+    "downloadupload",
+    "download‌upload",
+    "shared traffic balance",
+    "sharedtrafficbalance",
+    "shared‌traffic‌balance",
+    "traffic",
+    "traffic purchase",
+    "trafficpurchase",
+    "traffic‌purchase",
+    "ترافیک",
+    "ترافیک حساب",
+    "ترافیکحساب",
+    "ترافیک‌حساب",
+    "خرید ترافیک",
+    "خریدترافیک",
+    "خرید‌ترافیک",
+    "دانلود و آپلود",
+    "دانلودوآپلود",
+    "دانلود‌و‌آپلود",
+    "موجودی مشترک ترافیک",
+    "موجودیمشترکترافیک",
+    "موجودی‌مشترک‌ترافیک"
+   ],
+   "aliases": []
+  },
+  {
    "id": "law:LAW-WEBHOOK-01",
    "type": "law",
    "name": "LAW-WEBHOOK-01",
@@ -35679,6 +35766,36 @@
    "note": ""
   },
   {
+   "from": "law:LAW-TRAFFIC-01",
+   "to": "section:backend",
+   "type": "law_section",
+   "note": ""
+  },
+  {
+   "from": "law:LAW-TRAFFIC-01",
+   "to": "section:bot",
+   "type": "law_section",
+   "note": ""
+  },
+  {
+   "from": "law:LAW-TRAFFIC-01",
+   "to": "section:frontend",
+   "type": "law_section",
+   "note": ""
+  },
+  {
+   "from": "law:LAW-TRAFFIC-01",
+   "to": "section:nats",
+   "type": "law_section",
+   "note": ""
+  },
+  {
+   "from": "law:LAW-TRAFFIC-01",
+   "to": "section:panel",
+   "type": "law_section",
+   "note": ""
+  },
+  {
    "from": "law:LAW-WEBHOOK-01",
    "to": "section:backend",
    "type": "law_section",
@@ -42033,6 +42150,42 @@
    "note": ""
   },
   {
+   "from": "law:LAW-TRAFFIC-01",
+   "to": "skill:backend_operations_reliability",
+   "type": "law_skill",
+   "note": ""
+  },
+  {
+   "from": "law:LAW-TRAFFIC-01",
+   "to": "skill:nats_contracts_acl",
+   "type": "law_skill",
+   "note": ""
+  },
+  {
+   "from": "law:LAW-TRAFFIC-01",
+   "to": "skill:payments_wallet_ledger",
+   "type": "law_skill",
+   "note": ""
+  },
+  {
+   "from": "law:LAW-TRAFFIC-01",
+   "to": "skill:platform_frontend_jury",
+   "type": "law_skill",
+   "note": ""
+  },
+  {
+   "from": "law:LAW-TRAFFIC-01",
+   "to": "skill:platform_laws",
+   "type": "law_skill",
+   "note": ""
+  },
+  {
+   "from": "law:LAW-TRAFFIC-01",
+   "to": "skill:telegram_bot_backend",
+   "type": "law_skill",
+   "note": ""
+  },
+  {
    "from": "law:LAW-WEBHOOK-01",
    "to": "skill:backend_security_tenancy",
    "type": "law_skill",
@@ -45361,13 +45514,13 @@
   "ops": []
  },
  "counts": {
-  "nodes": 456,
-  "edges": 4233,
+  "nodes": 457,
+  "edges": 4244,
   "nodes_by_type": {
    "bot": 18,
    "court": 7,
    "idea": 20,
-   "law": 257,
+   "law": 258,
    "report": 58,
    "section": 8,
    "skill": 38,
@@ -45385,8 +45538,8 @@
    "idea_law": 58,
    "law_bot": 127,
    "law_law": 823,
-   "law_section": 861,
-   "law_skill": 1179,
+   "law_section": 866,
+   "law_skill": 1185,
    "report_law": 161,
    "skill_mentions_skill": 22,
    "skill_section": 99,
