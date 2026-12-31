@@ -14,8 +14,23 @@ no push, no real money.
   console, platform management, entitlement purchase gate.
 - Rule: one versioned catalog (`owner-2026-12-31`) holds all 18 bots
   (15 product bots + 3 platform bots: creator, wallet, ads) and the
-  platform itself. Owner prices, monthly, in Toman: one bot 50000;
-  every 10 bots inside a package plan 300000; each 1 GB RAM 100000.
+  platform itself. Owner prices are fixed in TON (owner correction
+  2026-12-31): the system runs on TON and the charged amount never
+  moves with the rate. The owner stated them in Toman, monthly — one
+  bot 50000; every 10 bots inside a package plan 300000; RAM and CPU
+  together 100000 (not RAM alone; the CPU quantity of that item is
+  not specified yet, only its 1 GB RAM side was recorded, and no
+  number is invented for it) — and they were converted once to fixed
+  nanoTON in source at 1 TON = 211793 Toman, recorded 2026-12-31
+  12:25 Asia/Tehran (live baseprog unreachable from the converting
+  machine; public market rate for that moment, cross-checked against
+  alanchand, a baseprog currency provider): bot 236079569 nanoTON,
+  package of 10 1416477410 nanoTON, RAM+CPU 472159137 nanoTON.
+  Toman or the user's own currency is display only: at display time
+  the fixed nanoTON price is converted with the day's baseprog rate,
+  so a TON rise raises the Toman display (50000 -> 52000) while the
+  charged TON stays fixed. Keeping a fixed Toman catalog price and
+  converting it to TON at sale time is forbidden.
   No other price number is invented: a package quote whose bot count is
   not a multiple of 10 is refused until the owner prices it, and no
   discount, grace or proration number is derived from examples.
@@ -25,8 +40,8 @@ no push, no real money.
   proxy, expiry backup/restore, inspector) is proven.
 - Platform bots are catalogued but not sold separately; they are the
   platform. Their separate price is not invented.
-- TON equivalent is computed only from the live rate baseprog already
-  fetches: walletd (botpay's successor) asks baseprog's currency service
+- The live rate baseprog already fetches is for display conversion
+  (and Toman-denominated top-ups), never for pricing the catalog: walletd (botpay's successor) asks baseprog's currency service
   over NATS, `svc.v1.currency.symbol` with symbol `gram` in IRT, and
   answers the one shared quote subject `svc.v1.wallet.ton.quote`.
   kit/payments takes the rate only through that path (its TONRate hook);
@@ -45,7 +60,7 @@ no push, no real money.
   panel and Creator bot display them; entitlement purchase requires
   PriceSet plus a verified payment reference, so a price alone never
   opens real sale.
-- Test: catalog unit tests (18 entries, owner numbers, package/RAM
+- Test: catalog unit tests (18 entries, owner numbers, package/RAM+CPU
   quote, non-multiple refusal, TON ceil + stale/missing-rate fail-closed), Creator API and
   panel type/build checks, entitlement tests.
 
