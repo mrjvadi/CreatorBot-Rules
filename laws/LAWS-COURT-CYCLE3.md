@@ -34,6 +34,17 @@ proposal was made).
   in that project. Whether baseprog is also sold to outsiders stays
   an owner decision; sharing across the owner's own projects is
   settled and is not that decision.
+  Owner rule 2026-12-31 (propagation): every law approved in
+  baseprog must be given to every consuming project and applied
+  there; approval inside baseprog alone is never the end of the
+  work. Each consuming project registers the approved baseprog law
+  in its own laws and graph, applies it in its code, and reports
+  the application status per law (applied, partly applied with the
+  exact remainder, or blocked with the exact blocker). A baseprog
+  law that a consuming project has not registered is a defect in
+  that project, never a gap (LAW-NOSKIP-01). CreatorBot is a
+  consuming project: approved baseprog laws apply here and their
+  status is reported in the registry below.
 - Scope: backend, nats, edge, agent, panel (baseprog-admin). The 12 baseprog
   services (currency, news, movies, music, jokes, fortune, weather,
   dictionary, translation, telegram, cdn, chart) plus baseprog-admin. The
@@ -78,6 +89,34 @@ proposal was made).
 - Related: LAW-NATS-01, LAW-NATS-03, LAW-NATS-08, LAW-API-01, LAW-TOKEN-01,
   LAW-TENANT-01, LAW-CACHE-01, LAW-EDGE-09, LAW-OBS-01, LAW-RUN-01,
   LAW-GRAPH-01, LAW-NOSKIP-01, LAW-SYNC-01, LAW-DRAWER-01.
+- Application status in CreatorBot (propagation registry, checked
+  2026-12-31 against botCreator-baseprog main `76653b7` and
+  CreatorBot main `04b7fef`):
+  - The baseprog repository itself carries no approved laws registry
+    yet: no `laws/` or usage-law document is on its main branch; the
+    shared-use contract is documented in `baseProg/API.md`
+    (commit `76653b7`). Its own RulesSkill laws are being written
+    from its code in the baseprog chat; when they are approved and
+    pushed there, each one enters this registry and is applied here
+    under the propagation rule above. Until then there is no
+    approved baseprog law missing from this registry.
+  - LAW-BASEPROG-01 shared contract: applied for the TON rate.
+    walletd reads `svc.v1.currency.symbol` (symbol `gram`, IRT)
+    from baseprog and answers `svc.v1.wallet.ton.quote`;
+    kit/payments takes the rate only through that quote; stale
+    (older than 5 minutes) or missing rate fails closed
+    (LAW-CATALOG-01, CreatorBot `641de24` and `04b7fef`).
+  - Partly applied, exact remainder: creator and panel do not call
+    the quote yet, the Products copy of kit/payments does not carry
+    the TONRate hook yet, and baseprog answering on the production
+    bus is unproven, so the quote stays fail-closed in production
+    until that proof exists.
+  - Telegram accounts: the owner rule that the Telegram-accounts
+    part lives inside baseprog is not yet an approved baseprog law
+    on its main branch, and CreatorBot still carries its own
+    tgagent. Blocker: the baseprog-side law and service must be
+    approved and built there first; then CreatorBot migrates to it
+    and removes the parallel copy under this propagation rule.
 
 ## LAW-TOKEN-01 — Customer API keys are hashed, shown once, fail-closed (amendment)
 

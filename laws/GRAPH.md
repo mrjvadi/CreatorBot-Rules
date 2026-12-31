@@ -5,7 +5,7 @@
 بررسی ناسازگاری: `python3 graph_build.py --check`
 
 - گره‌ها: 455 (skill: 38، قانون: 256، دادگاه: 7، بخش: 8، ربات: 18، وب: 0، ارجاع: 0، فناوری: 50، ایده: 20، نوع گزارش: 58)
-- یال‌ها: 4206 (bot_bot: 58، bot_governing_law: 236، bot_related_law: 58، bot_section: 108، bot_skill: 249، court_section: 27، court_skill: 7، exception: 38، idea_law: 58، law_bot: 127، law_law: 806، law_section: 856، law_skill: 1175، report_law: 161، skill_mentions_skill: 22، skill_section: 99، technology_law: 121)
+- یال‌ها: 4207 (bot_bot: 58، bot_governing_law: 236، bot_related_law: 58، bot_section: 108، bot_skill: 249، court_section: 27، court_skill: 7، exception: 38، idea_law: 58، law_bot: 127، law_law: 807، law_section: 856، law_skill: 1175، report_law: 161، skill_mentions_skill: 22، skill_section: 99، technology_law: 121)
 - منابع: `~/workspace/custom-skills`، `~/workspace/your_files/platform-skills`، `~/workspace/custom-skills/platform_laws/LAWS*.md`
 
 ## بخش‌ها
@@ -110,7 +110,7 @@
 | LAW-API-01 | One shared HTTP contract: timeouts, body caps, error shape, pagination | approved | backend_operations_reliability, go_service_architecture, platform_laws | backend, bot, frontend, panel | LAW-BACKUP-01, LAW-BOTUI-01, LAW-CACHE-01, LAW-CI-01, LAW-DAFTAR-01, LAW-EDGE-09, LAW-FE-DEMO-01, LAW-MONEY-01, LAW-NATS-02, LAW-NOSKIP-01, LAW-OBS-01, LAW-PANEL-01, LAW-QUEUE-01, LAW-RUN-01, LAW-SYNC-01, LAW-TENANT-01, LAW-TEST-01, LAW-TOKEN-01, LAW-WEBPROJ-02, LAW-WEBPROJ-08 |
 | LAW-BACKUP-01 | LAW-TENANT-01 | registered | backend_operations_reliability, backend_security_tenancy, postgres_tenant_data | backend, bot, frontend, panel | LAW-BOT-VPN-06, LAW-DAFTAR-01, LAW-NOSKIP-01, LAW-SYNC-01 |
 | LAW-BACKUP-02 | into the same region when it | registered | backend_operations_reliability, backend_security_tenancy, postgres_tenant_data | backend, bot, frontend, panel | LAW-BACKUP-01, LAW-BOTADMIN-01, LAW-DAFTAR-01, LAW-SYNC-01, LAW-TENANT-01 |
-| LAW-BASEPROG-01 | baseprog is shared by all the | approved | backend_operations_reliability, backend_security_tenancy, go_service_architecture, nats_contracts_acl, platform_laws | agent, backend, edge, nats, panel | LAW-API-01, LAW-CACHE-01, LAW-DRAWER-01, LAW-EDGE-09, LAW-GRAPH-01, LAW-NATS-01, LAW-NATS-03, LAW-NATS-08, LAW-NOSKIP-01, LAW-OBS-01, LAW-RUN-01, LAW-SYNC-01, LAW-TENANT-01, LAW-TOKEN-01 |
+| LAW-BASEPROG-01 | baseprog is shared by all the | approved | backend_operations_reliability, backend_security_tenancy, go_service_architecture, nats_contracts_acl, platform_laws | agent, backend, edge, nats, panel | LAW-API-01, LAW-CACHE-01, LAW-CATALOG-01, LAW-DRAWER-01, LAW-EDGE-09, LAW-GRAPH-01, LAW-NATS-01, LAW-NATS-03, LAW-NATS-08, LAW-NOSKIP-01, LAW-OBS-01, LAW-RUN-01, LAW-SYNC-01, LAW-TENANT-01, LAW-TOKEN-01 |
 | LAW-BOT-ADS-01 | advertiser/publisher sides, hub-only approval | draft | platform_bot_jury, telegram_bot_backend | backend, bot |  |
 | LAW-BOT-ADS-02 | LAW-SIGN-01, LAW-MONEY-01 | draft | backend_security_tenancy, payments_wallet_ledger, platform_bot_jury, telegram_bot_backend | backend, bot | LAW-MONEY-01, LAW-PAY-01 |
 | LAW-BOT-ADS-03 | pay-per-member price×category×retention, free owner share | draft | payments_wallet_ledger, platform_bot_jury, telegram_bot_backend, telegram_text_button_jury | backend, bot | LAW-BOTUI-01, LAW-DIGITS-01, LAW-MONEY-01, LAW-PAY-01 |
