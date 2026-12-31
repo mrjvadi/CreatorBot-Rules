@@ -1,3 +1,5 @@
+> Superseded on identity: `SERVICE_HMAC_SECRET` is removed; per-service/per-instance Ed25519 identity applies (LAW-SECCLOSE-01 in laws/LAWS-SECURITY-CLOSE.md). Mentions below are historical.
+
 # Agent laws — registration and running a bot (LAW-AGENT-REG-01)
 
 Read with `SKILL.md` and `LAWS.md`. Owner order 2026-12-30: hard

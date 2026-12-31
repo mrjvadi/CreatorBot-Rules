@@ -1,3 +1,5 @@
+> Superseded on identity: `SERVICE_HMAC_SECRET` is removed; per-service/per-instance Ed25519 identity applies (LAW-SECCLOSE-01 in laws/LAWS-SECURITY-CLOSE.md). Mentions below are historical.
+
 # Court cycle 1 detail — backend, bot, money and platform laws
 
 Detail for `LAWS-COURT-CYCLE1.md`: court provenance, the evidence as found on 2026-12-31 (a dated snapshot, not current state), the proving test, rollback and related laws for each backend, bot, NATS, money and platform law. The rule itself lives in the main file; open this file when implementing or testing one of these laws.

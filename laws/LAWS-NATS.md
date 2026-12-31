@@ -1,3 +1,5 @@
+> Superseded on identity: `SERVICE_HMAC_SECRET` is removed; per-service/per-instance Ed25519 identity applies (LAW-SECCLOSE-01 in laws/LAWS-SECURITY-CLOSE.md). Mentions below are historical.
+
 # NATS laws (قوانین NATS) — approved by court 2026-12-31
 
 Source read whole: `platform-local-stack/src/platform-nats` (README,

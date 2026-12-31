@@ -1,3 +1,5 @@
+> Superseded on identity: `SERVICE_HMAC_SECRET` is removed; per-service/per-instance Ed25519 identity applies (LAW-SECCLOSE-01 in laws/LAWS-SECURITY-CLOSE.md). Mentions below are historical.
+
 # Detail: court records, belonging decisions and the 2026-12-30 audit
 
 Detail for `LAWS.md`. Open when a belonging question (web vs bot vs

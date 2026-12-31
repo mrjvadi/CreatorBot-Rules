@@ -1,3 +1,5 @@
+> Superseded on identity: `SERVICE_HMAC_SECRET` is removed; per-service/per-instance Ed25519 identity applies (LAW-SECCLOSE-01 in laws/LAWS-SECURITY-CLOSE.md). Mentions below are historical.
+
 # Court cycle 1 laws — approved by court 2026-12-31 (48 specialists, 24 jury, 3 judges)
 
 The 32 laws below were approved in project-court-24h cycle 1 on 2026-12-31, from reviews
