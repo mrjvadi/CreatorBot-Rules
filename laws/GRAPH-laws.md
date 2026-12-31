@@ -134,6 +134,7 @@
 | LAW-BOT-VPN-06 | backup restore empty-store only, allow-list tables/columns (foreign table e.g | admitted |
 | LAW-BOT-VPN-07 | wiring signed ads.view only | admitted |
 | LAW-BOT-VPN-08 | پنل واقعی مشتری، استثنای TLS و http، SSRF، توکن اشتراک و هویت نمونه — Real customer panels, TLS/http exception | admitted |
+| LAW-BOT-VPN-09 | هاست نمایشی در کانفیگ و ساب — Display host in configs and subscription | admitted |
 | LAW-BOT-WALLET-01 | ledger only money truth, user balance never negative | draft |
 | LAW-BOT-WALLET-02 | only outside-money accounts may go negative, treasury cap undecided | draft |
 | LAW-BOT-WALLET-03 | debit policy per service, bot roles refused on money subjects, legacy pay.* gap | draft |

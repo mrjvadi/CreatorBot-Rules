@@ -181,6 +181,7 @@
 | law:LAW-BOT-VPN-06 | law_bot | bot:vpn |  |
 | law:LAW-BOT-VPN-07 | law_bot | bot:vpn |  |
 | law:LAW-BOT-VPN-08 | law_bot | bot:vpn |  |
+| law:LAW-BOT-VPN-09 | law_bot | bot:vpn |  |
 | law:LAW-BOT-WALLET-01 | law_bot | bot:wallet |  |
 | law:LAW-BOT-WALLET-02 | law_bot | bot:wallet |  |
 | law:LAW-BOT-WALLET-03 | law_bot | bot:wallet |  |
