@@ -703,7 +703,7 @@ def parse_laws(laws_dir):
         "LAW-PANELGEN-01": ["کامپوننت واقعی پنل","real panel components","shadcn ui"],
         "LAW-PANELGEN-02": ["انیمیشن با Motion برای همه","Motion animation for everyone","reduced motion"],
         "LAW-FILEPKG-01": ["استاندارد فایل و پکیج","file and package standard","professional file structure"],
-        "LAW-FILEPKG-02": ["کد تکراری ممنوع","پکیج مشترک","no duplicate code","shared package"],
+        "LAW-FILEPKG-02": ["کد تکراری ممنوع","پکیج مشترک","منبع واحد","آینه تولیدی","تک‌منبع","همگام‌سازی","no duplicate code","shared package","single source","generated mirror","deduplication","shared-mirror"],
         "LAW-DBSEC-01": ["امنیت دیتابیس","بررسی امنیتی SQL","database security","sql security review"],
         "LAW-DBSEC-02": ["تزریق SQL","جدایی مستاجر","sql injection","tenant isolation"],
         "LAW-SEC-01": ["هکر دفاعی همیشه حاضر","هکر دفاعی","always-on defensive hacker","defensive hacker"],

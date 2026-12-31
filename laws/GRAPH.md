@@ -718,7 +718,7 @@
 - LAW-FE-CARD-01 -> registry: exceptions in the laws registry.
 - LAW-FE-I18N-01 -> registry: exceptions. Incomplete en stays honestly labelled.
 - LAW-FILEPKG-01 -> registry: - Exception: Only explicit in the project law with reason, court approver, compensating control, maximum duration and review date; after the review date the exception expires and the law applies in fu
-- LAW-FILEPKG-02 -> registry: - Exception: Only explicit in the project law with reason, court approver, compensating control, maximum duration and review date; after the review date the exception expires and the law applies in fu
+- LAW-FILEPKG-02 -> registry: - Exception: Explicit exception under this law, approved by the court above on 2026-12-31. Reason: physically deleting the mirror today requires renaming the three Go modules to real repository paths,
 - LAW-FILEPKG-03 -> registry: - Exception: Only explicit in the project law with reason, court approver, compensating control, maximum duration and review date; after the review date the exception expires and the law applies in fu
 - LAW-FILEPKG-04 -> registry: - Exception: Only explicit in the project law with reason, court approver, compensating control, maximum duration and review date; after the review date the exception expires and the law applies in fu
 - LAW-FRAUD-01 -> registry: is removed, or it carries an explicit owner exception; there is no third
