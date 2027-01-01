@@ -10076,6 +10076,8 @@
     "~/workspace/custom-skills/platform_laws/LAWS-NFT.md#L12",
     "~/workspace/custom-skills/platform_laws/LAWS-SECRETARIES.md#L12",
     "~/workspace/custom-skills/platform_laws/LAWS-SECRETARIES.md#L108",
+    "~/workspace/custom-skills/platform_laws/LAWS-SERVERS.md#L213",
+    "~/workspace/custom-skills/platform_laws/LAWS-SERVERS.md#L218",
     "~/workspace/custom-skills/platform_laws/LAWS-TGACC.md#L20",
     "~/workspace/custom-skills/platform_laws/LAWS-WEBPROJECT.md#L82",
     "~/workspace/custom-skills/platform_laws/LAWS-WEBPROJECT.md#L92",
@@ -12163,10 +12165,73 @@
    "title": "One monitoring truth: monitord",
    "status": "approved",
    "sources": [
-    "~/workspace/custom-skills/platform_laws/LAWS-SERVERS.md#L151"
+    "~/workspace/custom-skills/platform_laws/LAWS-SERVERS.md#L151",
+    "~/workspace/custom-skills/platform_laws/LAWS-SERVERS.md#L212",
+    "~/workspace/custom-skills/platform_laws/LAWS-SERVERS.md#L218"
    ],
    "description": "One monitoring truth: monitord; log-collector is a legacy feeder only",
    "keywords": [],
+   "primary_keywords": [],
+   "aliases": []
+  },
+  {
+   "id": "law:LAW-MONITOR-02",
+   "type": "law",
+   "name": "LAW-MONITOR-02",
+   "title": "پیام خوانا و گزارش ورود — Readable monitoring messages, and every panel login reported",
+   "status": "approved",
+   "sources": [
+    "~/workspace/custom-skills/platform_laws/LAWS-SERVERS.md#L210"
+   ],
+   "description": "پیام خوانا و گزارش ورود — Readable monitoring messages, and every panel login reported",
+   "keywords": [
+    "dashboard",
+    "dist",
+    "login error",
+    "loginerror",
+    "login‌error",
+    "panel",
+    "panel dist",
+    "paneldist",
+    "panel‌dist",
+    "raw error text",
+    "rawerrortext",
+    "raw‌error‌text",
+    "readable monitoring message",
+    "readablemonitoringmessage",
+    "readable‌monitoring‌message",
+    "sign-in event",
+    "sign-inevent",
+    "sign-in‌event",
+    "successful login",
+    "successfullogin",
+    "successful‌login",
+    "what to do",
+    "whattodo",
+    "what‌to‌do",
+    "خطای لاگین",
+    "خطایلاگین",
+    "خطای‌لاگین",
+    "رویداد امنیتی ورود",
+    "رویدادامنیتیورود",
+    "رویداد‌امنیتی‌ورود",
+    "متن خام خطا",
+    "متنخامخطا",
+    "متن‌خام‌خطا",
+    "ورود به سیستم",
+    "ورود موفق",
+    "ورودبهسیستم",
+    "ورودموفق",
+    "ورود‌به‌سیستم",
+    "ورود‌موفق",
+    "پنل",
+    "پیام خوانای مانیتورینگ",
+    "پیامخوانایمانیتورینگ",
+    "پیام‌خوانای‌مانیتورینگ",
+    "چه باید کرد",
+    "چهبایدکرد",
+    "چه‌باید‌کرد"
+   ],
    "primary_keywords": [],
    "aliases": []
   },
@@ -12197,6 +12262,7 @@
     "~/workspace/custom-skills/platform_laws/LAWS-NATS.md#L184",
     "~/workspace/custom-skills/platform_laws/LAWS-SERVERS.md#L180",
     "~/workspace/custom-skills/platform_laws/LAWS-SERVERS.md#L207",
+    "~/workspace/custom-skills/platform_laws/LAWS-SERVERS.md#L218",
     "~/workspace/custom-skills/platform_laws/LAWS-TGACC.md#L19"
    ],
    "description": "roles.go is the single truth; allow-lists only; no anonymous",
@@ -12242,7 +12308,8 @@
     "~/workspace/custom-skills/platform_laws/LAWS-NATS.md#L167",
     "~/workspace/custom-skills/platform_laws/LAWS-NATS.md#L184",
     "~/workspace/custom-skills/platform_laws/LAWS-SERVERS.md#L180",
-    "~/workspace/custom-skills/platform_laws/LAWS-SERVERS.md#L207"
+    "~/workspace/custom-skills/platform_laws/LAWS-SERVERS.md#L207",
+    "~/workspace/custom-skills/platform_laws/LAWS-SERVERS.md#L218"
    ],
    "description": "One NKey per role, per-server agent, private inbox, queued responders",
    "keywords": [
@@ -13160,7 +13227,8 @@
     "~/workspace/custom-skills/platform_laws/LAWS-DETAIL-COURTS-AND-AUDITS.md#L197",
     "~/workspace/custom-skills/platform_laws/LAWS-SERVERS.md#L172",
     "~/workspace/custom-skills/platform_laws/LAWS-SERVERS.md#L196",
-    "~/workspace/custom-skills/platform_laws/LAWS-SERVERS.md#L206"
+    "~/workspace/custom-skills/platform_laws/LAWS-SERVERS.md#L206",
+    "~/workspace/custom-skills/platform_laws/LAWS-SERVERS.md#L218"
    ],
    "description": "and LAW-BACKUP-01 — Bounded concurrency, hot-path benchmarks, trace and RED metrics, readiness and restore drills; reliability synonyms (amendment)",
    "keywords": [
@@ -14088,6 +14156,7 @@
     "~/workspace/custom-skills/platform_laws/LAWS-COURT-CYCLE8_REGISTRY.md#L48",
     "~/workspace/custom-skills/platform_laws/LAWS-COURT-CYCLE8_REGISTRY.md#L49",
     "~/workspace/custom-skills/platform_laws/LAWS-SERVERS.md#L208",
+    "~/workspace/custom-skills/platform_laws/LAWS-SERVERS.md#L218",
     "~/workspace/custom-skills/platform_laws/LAWS-WEBSEC.md#L7"
    ],
    "description": "and LAW-DAFTAR-01 — Retention executed, not only written; audit on every product bot; per-bot legal risk list (amendment)",
@@ -16175,7 +16244,8 @@
     "~/workspace/custom-skills/platform_laws/LAWS-COURT-CYCLE8_PRODUCT-FRONTEND-DETAIL.md#L90",
     "~/workspace/custom-skills/platform_laws/LAWS-COURT-CYCLE8_REGISTRY.md#L45",
     "~/workspace/custom-skills/platform_laws/LAWS-COURT-CYCLE8_REGISTRY.md#L47",
-    "~/workspace/custom-skills/platform_laws/LAWS-SERVERS.md#L208"
+    "~/workspace/custom-skills/platform_laws/LAWS-SERVERS.md#L208",
+    "~/workspace/custom-skills/platform_laws/LAWS-SERVERS.md#L218"
    ],
    "description": "and LAW-CI-01 — Design critique of all 166 pages, panel test pyramid, integrated harness, staged load, one CI with release evidence (amendment)",
    "keywords": [
@@ -32070,6 +32140,48 @@
    "note": "cross-reference"
   },
   {
+   "from": "law:LAW-MONITOR-02",
+   "to": "law:LAW-DIGITS-01",
+   "type": "law_law",
+   "note": "cross-reference"
+  },
+  {
+   "from": "law:LAW-MONITOR-02",
+   "to": "law:LAW-MONITOR-01",
+   "type": "law_law",
+   "note": "cross-reference"
+  },
+  {
+   "from": "law:LAW-MONITOR-02",
+   "to": "law:LAW-NATS-01",
+   "type": "law_law",
+   "note": "cross-reference"
+  },
+  {
+   "from": "law:LAW-MONITOR-02",
+   "to": "law:LAW-NATS-02",
+   "type": "law_law",
+   "note": "cross-reference"
+  },
+  {
+   "from": "law:LAW-MONITOR-02",
+   "to": "law:LAW-OBS-01",
+   "type": "law_law",
+   "note": "cross-reference"
+  },
+  {
+   "from": "law:LAW-MONITOR-02",
+   "to": "law:LAW-PRIVACY-01",
+   "type": "law_law",
+   "note": "cross-reference"
+  },
+  {
+   "from": "law:LAW-MONITOR-02",
+   "to": "law:LAW-TEST-01",
+   "type": "law_law",
+   "note": "cross-reference"
+  },
+  {
    "from": "law:LAW-NATS-03",
    "to": "law:LAW-NOSKIP-01",
    "type": "law_law",
@@ -38287,6 +38399,36 @@
   },
   {
    "from": "law:LAW-MONITOR-01",
+   "to": "section:panel",
+   "type": "law_section",
+   "note": ""
+  },
+  {
+   "from": "law:LAW-MONITOR-02",
+   "to": "section:agent",
+   "type": "law_section",
+   "note": ""
+  },
+  {
+   "from": "law:LAW-MONITOR-02",
+   "to": "section:backend",
+   "type": "law_section",
+   "note": ""
+  },
+  {
+   "from": "law:LAW-MONITOR-02",
+   "to": "section:edge",
+   "type": "law_section",
+   "note": ""
+  },
+  {
+   "from": "law:LAW-MONITOR-02",
+   "to": "section:nats",
+   "type": "law_section",
+   "note": ""
+  },
+  {
+   "from": "law:LAW-MONITOR-02",
    "to": "section:panel",
    "type": "law_section",
    "note": ""
@@ -46351,6 +46493,36 @@
   },
   {
    "from": "law:LAW-MONITOR-01",
+   "to": "skill:platform_laws",
+   "type": "law_skill",
+   "note": ""
+  },
+  {
+   "from": "law:LAW-MONITOR-02",
+   "to": "skill:backend_operations_reliability",
+   "type": "law_skill",
+   "note": ""
+  },
+  {
+   "from": "law:LAW-MONITOR-02",
+   "to": "skill:backend_security_tenancy",
+   "type": "law_skill",
+   "note": ""
+  },
+  {
+   "from": "law:LAW-MONITOR-02",
+   "to": "skill:go_service_architecture",
+   "type": "law_skill",
+   "note": ""
+  },
+  {
+   "from": "law:LAW-MONITOR-02",
+   "to": "skill:nats_contracts_acl",
+   "type": "law_skill",
+   "note": ""
+  },
+  {
+   "from": "law:LAW-MONITOR-02",
    "to": "skill:platform_laws",
    "type": "law_skill",
    "note": ""
@@ -53836,13 +54008,13 @@
   "ops": []
  },
  "counts": {
-  "nodes": 520,
-  "edges": 5294,
+  "nodes": 521,
+  "edges": 5311,
   "nodes_by_type": {
    "bot": 18,
    "court": 7,
    "idea": 20,
-   "law": 321,
+   "law": 322,
    "report": 58,
    "section": 8,
    "skill": 38,
@@ -53859,9 +54031,9 @@
    "exception": 56,
    "idea_law": 58,
    "law_bot": 131,
-   "law_law": 856,
-   "law_section": 1129,
-   "law_skill": 1756,
+   "law_law": 863,
+   "law_section": 1134,
+   "law_skill": 1761,
    "report_law": 161,
    "skill_mentions_skill": 22,
    "skill_section": 99,

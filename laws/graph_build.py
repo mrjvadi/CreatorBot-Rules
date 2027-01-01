@@ -289,6 +289,9 @@ CONCEPTS = [
  (["laws and explanations in english","reports in the user language"], ["قوانین انگلیسی گزارش فارسی","زبان قانون و گزارش","laws english report user language"]),
  (["unused","unlawed"], ["کد استفاده‌نشده","کد بی‌قانون","unused code","unlawed code"]),
  (["motion animation for everyone"], ["انیمیشن با Motion برای همه","Motion animation for everyone"]),
+ (["readable monitoring","panel sign-in","login error","successful entry"],
+  ["پیام خوانای مانیتورینگ","خطای لاگین","ورود موفق","ورود به سیستم","رویداد امنیتی ورود","متن خام خطا","چه باید کرد",
+   "readable monitoring message","login error","successful login","sign-in event","raw error text","what to do"]),
 ]
 def normalize_fa(s):
     """ZWNJ/space and Arabic/Persian letter variants of a keyword (court cycle 2).

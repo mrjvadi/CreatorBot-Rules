@@ -4,21 +4,21 @@
 برای هر پروژه دوباره اضافه نمی‌شود. بازسازی: `python3 graph_build.py` —
 بررسی ناسازگاری: `python3 graph_build.py --check`
 
-- گره‌ها: 520 (skill: 38، قانون: 321، دادگاه: 7، بخش: 8، ربات: 18، وب: 0، ارجاع: 0، فناوری: 50، ایده: 20، نوع گزارش: 58)
-- یال‌ها: 5294 (bot_bot: 58، bot_governing_law: 398، bot_related_law: 58، bot_section: 108، bot_skill: 249، court_section: 27، court_skill: 7، exception: 56، idea_law: 58، law_bot: 131، law_law: 856، law_section: 1129، law_skill: 1756، report_law: 161، skill_mentions_skill: 22، skill_section: 99، technology_law: 121)
+- گره‌ها: 521 (skill: 38، قانون: 322، دادگاه: 7، بخش: 8، ربات: 18، وب: 0، ارجاع: 0، فناوری: 50، ایده: 20، نوع گزارش: 58)
+- یال‌ها: 5311 (bot_bot: 58، bot_governing_law: 398، bot_related_law: 58، bot_section: 108، bot_skill: 249، court_section: 27، court_skill: 7، exception: 56، idea_law: 58، law_bot: 131، law_law: 863، law_section: 1134، law_skill: 1761، report_law: 161، skill_mentions_skill: 22، skill_section: 99، technology_law: 121)
 - منابع: `~/workspace/custom-skills`، `~/workspace/your_files/platform-skills`، `~/workspace/custom-skills/platform_laws/LAWS*.md`
 
 ## بخش‌ها
 
 | بخش | skillها | قانون‌ها |
 |---|---|---|
-| عامل (agent) | 7 | 58 |
-| بک‌اند (backend) | 14 | 284 |
+| عامل (agent) | 7 | 59 |
+| بک‌اند (backend) | 14 | 285 |
 | ربات (bot) | 12 | 264 |
-| لبه (edge) | 6 | 59 |
+| لبه (edge) | 6 | 60 |
 | فرانت‌اند (frontend) | 22 | 158 |
-| ناتس (nats) | 7 | 93 |
-| پنل (panel) | 24 | 174 |
+| ناتس (nats) | 7 | 94 |
+| پنل (panel) | 24 | 175 |
 | دفترخانه (registry) | 7 | 39 |
 
 ## دادگاه‌ها
@@ -60,14 +60,14 @@
 
 | skill | بخش‌ها | قانون‌ها | منبع |
 |---|---|---|---|
-| backend_operations_reliability | agent, backend, edge | 41 | ~/workspace/custom-skills/backend_operations_reliability/SKILL.md |
-| backend_security_tenancy | agent, backend, edge, nats | 102 | ~/workspace/custom-skills/backend_security_tenancy/SKILL.md |
+| backend_operations_reliability | agent, backend, edge | 42 | ~/workspace/custom-skills/backend_operations_reliability/SKILL.md |
+| backend_security_tenancy | agent, backend, edge, nats | 103 | ~/workspace/custom-skills/backend_security_tenancy/SKILL.md |
 | batch_external_downloads |  | 0 | ~/workspace/custom-skills/batch_external_downloads/SKILL.md |
 | code_graph | backend, registry | 7 | ~/workspace/custom-skills/code_graph/SKILL.md |
 | design_system | frontend, panel | 44 | ~/workspace/custom-skills/design_system/SKILL.md |
 | frontend_design_ux | frontend, panel | 44 | ~/workspace/custom-skills/frontend_design_ux/SKILL.md |
 | frontend_performance | frontend, panel | 43 | ~/workspace/custom-skills/frontend_performance/SKILL.md |
-| go_service_architecture | backend, bot, nats | 59 | ~/workspace/custom-skills/go_service_architecture/SKILL.md |
+| go_service_architecture | backend, bot, nats | 60 | ~/workspace/custom-skills/go_service_architecture/SKILL.md |
 | graphify | registry | 2 | ~/workspace/custom-skills/graphify/SKILL.md |
 | i18n_rtl | bot, frontend, panel | 44 | ~/workspace/custom-skills/i18n_rtl/SKILL.md |
 | identify_film_from_plot — بیرون از پلتفرم: شناسایی فیلم، بیرون از پلتفرم | registry | 0 | ~/workspace/custom-skills/identify_film_from_plot/SKILL.md |
@@ -77,14 +77,14 @@
 | landingfolio_references | frontend, panel | 45 | ~/workspace/custom-skills/landingfolio_references/SKILL.md |
 | mobbin_references | frontend, panel | 45 | ~/workspace/custom-skills/mobbin_references/SKILL.md |
 | motion_animation | frontend, panel | 44 | ~/workspace/custom-skills/motion_animation/SKILL.md |
-| nats_contracts_acl | agent, backend, nats | 43 | ~/workspace/custom-skills/nats_contracts_acl/SKILL.md |
+| nats_contracts_acl | agent, backend, nats | 44 | ~/workspace/custom-skills/nats_contracts_acl/SKILL.md |
 | open_ui_references | frontend, panel | 45 | ~/workspace/custom-skills/open_ui_references/SKILL.md |
 | payments_wallet_ledger | backend, bot | 73 | ~/workspace/custom-skills/payments_wallet_ledger/SKILL.md |
 | platform_backend_jury | agent, backend, edge, nats | 2 | ~/workspace/custom-skills/platform_backend_jury/SKILL.md<br>~/workspace/your_files/platform-skills/platform-backend-jury-SKILL.md |
 | platform_bot_jury | bot, panel | 144 | ~/workspace/custom-skills/platform_bot_jury/SKILL.md<br>~/workspace/your_files/platform-skills/platform-bot-jury-SKILL.md |
 | platform_cache_gateway | backend, bot | 6 | ~/workspace/your_files/platform-skills/platform-cache-gateway-SKILL.md |
 | platform_frontend_jury | frontend, panel | 74 | ~/workspace/custom-skills/platform_frontend_jury/SKILL.md<br>~/workspace/your_files/platform-skills/platform-frontend-jury-SKILL.md |
-| platform_laws | agent, backend, bot, edge, frontend, nats, panel, registry | 100 | ~/workspace/custom-skills/platform_laws/SKILL.md |
+| platform_laws | agent, backend, bot, edge, frontend, nats, panel, registry | 101 | ~/workspace/custom-skills/platform_laws/SKILL.md |
 | postgres_tenant_data | backend | 22 | ~/workspace/custom-skills/postgres_tenant_data/SKILL.md |
 | project_court_24h | agent, backend, bot, edge, frontend, nats, panel, registry | 31 | ~/workspace/custom-skills/project_court_24h/SKILL.md |
 | rtl_mobile_ux | bot, frontend, panel | 45 | ~/workspace/custom-skills/rtl_mobile_ux/SKILL.md |
@@ -320,6 +320,7 @@
 | LAW-MIGRATE-01 | LAW-API-01 and LAW-CACHE-01 — Migration engine hardening, connection budget and keyset, end of direct Redis (a | approved | backend_operations_reliability, postgres_tenant_data | backend, bot | LAW-API-01, LAW-BACKUP-01, LAW-CACHE-01, LAW-OBS-01, LAW-RUN-01, LAW-TENANT-01 |
 | LAW-MONEY-01 | Subscription only, no intermediary | registered | payments_wallet_ledger, platform_laws, telegram_bot_research_secretaries | backend, bot, frontend, panel | LAW-NFT-01 |
 | LAW-MONITOR-01 | One monitoring truth: monitord | approved | backend_operations_reliability, backend_security_tenancy, go_service_architecture, nats_contracts_acl, platform_laws | agent, backend, edge, nats, panel | LAW-API-01, LAW-LEGACY-01, LAW-NATS-01, LAW-NATS-02, LAW-NATS-08, LAW-NATS-09, LAW-NOSKIP-01, LAW-OBS-01, LAW-PRIVACY-01, LAW-QUEUE-01, LAW-SERVER-07, LAW-SERVER-08, LAW-SYNC-01, LAW-TEST-01 |
+| LAW-MONITOR-02 | پیام خوانا و گزارش ورود — Readable monitoring messages, and every panel login reported | approved | backend_operations_reliability, backend_security_tenancy, go_service_architecture, nats_contracts_acl, platform_laws | agent, backend, edge, nats, panel | LAW-DIGITS-01, LAW-MONITOR-01, LAW-NATS-01, LAW-NATS-02, LAW-OBS-01, LAW-PRIVACY-01, LAW-TEST-01 |
 | LAW-NATS-01 | roles.go is the single truth | approved | backend_security_tenancy, go_service_architecture, nats_contracts_acl | agent, backend, bot, nats |  |
 | LAW-NATS-02 | One NKey per role, per-server agent, private inbox, queued responders | approved | backend_security_tenancy, go_service_architecture, nats_contracts_acl | agent, backend, bot, nats |  |
 | LAW-NATS-03 | Bot roles never hold admin or money-approval subjects | approved | backend_security_tenancy, go_service_architecture, nats_contracts_acl | agent, backend, bot, nats | LAW-NOSKIP-01 |
